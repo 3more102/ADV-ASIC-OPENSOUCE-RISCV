@@ -7,10 +7,10 @@
 | Implementation | Native tool result | Scope |
 |---|---:|---|
 | Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
-| Predictive ASAP7 ASIC | 2.477 GHz | Fresh DECODE/READY-output route and extracted SPEF, setup +0.100545 ps, hold +3.018114 ps, TNS 0; native and independent copied-ODB supplemental DRC zero, independent SPEF extraction and mapped simulation. 2.478 GHz fails. |
-| XC7Z020CLG400-1 FPGA | 190.912567 MHz | Native internal setup estimate from accepted routed implementation; strict 185 MHz pass. Separate alternate strict 190 MHz route. No board measurement. |
+| Predictive ASAP7 ASIC | 2.490 GHz (route-preserving ECO); 2.477 GHz (fresh route) | 2.490 GHz uses six same-geometry clock leaf LVT→SLVT swaps on the fresh 2.477 GHz routed base. ECO setup +0.092232 ps, hold +3.317554 ps, TNS 0; 2.491 GHz fails. Independent ECO reconstruction, direct DRC zero both, mapped simulation PASS. Not a fresh 2.490 GHz PnR. |
+| XC7Z020CLG400-1 FPGA | 195.0838928 MHz | Same XC7Z020CLG400-1; strict 195.0078125 MHz constraint passes. Four native/replay routes (strict 192/195) have byte-identical FASM; 4,435/4,435 timing points. No board measurement. |
 
-The latest ASAP7 design adds a DECODE stage and isolated READY output flip-flop, with 32 PC output flip-flops. Both final mapped simulations pass 1,563 retirements, 50,016 architectural state values, and 17,628 cycles. A targeted VT.AUX.2 GDS subset passed; this is not a full GDS rule deck or independently rebuilt PnR.
+The fresh 2.477 GHz ASAP7 design adds DECODE and isolated READY output, with 32 PC output flip-flops; the 2.490 GHz ECO preserves its routing and logic. Both final ECO mapped simulations pass 1,563 retirements, 50,016 architectural values, and 17,628 cycles. 92 Liberty/LEF/GDS signal-geometry pairs match except threshold implants; targeted VT.AUX.2 overlap zero. No full GDS rule deck or independently rebuilt full PnR claimed. The FPGA captures inputs speculatively within FETCH/MEM while preserving accepted-handshake transitions; mapped state and 20,000-cycle randomized miter pass, with native SDF critical route arcs totaling 4.301 ns and total path 5.126 ns.
 
 FPGA -3 speed-grade experiment and historical alternatives are distinct investigations, not same-grade improvement claims. All accepted FPGA/ASIC comparisons keep the explicit original constraints and disclose the technology, scope, and verification limits. See the study notes for the complete chronology and commands.
 
@@ -19,10 +19,10 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
 - [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
 - [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
-- [Latest ASAP7 fresh route](ASIC/asap7_fresh_readyclone_2477/) and [independent verification](Verification/asap7_fresh_readyclone_2477_replay/).
-- [FPGA native evidence](FPGA/native/) and [strict-190 verification](FPGA/strict190/).
+- [Latest ASAP7 2.490 GHz route-preserving ECO](ASIC/asap7_route_preserving_2490/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2490_replay/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
+- [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 1,563 of 1,977 original logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 414 larger generated/third-party or unsupported files omitted as identified in the manifest. All 34 selected original native PNG paths are present (23 unique images).
+Published: 1,722 of 2,198 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 476 larger generated/third-party or unsupported files omitted as identified in the manifest. All 36 selected original native PNG paths are present (25 unique images).
 
 ## Browse the project
 
@@ -48,14 +48,14 @@ The `Scripts/verify_package.py` and native replay shell scripts expect the **ori
 
 ## Compact evidence archive restoration
 
-The complete private data ZIP is a separate lossless evidence package; the public repository contains only the documented shareable source and evidence snapshot. The private archive is 488,885,546 bytes with SHA-256 `a9f52752f47e3f2e67e1e3483cb95bad8eeabf93f21e1d6a29660cf9b2f74141`. After unzipping that complete package, from its root run:
+The prior 2.477 GHz private data ZIP is a separate lossless evidence package; the public repository now contains the documented 2.490 GHz / FPGA 195 MHz shareable source and evidence snapshot. The private archive is being updated separately. The previous verified archive is 488,885,546 bytes with SHA-256 `a9f52752f47e3f2e67e1e3483cb95bad8eeabf93f21e1d6a29660cf9b2f74141`. After unzipping that complete package, from its root run:
 
 ```sh
 python3 Scripts/restore_duplicate_evidence.py
 sha256sum -c SHA256SUMS
 ```
 
-The restoration script verifies and expands 304 unique history members from one lossless `Research_history/20261224_trials_lossless.tar.xz` payload and restores 147 byte-identical duplicate evidence paths, checking exact SHA-256 identities. The compact archive was checked for CRC integrity, all 1,976 logical hashes, and restoration of missing source/duplicate paths. The accepted 2.477 GHz artifacts remain directly available in the extracted private package. The compressed payload and omitted raw third-party/generated files are not published here; the archival map and publication manifest record their paths and hashes. The restoration command requires the full original package, not a GitHub checkout.
+The restoration script verifies and expands 304 unique history members from one lossless `Research_history/20261224_trials_lossless.tar.xz` payload and restores 147 byte-identical duplicate evidence paths, checking exact SHA-256 identities. The compact archive was checked for CRC integrity, all 1,976 logical hashes, and restoration of missing source/duplicate paths. The accepted 2.477 GHz artifacts remain directly available in that extracted private package. The archived SHA-256 and duplicate maps remain the previously verified private ZIP snapshot until the new private ZIP is finalized; the publication manifest identifies the current public logical source/evidence snapshot. The compressed payload and omitted raw third-party/generated files are not published here; the archival map and publication manifest record their paths and hashes. The restoration command requires the full original package, not a GitHub checkout.
 
 ## Publication boundary
 

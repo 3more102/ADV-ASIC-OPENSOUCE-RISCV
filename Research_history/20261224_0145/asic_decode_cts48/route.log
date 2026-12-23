@@ -1,0 +1,952 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 4 thread(s).
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] /tmp/asic_decode_cts48/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     21
+Number of macros:     636
+Number of vias:       9
+Number of viarulegen: 11
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _01889_ has 150 pins which may impact routing performance. Consider optimization.
+
+Design:                   riscv_core
+Die area:                 ( 0 0 ) ( 64000 64000 )
+Number of track patterns: 32
+Number of DEF vias:       0
+Number of components:     8769
+Number of terminals:      172
+Number of snets:          0
+Number of nets:           8786
+
+[INFO DRT-0167] List of default vias:
+  Layer V1
+    default via: VIA12
+  Layer V2
+    default via: VIA23
+  Layer V3
+    default via: VIA34
+  Layer V4
+    default via: VIA45
+  Layer V5
+    default via: VIA56
+  Layer V6
+    default via: VIA67
+  Layer V7
+    default via: VIA78
+  Layer V8
+    default via: VIA89
+  Layer V9
+    default via: VIA9Pad
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 366.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete Active.
+[INFO DRT-0024]   Complete V0.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete M2.
+[INFO DRT-0024]   Complete V2.
+[INFO DRT-0024]   Complete M3.
+[INFO DRT-0024]   Complete V3.
+[INFO DRT-0024]   Complete M4.
+[INFO DRT-0024]   Complete V4.
+[INFO DRT-0024]   Complete M5.
+[INFO DRT-0024]   Complete V5.
+[INFO DRT-0024]   Complete M6.
+[INFO DRT-0024]   Complete V6.
+[INFO DRT-0024]   Complete M7.
+[INFO DRT-0024]   Complete V7.
+[INFO DRT-0024]   Complete M8.
+[INFO DRT-0024]   Complete V8.
+[INFO DRT-0024]   Complete M9.
+[INFO DRT-0024]   Complete V9.
+[INFO DRT-0024]   Complete Pad.
+[INFO DRT-0033] Active shape region query size = 0.
+[INFO DRT-0033] V0 shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 226592.
+[INFO DRT-0033] V1 shape region query size = 23242.
+[INFO DRT-0033] M2 shape region query size = 7919.
+[INFO DRT-0033] V2 shape region query size = 0.
+[INFO DRT-0033] M3 shape region query size = 0.
+[INFO DRT-0033] V3 shape region query size = 0.
+[INFO DRT-0033] M4 shape region query size = 0.
+[INFO DRT-0033] V4 shape region query size = 0.
+[INFO DRT-0033] M5 shape region query size = 172.
+[INFO DRT-0033] V5 shape region query size = 0.
+[INFO DRT-0033] M6 shape region query size = 0.
+[INFO DRT-0033] V6 shape region query size = 0.
+[INFO DRT-0033] M7 shape region query size = 0.
+[INFO DRT-0033] V7 shape region query size = 0.
+[INFO DRT-0033] M8 shape region query size = 0.
+[INFO DRT-0033] V8 shape region query size = 0.
+[INFO DRT-0033] M9 shape region query size = 0.
+[INFO DRT-0033] V9 shape region query size = 0.
+[INFO DRT-0033] Pad shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2125 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 366 unique inst patterns.
+[INFO DRT-0084]   Complete 8769 groups.
+#scanned instances     = 8769
+#unique  instances     = 366
+#stdCellGenAp          = 11025
+#stdCellValidPlanarAp  = 131
+#stdCellValidViaAp     = 9086
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 32059
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:46, elapsed time = 00:00:28, memory = 459.93 (MB), peak = 460.11 (MB)
+
+[INFO DRT-0157] Number of guides:     88976
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 118 STEP 540 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 118 STEP 540 ;
+[INFO DRT-0028]   Complete Active.
+[INFO DRT-0028]   Complete V0.
+[INFO DRT-0028]   Complete M1.
+[INFO DRT-0028]   Complete V1.
+[INFO DRT-0028]   Complete M2.
+[INFO DRT-0028]   Complete V2.
+[INFO DRT-0028]   Complete M3.
+[INFO DRT-0028]   Complete V3.
+[INFO DRT-0028]   Complete M4.
+[INFO DRT-0028]   Complete V4.
+[INFO DRT-0028]   Complete M5.
+[INFO DRT-0028]   Complete V5.
+[INFO DRT-0028]   Complete M6.
+[INFO DRT-0028]   Complete V6.
+[INFO DRT-0028]   Complete M7.
+[INFO DRT-0028]   Complete V7.
+[INFO DRT-0028]   Complete M8.
+[INFO DRT-0028]   Complete V8.
+[INFO DRT-0028]   Complete M9.
+[INFO DRT-0028]   Complete V9.
+[INFO DRT-0028]   Complete Pad.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete Active (guide).
+[INFO DRT-0035]   Complete V0 (guide).
+[INFO DRT-0035]   Complete M1 (guide).
+[INFO DRT-0035]   Complete V1 (guide).
+[INFO DRT-0035]   Complete M2 (guide).
+[INFO DRT-0035]   Complete V2 (guide).
+[INFO DRT-0035]   Complete M3 (guide).
+[INFO DRT-0035]   Complete V3 (guide).
+[INFO DRT-0035]   Complete M4 (guide).
+[INFO DRT-0035]   Complete V4 (guide).
+[INFO DRT-0035]   Complete M5 (guide).
+[INFO DRT-0035]   Complete V5 (guide).
+[INFO DRT-0035]   Complete M6 (guide).
+[INFO DRT-0035]   Complete V6 (guide).
+[INFO DRT-0035]   Complete M7 (guide).
+[INFO DRT-0035]   Complete V7 (guide).
+[INFO DRT-0035]   Complete M8 (guide).
+[INFO DRT-0035]   Complete V8 (guide).
+[INFO DRT-0035]   Complete M9 (guide).
+[INFO DRT-0035]   Complete V9 (guide).
+[INFO DRT-0035]   Complete Pad (guide).
+[INFO DRT-0036] Active guide region query size = 0.
+[INFO DRT-0036] V0 guide region query size = 0.
+[INFO DRT-0036] M1 guide region query size = 29770.
+[INFO DRT-0036] V1 guide region query size = 0.
+[INFO DRT-0036] M2 guide region query size = 23559.
+[INFO DRT-0036] V2 guide region query size = 0.
+[INFO DRT-0036] M3 guide region query size = 10291.
+[INFO DRT-0036] V3 guide region query size = 0.
+[INFO DRT-0036] M4 guide region query size = 727.
+[INFO DRT-0036] V4 guide region query size = 0.
+[INFO DRT-0036] M5 guide region query size = 304.
+[INFO DRT-0036] V5 guide region query size = 0.
+[INFO DRT-0036] M6 guide region query size = 0.
+[INFO DRT-0036] V6 guide region query size = 0.
+[INFO DRT-0036] M7 guide region query size = 0.
+[INFO DRT-0036] V7 guide region query size = 0.
+[INFO DRT-0036] M8 guide region query size = 0.
+[INFO DRT-0036] V8 guide region query size = 0.
+[INFO DRT-0036] M9 guide region query size = 0.
+[INFO DRT-0036] V9 guide region query size = 0.
+[INFO DRT-0036] Pad guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 487.23 (MB), peak = 486.52 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0185] Post process initialize RPin region query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 40365 vertical wires in 3 frboxes and 24286 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 2961 vertical wires in 3 frboxes and 6182 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:04, memory = 626.48 (MB), peak = 625.86 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 626.48 (MB), peak = 625.86 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:26, memory = 1007.03 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:53, memory = 1230.82 (MB).
+    Completing 30% with 451 violations.
+    elapsed time = 00:01:06, memory = 1260.05 (MB).
+    Completing 40% with 451 violations.
+    elapsed time = 00:01:46, memory = 1339.89 (MB).
+    Completing 50% with 451 violations.
+    elapsed time = 00:02:06, memory = 1464.59 (MB).
+    Completing 60% with 990 violations.
+    elapsed time = 00:02:45, memory = 1524.41 (MB).
+    Completing 70% with 990 violations.
+    elapsed time = 00:03:24, memory = 1577.25 (MB).
+    Completing 80% with 1238 violations.
+    elapsed time = 00:03:43, memory = 1666.11 (MB).
+    Completing 90% with 1238 violations.
+    elapsed time = 00:04:11, memory = 1671.05 (MB).
+    Completing 100% with 1620 violations.
+    elapsed time = 00:04:33, memory = 1449.46 (MB).
+[INFO DRT-0199]   Number of violations = 3408.
+Viol/Layer          M1     V1     M2     V2     M3     V3     M4     V4     M5
+Cut Spacing          0      1      0      0      0      0      0      0      0
+CutSpcTbl            0      0      0      0      0      6      0      1      0
+EOL                  0      0    131      0     15      0      1      0      0
+Metal Spacing       88      0     39      0     14      0      1      0      0
+NS Metal             1      0      0      0      0      0      0      0      0
+Recheck            104      0   1230      0    429      0     23      0      2
+Short               29      1    126     25      4      0      0      0      0
+eolKeepOut           0      0   1080      0     54      0      3      0      0
+[INFO DRT-0267] cpu time = 00:17:22, elapsed time = 00:04:34, memory = 1698.68 (MB), peak = 1792.48 (MB)
+Total wire length = 48956 um.
+Total wire length on LAYER M1 = 432 um.
+Total wire length on LAYER M2 = 18026 um.
+Total wire length on LAYER M3 = 22385 um.
+Total wire length on LAYER M4 = 6004 um.
+Total wire length on LAYER M5 = 2108 um.
+Total wire length on LAYER M6 = 0 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 101487.
+Up-via summary (total 101487):
+
+-----------------
+ Active         0
+     M1     37207
+     M2     58476
+     M3      5197
+     M4       607
+     M5         0
+     M6         0
+     M7         0
+     M8         0
+     M9         0
+-----------------
+           101487
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 3408 violations.
+    elapsed time = 00:00:23, memory = 1876.28 (MB).
+    Completing 20% with 3408 violations.
+    elapsed time = 00:00:41, memory = 1941.80 (MB).
+    Completing 30% with 2524 violations.
+    elapsed time = 00:00:58, memory = 1889.42 (MB).
+    Completing 40% with 2524 violations.
+    elapsed time = 00:01:38, memory = 1933.00 (MB).
+    Completing 50% with 2524 violations.
+    elapsed time = 00:01:54, memory = 1809.60 (MB).
+    Completing 60% with 1681 violations.
+    elapsed time = 00:02:28, memory = 2012.63 (MB).
+    Completing 70% with 1681 violations.
+    elapsed time = 00:02:49, memory = 1970.34 (MB).
+    Completing 80% with 926 violations.
+    elapsed time = 00:03:08, memory = 2028.05 (MB).
+    Completing 90% with 926 violations.
+    elapsed time = 00:03:35, memory = 2068.98 (MB).
+    Completing 100% with 175 violations.
+    elapsed time = 00:03:45, memory = 1931.87 (MB).
+[INFO DRT-0199]   Number of violations = 175.
+Viol/Layer          M1     M2     M3     V3     M4
+CutSpcTbl            0      0      0      1      0
+EOL                  0     14      0      0      1
+Metal Spacing       17      6      0      0      0
+Recheck              0      4      1      0      0
+Short                2      8      1      0      0
+eolKeepOut           0    117      0      0      3
+[INFO DRT-0267] cpu time = 00:14:25, elapsed time = 00:03:47, memory = 1937.89 (MB), peak = 2168.94 (MB)
+Total wire length = 48613 um.
+Total wire length on LAYER M1 = 386 um.
+Total wire length on LAYER M2 = 17611 um.
+Total wire length on LAYER M3 = 22279 um.
+Total wire length on LAYER M4 = 6236 um.
+Total wire length on LAYER M5 = 2100 um.
+Total wire length on LAYER M6 = 0 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98053.
+Up-via summary (total 98053):
+
+----------------
+ Active        0
+     M1    36703
+     M2    55609
+     M3     5101
+     M4      640
+     M5        0
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98053
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 175 violations.
+    elapsed time = 00:00:08, memory = 2134.39 (MB).
+    Completing 20% with 175 violations.
+    elapsed time = 00:00:11, memory = 2120.61 (MB).
+    Completing 30% with 150 violations.
+    elapsed time = 00:00:17, memory = 1937.89 (MB).
+    Completing 40% with 150 violations.
+    elapsed time = 00:00:26, memory = 2137.71 (MB).
+    Completing 50% with 150 violations.
+    elapsed time = 00:00:35, memory = 1937.89 (MB).
+    Completing 60% with 109 violations.
+    elapsed time = 00:00:41, memory = 2137.41 (MB).
+    Completing 70% with 109 violations.
+    elapsed time = 00:00:50, memory = 2222.15 (MB).
+    Completing 80% with 77 violations.
+    elapsed time = 00:00:57, memory = 1937.89 (MB).
+    Completing 90% with 77 violations.
+    elapsed time = 00:01:14, memory = 2233.28 (MB).
+    Completing 100% with 47 violations.
+    elapsed time = 00:01:18, memory = 1937.89 (MB).
+[INFO DRT-0199]   Number of violations = 47.
+Viol/Layer          M1     M2     V3
+CutSpcTbl            0      0      1
+EOL                  0      5      0
+Metal Spacing        7      0      0
+Short                5      2      0
+eolKeepOut           0     27      0
+[INFO DRT-0267] cpu time = 00:04:42, elapsed time = 00:01:20, memory = 1940.89 (MB), peak = 2240.91 (MB)
+Total wire length = 48607 um.
+Total wire length on LAYER M1 = 395 um.
+Total wire length on LAYER M2 = 17592 um.
+Total wire length on LAYER M3 = 22270 um.
+Total wire length on LAYER M4 = 6249 um.
+Total wire length on LAYER M5 = 2100 um.
+Total wire length on LAYER M6 = 0 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98019.
+Up-via summary (total 98019):
+
+----------------
+ Active        0
+     M1    36710
+     M2    55567
+     M3     5084
+     M4      658
+     M5        0
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98019
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 47 violations.
+    elapsed time = 00:00:00, memory = 1940.95 (MB).
+    Completing 20% with 47 violations.
+    elapsed time = 00:00:03, memory = 2129.52 (MB).
+    Completing 30% with 33 violations.
+    elapsed time = 00:00:04, memory = 1940.95 (MB).
+    Completing 40% with 33 violations.
+    elapsed time = 00:00:04, memory = 1940.95 (MB).
+    Completing 50% with 33 violations.
+    elapsed time = 00:00:05, memory = 2133.12 (MB).
+    Completing 60% with 30 violations.
+    elapsed time = 00:00:06, memory = 1940.95 (MB).
+    Completing 70% with 30 violations.
+    elapsed time = 00:00:06, memory = 1940.95 (MB).
+    Completing 80% with 21 violations.
+    elapsed time = 00:00:08, memory = 1940.95 (MB).
+    Completing 90% with 21 violations.
+    elapsed time = 00:00:10, memory = 2144.98 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:12, memory = 1940.95 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:39, elapsed time = 00:00:12, memory = 1940.95 (MB), peak = 2244.07 (MB)
+Total wire length = 48608 um.
+Total wire length on LAYER M1 = 392 um.
+Total wire length on LAYER M2 = 17566 um.
+Total wire length on LAYER M3 = 22272 um.
+Total wire length on LAYER M4 = 6277 um.
+Total wire length on LAYER M5 = 2099 um.
+Total wire length on LAYER M6 = 0 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98024.
+Up-via summary (total 98024):
+
+----------------
+ Active        0
+     M1    36686
+     M2    55551
+     M3     5130
+     M4      657
+     M5        0
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98024
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 48608 um.
+Total wire length on LAYER M1 = 392 um.
+Total wire length on LAYER M2 = 17566 um.
+Total wire length on LAYER M3 = 22272 um.
+Total wire length on LAYER M4 = 6277 um.
+Total wire length on LAYER M5 = 2099 um.
+Total wire length on LAYER M6 = 0 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98024.
+Up-via summary (total 98024):
+
+----------------
+ Active        0
+     M1    36686
+     M2    55551
+     M3     5130
+     M4      657
+     M5        0
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98024
+
+
+[INFO DRT-0267] cpu time = 00:37:10, elapsed time = 00:09:55, memory = 1941.14 (MB), peak = 2244.07 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO RCX-0435] Reading extraction model file /tmp/asic_decode_cts48/multiVT/rcx_patterns.rules ...
+[INFO RCX-0434] Defined process_corner MinMax0 with ext_model_index 0 (using extRulesFile defaults)
+[INFO RCX-0436] RC segment generation riscv_core (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 79783 rc segments
+[INFO RCX-0439] Coupling Cap extraction riscv_core ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 54% of 81144 wires extracted
+[INFO RCX-0442] 100% of 81144 wires extracted
+[INFO RCX-0045] Extract 8784 nets, 88569 rsegs, 88569 caps, 156122 ccs
+[INFO RCX-0443] 8786 nets finished
+FREQUENCY 2477
+worst slack -10.062979
+worst slack -3.132050
+tns -23.835823
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+FREQUENCY 2500
+worst slack -13.777119
+worst slack -3.132050
+tns -93.416245
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+FREQUENCY 2550
+worst slack -21.620289
+worst slack -3.132050
+tns -552.016846
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+FREQUENCY 2600
+worst slack -29.161757
+worst slack -3.132050
+tns -1770.801514
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+FREQUENCY 2650
+worst slack -36.418648
+worst slack -3.132050
+tns -3089.147949
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+FREQUENCY 2700
+worst slack -43.406750
+worst slack -3.132050
+tns -4405.325195
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+_07851_/A                             320.00  339.07  -19.07 (VIOLATED)
+_07763_/A                             320.00  339.05  -19.05 (VIOLATED)
+_07976_/A                             320.00  338.81  -18.81 (VIOLATED)
+_08527_/A                             320.00  338.73  -18.73 (VIOLATED)
+_08516_/A                             320.00  338.69  -18.69 (VIOLATED)
+_07797_/A                             320.00  338.54  -18.54 (VIOLATED)
+_09804_/A                             320.00  337.15  -17.15 (VIOLATED)
+_07858_/A                             320.00  336.73  -16.73 (VIOLATED)
+_09815_/A                             320.00  336.59  -16.59 (VIOLATED)
+_07859_/A                             320.00  336.55  -16.55 (VIOLATED)
+_07864_/A                             320.00  336.31  -16.31 (VIOLATED)
+_07780_/A                             320.00  334.87  -14.87 (VIOLATED)
+_09226_/A                             320.00  331.80  -11.80 (VIOLATED)
+_06871_/A                             320.00  331.79  -11.79 (VIOLATED)
+_09215_/A                             320.00  331.76  -11.76 (VIOLATED)
+_08459_/A                             320.00  331.76  -11.76 (VIOLATED)
+_07855_/A                             320.00  331.60  -11.60 (VIOLATED)
+_06838_/A                             320.00  331.37  -11.37 (VIOLATED)
+_07854_/A                             320.00  331.33  -11.33 (VIOLATED)
+_08448_/A                             320.00  331.19  -11.19 (VIOLATED)
+_06915_/A                             320.00  331.06  -11.06 (VIOLATED)
+_07790_/A                             320.00  331.01  -11.01 (VIOLATED)
+_07868_/A                             320.00  330.99  -10.99 (VIOLATED)
+_07885_/A                             320.00  330.82  -10.82 (VIOLATED)
+_06926_/A                             320.00  330.73  -10.73 (VIOLATED)
+_07870_/A                             320.00  330.41  -10.41 (VIOLATED)
+_07980_/A                             320.00  329.52   -9.52 (VIOLATED)
+_07801_/A                             320.00  328.88   -8.88 (VIOLATED)
+_07777_/A                             320.00  326.95   -6.95 (VIOLATED)
+_07808_/A                             320.00  324.37   -4.37 (VIOLATED)
+_07806_/A1                            320.00  322.07   -2.07 (VIOLATED)
+_07792_/A1                            320.00  321.94   -1.94 (VIOLATED)
+_07765_/A1                            320.00  321.84   -1.84 (VIOLATED)
+_07778_/A1                            320.00  321.78   -1.78 (VIOLATED)
+_07762_/A1                            320.00  320.03   -0.03 (VIOLATED)
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12471_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  47.833725  247.833725 v hold453/Y (BUFx2_ASAP7_75t_R)
+  54.921623  302.755341 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  67.882004  370.637360 ^ hold447/Y (BUFx2_ASAP7_75t_R)
+  33.715836  404.353180 ^ _05552_/Y (AO21x1_ASAP7_75t_R)
+  18.140934  422.494110 ^ hold448/Y (BUFx2_ASAP7_75t_R)
+  16.586954  439.081085 ^ hold14/Y (BUFx2_ASAP7_75t_R)
+   0.068084  439.149170 ^ _12471_/D (DFFHQx4_ASAP7_75t_R)
+             439.149170   data arrival time
+
+ 370.370361  370.370361   clock clk (rise edge)
+   0.000000  370.370361   clock source latency
+   0.000000  370.370361 ^ clk (in)
+  18.938656  389.309021 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  25.661777  414.970795 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  32.502697  447.473511 ^ clkbuf_leaf_19_clk/Y (BUFx8_ASAP7_75t_L)
+   4.229950  451.703461 ^ _12471_/CLK (DFFHQx4_ASAP7_75t_R)
+ -50.000000  401.703461   clock uncertainty
+   0.000000  401.703461   clock reconvergence pessimism
+  -5.961037  395.742401   library setup time
+             395.742401   data required time
+-----------------------------------------------------------------
+             395.742401   data required time
+            -439.149170   data arrival time
+-----------------------------------------------------------------
+             -43.406750   slack (VIOLATED)
+
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12129_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  47.833725  247.833725 v hold453/Y (BUFx2_ASAP7_75t_R)
+  54.921623  302.755341 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  19.609648  322.364990 v _10052_/Y (NOR2x1_ASAP7_75t_R)
+  22.386343  344.751343 v hold205/Y (BUFx2_ASAP7_75t_R)
+  18.411245  363.162598 v hold136/Y (BUFx2_ASAP7_75t_R)
+  19.293818  382.456390 v hold206/Y (BUFx2_ASAP7_75t_R)
+  26.491671  408.948059 v _10053_/Y (AO22x1_ASAP7_75t_R)
+  20.333040  429.281097 v hold394/Y (BUFx2_ASAP7_75t_R)
+  17.827379  447.108490 v hold207/Y (BUFx2_ASAP7_75t_R)
+   0.063810  447.172302 v _12129_/D (DFFHQx4_ASAP7_75t_SL)
+             447.172302   data arrival time
+
+ 370.370361  370.370361   clock clk (rise edge)
+   0.000000  370.370361   clock source latency
+   0.000000  370.370361 ^ clk (in)
+  18.938656  389.309021 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  25.661777  414.970795 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  32.502697  447.473511 ^ clkbuf_leaf_19_clk/Y (BUFx8_ASAP7_75t_L)
+   4.427070  451.900574 ^ _12129_/CLK (DFFHQx4_ASAP7_75t_SL)
+ -50.000000  401.900574   clock uncertainty
+   0.000000  401.900574   clock reconvergence pessimism
+   2.204384  404.104950   library setup time
+             404.104950   data required time
+-----------------------------------------------------------------
+             404.104950   data required time
+            -447.172302   data arrival time
+-----------------------------------------------------------------
+             -43.067356   slack (VIOLATED)
+
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12493_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  47.833725  247.833725 v hold453/Y (BUFx2_ASAP7_75t_R)
+  54.921623  302.755341 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  67.882004  370.637360 ^ hold447/Y (BUFx2_ASAP7_75t_R)
+  40.380421  411.017792 ^ _05600_/Y (AO21x1_ASAP7_75t_R)
+  17.805813  428.823578 ^ hold107/Y (BUFx2_ASAP7_75t_R)
+   0.047240  428.870819 ^ _12493_/D (DFFHQx4_ASAP7_75t_R)
+             428.870819   data arrival time
+
+ 370.370361  370.370361   clock clk (rise edge)
+   0.000000  370.370361   clock source latency
+   0.000000  370.370361 ^ clk (in)
+  18.938656  389.309021 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  25.661777  414.970795 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  33.030079  448.000885 ^ clkbuf_leaf_20_clk/Y (BUFx8_ASAP7_75t_L)
+   2.191580  450.192474 ^ _12493_/CLK (DFFHQx4_ASAP7_75t_R)
+ -50.000000  400.192474   clock uncertainty
+   0.000000  400.192474   clock reconvergence pessimism
+  -6.267009  393.925446   library setup time
+             393.925446   data required time
+-----------------------------------------------------------------
+             393.925446   data required time
+            -428.870819   data arrival time
+-----------------------------------------------------------------
+             -34.945381   slack (VIOLATED)
+
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12490_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  47.833725  247.833725 v hold453/Y (BUFx2_ASAP7_75t_R)
+  54.921623  302.755341 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  67.882004  370.637360 ^ hold447/Y (BUFx2_ASAP7_75t_R)
+  37.993080  408.630432 ^ _05594_/Y (AO21x1_ASAP7_75t_R)
+  18.309660  426.940094 ^ hold131/Y (BUFx2_ASAP7_75t_R)
+   0.091066  427.031158 ^ _12490_/D (DFFHQx4_ASAP7_75t_R)
+             427.031158   data arrival time
+
+ 370.370361  370.370361   clock clk (rise edge)
+   0.000000  370.370361   clock source latency
+   0.000000  370.370361 ^ clk (in)
+  18.938656  389.309021 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  25.661777  414.970795 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  33.030079  448.000885 ^ clkbuf_leaf_20_clk/Y (BUFx8_ASAP7_75t_L)
+   0.691974  448.692871 ^ _12490_/CLK (DFFHQx4_ASAP7_75t_R)
+ -50.000000  398.692871   clock uncertainty
+   0.000000  398.692871   clock reconvergence pessimism
+  -6.358361  392.334503   library setup time
+             392.334503   data required time
+-----------------------------------------------------------------
+             392.334503   data required time
+            -427.031158   data arrival time
+-----------------------------------------------------------------
+             -34.696663   slack (VIOLATED)
+
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12498_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  47.833725  247.833725 v hold453/Y (BUFx2_ASAP7_75t_R)
+  54.921623  302.755341 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  67.882004  370.637360 ^ hold447/Y (BUFx2_ASAP7_75t_R)
+  38.851284  409.488647 ^ _05611_/Y (AO21x1_ASAP7_75t_R)
+  18.543001  428.031647 ^ hold122/Y (BUFx2_ASAP7_75t_R)
+   0.090289  428.121918 ^ _12498_/D (DFFHQx4_ASAP7_75t_R)
+             428.121918   data arrival time
+
+ 370.370361  370.370361   clock clk (rise edge)
+   0.000000  370.370361   clock source latency
+   0.000000  370.370361 ^ clk (in)
+  18.938656  389.309021 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  25.661777  414.970795 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  33.030079  448.000885 ^ clkbuf_leaf_20_clk/Y (BUFx8_ASAP7_75t_L)
+   2.269518  450.270416 ^ _12498_/CLK (DFFHQx4_ASAP7_75t_R)
+ -50.000000  400.270416   clock uncertainty
+   0.000000  400.270416   clock reconvergence pessimism
+  -6.276202  393.994202   library setup time
+             393.994202   data required time
+-----------------------------------------------------------------
+             393.994202   data required time
+            -428.121918   data arrival time
+-----------------------------------------------------------------
+             -34.127728   slack (VIOLATED)
+
+
