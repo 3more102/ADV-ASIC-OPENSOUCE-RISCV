@@ -1,0 +1,150 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline, input buffer upsizing, inactive scan and async FFs",
+  "peak": 2067,
+  "setup": 0.00019,
+  "hold": 0.005366,
+  "area": 21207.0,
+  "drc": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\nmapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.516397,
+      0.005366,
+      0.0
+    ],
+    [
+      2066.0,
+      0.000424,
+      0.005366,
+      0.0
+    ],
+    [
+      2067.0,
+      0.00019,
+      0.005366,
+      0.0
+    ],
+    [
+      2068.0,
+      -4.4e-05,
+      0.005366,
+      -4.4e-05
+    ],
+    [
+      2069.0,
+      -0.000278,
+      0.005366,
+      -0.000278
+    ],
+    [
+      2070.0,
+      -0.000511,
+      0.005366,
+      -0.000511
+    ]
+  ],
+  "inactive_scan_pins": [
+    "_13438_/SE",
+    "_13438_/SI",
+    "_13440_/SE",
+    "_13440_/SI",
+    "_13445_/SE",
+    "_13445_/SI",
+    "_13450_/SE",
+    "_13450_/SI",
+    "_13458_/SE",
+    "_13458_/SI",
+    "_13464_/SE",
+    "_13464_/SI",
+    "_13466_/SE",
+    "_13466_/SI",
+    "_13471_/SE",
+    "_13471_/SI",
+    "_13472_/SE",
+    "_13472_/SI",
+    "_13490_/SE",
+    "_13490_/SI",
+    "_13498_/SE",
+    "_13498_/SI",
+    "_13508_/SE",
+    "_13508_/SI",
+    "_13511_/SE",
+    "_13511_/SI",
+    "_13512_/SE",
+    "_13512_/SI",
+    "_13515_/SE",
+    "_13515_/SI",
+    "_14717_/SE",
+    "_14717_/SI",
+    "_14721_/SE",
+    "_14721_/SI",
+    "_14722_/SE",
+    "_14722_/SI",
+    "_14723_/SE",
+    "_14723_/SI",
+    "_14725_/SE",
+    "_14725_/SI",
+    "_14726_/SE",
+    "_14726_/SI",
+    "_14727_/SE",
+    "_14727_/SI",
+    "_14728_/SE",
+    "_14728_/SI",
+    "_14733_/SE",
+    "_14733_/SI",
+    "lateport__13468_/SE",
+    "lateport__13468_/SI"
+  ],
+  "inactive_scan_count": 50,
+  "inactive_async_pins": [
+    "_12918_/RN",
+    "_12918_/SN",
+    "_12919_/RN",
+    "_12919_/SN",
+    "_14706_/RN",
+    "_14706_/SN",
+    "controlclone__13474_/RN",
+    "controlclone__13474_/SN",
+    "dup__13473_/RN",
+    "dup__13473_/SN"
+  ],
+  "inactive_async_count": 10,
+  "cycles": 16065,
+  "target1000": [
+    1000.0,
+    0.516397,
+    0.005366,
+    0.0
+  ],
+  "next_fail": [
+    2068.0,
+    -4.4e-05,
+    0.005366,
+    -4.4e-05
+  ],
+  "pin_geometry": {
+    "port_count": 172,
+    "moved_outputs": 19,
+    "unchanged_vs_2045": true,
+    "unchanged_die": true
+  },
+  "independent_replay_pass": true,
+  "sha256": {
+    "carry1000.odb": "d054bf248ec320fcc2aff57868d54ab405fdb125b4f251a1b277b78b7c617500",
+    "carry1000.spef": "915fbba5d6734e0b5179451cbe1a634f4b87d786e8e6e7bce0fed4226bb15c07",
+    "carry1000.v": "f7c699e7bbd30d845f00678f4a67f85aa420aa61a8a60d6d17e73afb7513de86",
+    "openroad_native_route.png": "85c389d83461691dc7d3d2c165b1e6c7fe8ab349e7e8b48bb869badbd422d255",
+    "openroad_native_detail.png": "9b00fe1c24e8c24b76f0795becd5528876a47a1e11dce17c0ded0372900cafb1",
+    "carry1000.final_peak.log": "edf55689c19676295e37e32fd7f6c75c03bb1236fe3a5ee8c0f4e54d26de1e9f",
+    "native_timing_cone.png": "1a8fea3cc690bda9c746814e9fdc4ac5dd7f2ddfca427f9bf1bba3f06a64349e",
+    "native_sim_waveform.png": "8b9bca0e9d764d75c672192870d0dea984478c5344a7bf09d92d5bb9d1dfda8b"
+  },
+  "native_archive_sha256": "2d544aa16233c71f7b5d8f4cfdf979ee00100459116dec754d54e7f2ee7f4d29",
+  "independent_replay_sha256": "06c20431d5a7079f0db1ab1808769972b06b67ef9d4eebdc48b54ae4bfb5b3c3"
+}

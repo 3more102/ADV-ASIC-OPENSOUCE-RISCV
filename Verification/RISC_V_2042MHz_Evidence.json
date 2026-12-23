@@ -1,0 +1,211 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline",
+  "peak": 2042,
+  "setup": 9.5e-05,
+  "hold": 0.006164,
+  "area": 21168.0,
+  "drc": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\nmapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.510379,
+      0.006164,
+      0.0
+    ],
+    [
+      1900.0,
+      0.036695,
+      0.006164,
+      0.0
+    ],
+    [
+      1950.0,
+      0.0232,
+      0.006164,
+      0.0
+    ],
+    [
+      2000.0,
+      0.010379,
+      0.006164,
+      0.0
+    ],
+    [
+      2025.0,
+      0.004206,
+      0.006164,
+      0.0
+    ],
+    [
+      2030.0,
+      0.00299,
+      0.006164,
+      0.0
+    ],
+    [
+      2040.0,
+      0.000575,
+      0.006164,
+      0.0
+    ],
+    [
+      2041.0,
+      0.000335,
+      0.006164,
+      0.0
+    ],
+    [
+      2042.0,
+      9.5e-05,
+      0.006164,
+      0.0
+    ],
+    [
+      2043.0,
+      -0.000145,
+      0.006164,
+      -0.000285
+    ],
+    [
+      2044.0,
+      -0.000384,
+      0.006164,
+      -0.001021
+    ],
+    [
+      2045.0,
+      -0.000623,
+      0.006164,
+      -0.002062
+    ],
+    [
+      2046.0,
+      -0.000862,
+      0.006164,
+      -0.003257
+    ],
+    [
+      2047.0,
+      -0.001101,
+      0.006164,
+      -0.00445
+    ],
+    [
+      2048.0,
+      -0.00134,
+      0.006164,
+      -0.005643
+    ],
+    [
+      2049.0,
+      -0.001578,
+      0.006164,
+      -0.006835
+    ],
+    [
+      2050.0,
+      -0.001816,
+      0.006164,
+      -0.008278
+    ],
+    [
+      2060.0,
+      -0.004184,
+      0.006164,
+      -0.032535
+    ],
+    [
+      2080.0,
+      -0.008852,
+      0.006164,
+      -0.124567
+    ],
+    [
+      2100.0,
+      -0.01343,
+      0.006164,
+      -0.324505
+    ]
+  ],
+  "inactive_scan_pins": [
+    "_13440_/SE",
+    "_13440_/SI",
+    "_13445_/SE",
+    "_13445_/SI",
+    "_13471_/SE",
+    "_13471_/SI",
+    "_13508_/SE",
+    "_13508_/SI",
+    "_13512_/SE",
+    "_13512_/SI",
+    "_14717_/SE",
+    "_14717_/SI",
+    "_14721_/SE",
+    "_14721_/SI",
+    "_14722_/SE",
+    "_14722_/SI",
+    "_14723_/SE",
+    "_14723_/SI",
+    "_14725_/SE",
+    "_14725_/SI",
+    "_14727_/SE",
+    "_14727_/SI",
+    "_14733_/SE",
+    "_14733_/SI",
+    "lateport__13468_/SE",
+    "lateport__13468_/SI"
+  ],
+  "inactive_scan_count": 26,
+  "inactive_scan_audit_sha256": "fbc856e5d89da3b6fdf83d4103025930dccdeab949efe916503b23655db20575",
+  "target1000": [
+    1000.0,
+    0.510379,
+    0.006164,
+    0.0
+  ],
+  "next_fail": [
+    2043.0,
+    -0.000145,
+    0.006164,
+    -0.000285
+  ],
+  "cycles": 16065,
+  "sha256": {
+    "carry1000.odb": "a021428122d476f6e0d65c6072832a9e17872641b88732cb18da586cbe058c3a",
+    "carry1000.spef": "08c5635660f607a5499f171e3f19f481b05e2abb40311b20ceb61d350a174e70",
+    "carry1000.v": "c827adfb147dc763496a4e58baad75070db721a29d41a95e4fb7caf994bf0d98",
+    "openroad_native_route.png": "05bfe9251d5619109e3a7f014e3d53873fad1c5e547e80efb82ce3af52cb514d",
+    "openroad_native_detail.png": "8f77e0aadf724aa912687ce69a39896c7eee1f9c130e321fd0e7c3d4ad2d2128",
+    "carry1000.final_peak.log": "de8ec2df8e35e72f7f9d5b16fa2258dd1dcab93ca7f4d193dff03333cd061cac"
+  },
+  "native_archive_sha256": "3c3d8a4b368f19179d9928c6bd057f45704e7c7bb2e1f9d80d342d7370e8e9be",
+  "pin_geometry": {
+    "port_count": 172,
+    "moved_outputs": 19,
+    "unchanged_inputs_clock": true,
+    "unchanged_die": true,
+    "same_layer": true,
+    "min_center_spacing_um": 0.38,
+    "geometry_verified": true,
+    "scope": "educational floorplan with no fixed package pinout; output pin placements changed explicitly"
+  },
+  "routing_layers": {
+    "allowed_signal": "metal2-metal8",
+    "allowed_clock": "metal3-metal8",
+    "native_def_route_segments": {
+      "metal3": 27295,
+      "metal2": 80454,
+      "metal1": 31122,
+      "metal4": 1259,
+      "metal5": 38,
+      "metal6": 1
+    },
+    "scope": "DEF ROUTED/NEW records, not total length"
+  }
+}

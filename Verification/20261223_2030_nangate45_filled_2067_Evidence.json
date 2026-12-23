@@ -1,0 +1,85 @@
+{
+  "technology": "Nangate45",
+  "peak": 2067,
+  "setup_ps": 0.18000000000000002,
+  "hold_ps": 5.5649999999999995,
+  "next_fail_ps": -0.054,
+  "tns_ps": 0,
+  "drc": 0,
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "fillers": 15837,
+  "gds_total": 1,
+  "gds_top": 0,
+  "gds_markers": [
+    {
+      "cell": "SDFF_X1",
+      "category": "'METAL1.5'"
+    }
+  ],
+  "gds_categories": 129,
+  "gds_sha256": "f439bf5dfab5d18f0053dd4dac12a479e592ff49e1e937ceb2b02bc3f48fc1f0",
+  "gds_report_sha256": "6f314140b61581cd9837bd3a97036435b64c7642c839f7e4116ff51092fd5e10",
+  "scope": "Educational TT route/filler and GDS rule-deck; no PDN/LVS/foundry/MCMM or physical board",
+  "native_dir": "ASIC/nangate45_filled_2067",
+  "replay_dir": "Verification/nangate45_filled_2067_replay",
+  "drc_file": "carry1000.drc",
+  "replay_exact_files": [
+    "carry1000.odb",
+    "carry1000.spef",
+    "carry1000.v",
+    "carry1000.drc"
+  ],
+  "sha256": {
+    "carry1000.odb": "92f82984eb964d4d8c03b53fafe6908a9292d8f3b8174bd66e14c5609585e258",
+    "carry1000.spef": "f6f9cd6d44a8bca0ba36585ea8e7fa279bc99883974f0fe15f7162856e6c6481",
+    "carry1000.v": "0dfbfd522ac172ec436318fdcdb8d06c28d984da2595ae6a34124cc0120ca728",
+    "carry1000.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "logic_sha256": "f7c699e7bbd30d845f00678f4a67f85aa420aa61a8a60d6d17e73afb7513de86",
+  "cycles": 16065,
+  "retired": 1563,
+  "unloaded": 2515,
+  "partial": 0,
+  "unconstrained": 52,
+  "inactive_scan": 50,
+  "inactive_async": 10,
+  "rows": {
+    "1000": [
+      516.3870000000001,
+      5.5649999999999995,
+      0.0
+    ],
+    "2066": [
+      0.414,
+      5.5649999999999995,
+      0.0
+    ],
+    "2067": [
+      0.18000000000000002,
+      5.5649999999999995,
+      0.0
+    ],
+    "2068": [
+      -0.054,
+      5.5649999999999995,
+      -0.054
+    ],
+    "2069": [
+      -0.28800000000000003,
+      5.5649999999999995,
+      -0.28800000000000003
+    ],
+    "2070": [
+      -0.521,
+      5.5649999999999995,
+      -0.727
+    ]
+  },
+  "reroute_independent": {
+    "identical_odb": true,
+    "identical_mapped_netlist": true,
+    "identical_spef_except_date": true,
+    "later_spef_sha256": "ace05e03a71d106ab5cabb305e461c2aface45a331e47c4fe85c85960f3cf3b1"
+  }
+}

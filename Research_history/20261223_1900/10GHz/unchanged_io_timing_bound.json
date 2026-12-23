@@ -1,0 +1,11 @@
+{
+  "target_frequency_GHz": 10,
+  "period_ps": 100.0,
+  "output_external_delay_ps": 200.0,
+  "setup_uncertainty_ps": 50.0,
+  "output_required_time_ps": -150,
+  "zero_delay_optimistic_period_lower_bound_ps": 250,
+  "zero_delay_optimistic_frequency_upper_bound_GHz": 4,
+  "scope": "For this single-clock design and original ideal external capture reference, actual registered outputs have nonnegative launch/clock-to-Q/data arrival. Thus output setup at 10GHz cannot meet even ignoring positive delays; not a general PDK or processor performance bound. A distinct real I/O architecture could change the bound, but not a comparable timing result.",
+  "original_sdc_sha256": "91a334bfb364fd910ca8a1caffd20280919758a90587555a89f3a2bf73d25c91"
+}

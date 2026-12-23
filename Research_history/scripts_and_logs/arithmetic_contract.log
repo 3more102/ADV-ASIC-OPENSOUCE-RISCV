@@ -1,0 +1,194 @@
+
+-- Running command `read_verilog arithmetic_contract.v; prep -top arithmetic_contract; sat -prove ok 1 -verify -show-inputs' --
+
+1. Executing Verilog-2005 frontend: arithmetic_contract.v
+Parsing Verilog input from `arithmetic_contract.v' to AST representation.
+Generating RTLIL representation for module `\arithmetic_contract'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \arithmetic_contract
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \arithmetic_contract
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arithmetic_contract.
+<suppressed ~3 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arithmetic_contract.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module arithmetic_contract...
+Found and reported 0 problems.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arithmetic_contract..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arithmetic_contract.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arithmetic_contract'.
+Computing hashes of 26 cells of `\arithmetic_contract'.
+Finding duplicate cells in `\arithmetic_contract'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \arithmetic_contract..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \arithmetic_contract.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arithmetic_contract'.
+Computing hashes of 26 cells of `\arithmetic_contract'.
+Finding duplicate cells in `\arithmetic_contract'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arithmetic_contract..
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arithmetic_contract.
+
+2.7.8. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$6 ($eq).
+Removed top 5 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$7 ($eq).
+Removed top 1 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$8 ($eq).
+Removed top 2 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$9 ($eq).
+Removed top 2 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$13 ($eq).
+Removed top 1 bits (of 7) from port B of cell arithmetic_contract.$arithmetic_contract.v:4$eq$14 ($eq).
+Removed top 7 bits (of 8) from port A of cell arithmetic_contract.$arithmetic_contract.v:5$shl$15 ($shl).
+Removed top 8 bits (of 9) from port B of cell arithmetic_contract.$arithmetic_contract.v:7$sub$16 ($sub).
+Removed top 22 bits (of 32) from port Y of cell arithmetic_contract.$arithmetic_contract.v:7$sub$16 ($sub).
+Removed top 7 bits (of 8) from port B of cell arithmetic_contract.$arithmetic_contract.v:8$sub$20 ($sub).
+Removed top 23 bits (of 32) from port Y of cell arithmetic_contract.$arithmetic_contract.v:8$sub$20 ($sub).
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arithmetic_contract..
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module arithmetic_contract.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\arithmetic_contract'.
+Computing hashes of 26 cells of `\arithmetic_contract'.
+Finding duplicate cells in `\arithmetic_contract'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \arithmetic_contract..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== arithmetic_contract ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+      410 wire bits
+       11 public wires
+      182 public wire bits
+        5 ports
+       98 port bits
+       26 cells
+        2   $add
+        2   $and
+       10   $eq
+        3   $logic_and
+        2   $logic_not
+        1   $mux
+        1   $reduce_bool
+        1   $shl
+        3   $sub
+        1   $xor
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module arithmetic_contract...
+Found and reported 0 problems.
+
+3. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 26 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+Import show expression: \a
+Import show expression: \b
+Import show expression: \instr
+Import show expression: \sub
+
+Solving problem with 2453 variables and 6671 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+

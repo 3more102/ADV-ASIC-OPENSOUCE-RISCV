@@ -1,0 +1,41 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 6 thread(s).
+[INFO RSZ-0094] Found 301 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 301 out of 301 (100.00%) violating endpoints...
+[INFO RSZ-0045] Inserted 26 buffers, 1 to split loads.
+[INFO RSZ-0041] Resized 12 instances.
+[INFO RSZ-0043] Swapped pins on 5 instances.
+[INFO RSZ-0049] Cloned 3 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[WARNING DPL-0038] No 1-site fill cells detected.  To remove 1-site gaps use the -disallow_one_site_gaps flag.
+Placement Analysis
+---------------------------------
+total displacement         47.5 u
+average displacement        0.0 u
+max displacement            3.0 u
+original HPWL          127752.8 u
+legalized HPWL         127780.1 u
+delta HPWL                    0 %
+
+[INFO RSZ-0046] Found 226 endpoints with hold violations.
+[INFO RSZ-0032] Inserted 289 hold buffers.
+[WARNING DPL-0038] No 1-site fill cells detected.  To remove 1-site gaps use the -disallow_one_site_gaps flag.
+Placement Analysis
+---------------------------------
+total displacement        294.2 u
+average displacement        0.0 u
+max displacement            3.6 u
+original HPWL          128058.0 u
+legalized HPWL         128258.2 u
+delta HPWL                    0 %
+
+worst slack -0.055302
+worst slack 0.019120
+tns -2.910716
+Design area 21790 u^2 38% utilization.
+Warning: There are 2 unconstrained endpoints.
+  mem_addr[0]
+  mem_addr[1]

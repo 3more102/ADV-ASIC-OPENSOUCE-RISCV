@@ -1,0 +1,70 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] /tmp/asap7_explore/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+ time 1ps
+ capacitance 1fF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1pW
+ distance 1um
+[INFO RSZ-0046] Found 93 endpoints with hold violations.
+[INFO RSZ-0032] Inserted 88 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement         68.0 u
+average displacement        0.0 u
+max displacement            1.4 u
+original HPWL           37888.9 u
+legalized HPWL          37945.0 u
+delta HPWL                    0 %
+
+worst slack 38.039906
+worst slack 7.919790
+tns 0.000000
+Startpoint: _17580_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: pc[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  28.037891   28.037891 ^ clkbuf_0_clk/Y (BUFx12_ASAP7_75t_R)
+  28.941153   56.979042 ^ clkbuf_2_3_0_clk/Y (BUFx16f_ASAP7_75t_R)
+  27.132452   84.111496 ^ clkbuf_3_7__f_clk/Y (BUFx12_ASAP7_75t_R)
+  50.462494  134.573990 ^ clkbuf_leaf_47_clk/Y (BUFx4_ASAP7_75t_R)
+   1.535813  136.109802 ^ _17580_/CLK (DFFHQNx2_ASAP7_75t_R)
+ 100.464317  236.574127 v _17580_/QN (DFFHQNx2_ASAP7_75t_R)
+  24.775375  261.349487 ^ _09457_/Y (INVx8_ASAP7_75t_R)
+   6.166123  267.515625 ^ pc[2] (out)
+             267.515625   data arrival time
+
+ 555.555542  555.555542   clock clk (rise edge)
+   0.000000  555.555542   clock network delay (propagated)
+ -50.000000  505.555542   clock uncertainty
+   0.000000  505.555542   clock reconvergence pessimism
+-200.000000  305.555511   output external delay
+             305.555511   data required time
+-----------------------------------------------------------------
+             305.555511   data required time
+            -267.515625   data arrival time
+-----------------------------------------------------------------
+              38.039906   slack (MET)
+
+
+Design area 1571 u^2 41% utilization.

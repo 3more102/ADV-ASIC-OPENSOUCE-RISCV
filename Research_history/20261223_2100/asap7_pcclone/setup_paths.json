@@ -1,0 +1,1763 @@
+{"checks": [
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13294_/Q",
+  "endpoint": "mem_addr[9]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/A",
+      "x": 0.000057009,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/Y",
+      "x": 0.000057454,
+      "y": 0.000051705,
+      "arrival": 8.317e-11,
+      "slew": 3.070e-11
+    },
+    {
+      "pin": "_13294_/CLK",
+      "x": 0.000059119,
+      "y": 0.000050085,
+      "arrival": 8.557e-11,
+      "slew": 3.131e-11
+    },
+    {
+      "pin": "_13294_/Q",
+      "x": 0.000060231,
+      "y": 0.000050085,
+      "arrival": 1.726e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[9]",
+      "x": 0.000036684,
+      "y": 0.000063958,
+      "arrival": 1.726e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.726e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.293e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12360_/Q",
+  "endpoint": "fault",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/A",
+      "x": 0.000033303,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000051705,
+      "arrival": 8.304e-11,
+      "slew": 3.025e-11
+    },
+    {
+      "pin": "_12360_/CLK",
+      "x": 0.000030877,
+      "y": 0.000054135,
+      "arrival": 8.535e-11,
+      "slew": 3.084e-11
+    },
+    {
+      "pin": "_12360_/Q",
+      "x": 0.000031989,
+      "y": 0.000054135,
+      "arrival": 1.724e-10,
+      "slew": 2.861e-11
+    },
+    {
+      "pin": "fault",
+      "x": 0.000032172,
+      "y": 0.000063958,
+      "arrival": 1.724e-10,
+      "slew": 2.861e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.724e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.321e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12067_/Q",
+  "endpoint": "mem_valid",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/A",
+      "x": 0.000033303,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000051705,
+      "arrival": 8.304e-11,
+      "slew": 3.025e-11
+    },
+    {
+      "pin": "_12067_/CLK",
+      "x": 0.000031147,
+      "y": 0.000052785,
+      "arrival": 8.529e-11,
+      "slew": 3.080e-11
+    },
+    {
+      "pin": "_12067_/Q",
+      "x": 0.000032259,
+      "y": 0.000052785,
+      "arrival": 1.723e-10,
+      "slew": 2.861e-11
+    },
+    {
+      "pin": "mem_valid",
+      "x": 0.000034284,
+      "y": 0.000063958,
+      "arrival": 1.723e-10,
+      "slew": 2.861e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.723e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.328e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12031_/Q",
+  "endpoint": "mem_wdata[10]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12031_/CLK",
+      "x": 0.000044647,
+      "y": 0.000055485,
+      "arrival": 8.528e-11,
+      "slew": 3.036e-11
+    },
+    {
+      "pin": "_12031_/Q",
+      "x": 0.000045759,
+      "y": 0.000055485,
+      "arrival": 1.721e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[10]",
+      "x": 0.000038508,
+      "y": 0.000063958,
+      "arrival": 1.721e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.721e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.349e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12046_/Q",
+  "endpoint": "mem_wdata[25]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12046_/CLK",
+      "x": 0.000044161,
+      "y": 0.000054945,
+      "arrival": 8.527e-11,
+      "slew": 3.036e-11
+    },
+    {
+      "pin": "_12046_/Q",
+      "x": 0.000045273,
+      "y": 0.000054945,
+      "arrival": 1.721e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[25]",
+      "x": 0.000038316,
+      "y": 0.000063958,
+      "arrival": 1.721e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.721e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.350e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13292_/Q",
+  "endpoint": "mem_addr[7]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/A",
+      "x": 0.000057009,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/Y",
+      "x": 0.000057454,
+      "y": 0.000051705,
+      "arrival": 8.317e-11,
+      "slew": 3.070e-11
+    },
+    {
+      "pin": "_13292_/CLK",
+      "x": 0.000058903,
+      "y": 0.000051165,
+      "arrival": 8.501e-11,
+      "slew": 3.104e-11
+    },
+    {
+      "pin": "_13292_/Q",
+      "x": 0.000060015,
+      "y": 0.000051165,
+      "arrival": 1.720e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[7]",
+      "x": 0.000036588,
+      "y": 0.000063958,
+      "arrival": 1.720e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.720e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.357e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12018_/Q",
+  "endpoint": "mem_wstrb[1]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12018_/CLK",
+      "x": 0.000042541,
+      "y": 0.000051975,
+      "arrival": 8.519e-11,
+      "slew": 3.031e-11
+    },
+    {
+      "pin": "_12018_/Q",
+      "x": 0.000043653,
+      "y": 0.000051975,
+      "arrival": 1.720e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wstrb[1]",
+      "x": 0.000031596,
+      "y": 0.000063958,
+      "arrival": 1.720e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.720e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.360e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13289_/Q",
+  "endpoint": "mem_addr[4]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/A",
+      "x": 0.000057009,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/Y",
+      "x": 0.000057454,
+      "y": 0.000051705,
+      "arrival": 8.317e-11,
+      "slew": 3.070e-11
+    },
+    {
+      "pin": "_13289_/CLK",
+      "x": 0.000058795,
+      "y": 0.000053055,
+      "arrival": 8.483e-11,
+      "slew": 3.097e-11
+    },
+    {
+      "pin": "_13289_/Q",
+      "x": 0.000059907,
+      "y": 0.000053055,
+      "arrival": 1.718e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[4]",
+      "x": 0.000030540,
+      "y": 0.000063958,
+      "arrival": 1.718e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.718e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.377e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12026_/Q",
+  "endpoint": "mem_wdata[5]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_12026_/CLK",
+      "x": 0.000042055,
+      "y": 0.000043875,
+      "arrival": 8.506e-11,
+      "slew": 3.006e-11
+    },
+    {
+      "pin": "_12026_/Q",
+      "x": 0.000043167,
+      "y": 0.000043875,
+      "arrival": 1.718e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[5]",
+      "x": 0.000039372,
+      "y": 0.000063958,
+      "arrival": 1.718e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.718e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.380e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12052_/Q",
+  "endpoint": "mem_wdata[31]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12052_/CLK",
+      "x": 0.000044377,
+      "y": 0.000049815,
+      "arrival": 8.489e-11,
+      "slew": 3.019e-11
+    },
+    {
+      "pin": "_12052_/Q",
+      "x": 0.000045489,
+      "y": 0.000049815,
+      "arrival": 1.717e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[31]",
+      "x": 0.000029004,
+      "y": 0.000063958,
+      "arrival": 1.717e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.717e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.393e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12028_/Q",
+  "endpoint": "mem_wdata[7]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12028_/CLK",
+      "x": 0.000045241,
+      "y": 0.000054135,
+      "arrival": 8.485e-11,
+      "slew": 3.017e-11
+    },
+    {
+      "pin": "_12028_/Q",
+      "x": 0.000046353,
+      "y": 0.000054135,
+      "arrival": 1.716e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[7]",
+      "x": 0.000035340,
+      "y": 0.000063958,
+      "arrival": 1.716e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.716e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.398e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12038_/Q",
+  "endpoint": "mem_wdata[17]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12038_/CLK",
+      "x": 0.000043513,
+      "y": 0.000050895,
+      "arrival": 8.480e-11,
+      "slew": 3.015e-11
+    },
+    {
+      "pin": "_12038_/Q",
+      "x": 0.000044625,
+      "y": 0.000050895,
+      "arrival": 1.715e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[17]",
+      "x": 0.000029388,
+      "y": 0.000063958,
+      "arrival": 1.715e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.715e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.403e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12037_/Q",
+  "endpoint": "mem_wdata[16]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12037_/CLK",
+      "x": 0.000045511,
+      "y": 0.000050895,
+      "arrival": 8.467e-11,
+      "slew": 3.010e-11
+    },
+    {
+      "pin": "_12037_/Q",
+      "x": 0.000046623,
+      "y": 0.000050895,
+      "arrival": 1.714e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[16]",
+      "x": 0.000031500,
+      "y": 0.000063958,
+      "arrival": 1.714e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.714e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.418e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12021_/Q",
+  "endpoint": "mem_wdata[0]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_12021_/CLK",
+      "x": 0.000046051,
+      "y": 0.000050625,
+      "arrival": 8.464e-11,
+      "slew": 3.009e-11
+    },
+    {
+      "pin": "_12021_/Q",
+      "x": 0.000047163,
+      "y": 0.000050625,
+      "arrival": 1.714e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[0]",
+      "x": 0.000029580,
+      "y": 0.000063958,
+      "arrival": 1.714e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.714e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.421e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13293_/Q",
+  "endpoint": "mem_addr[8]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/A",
+      "x": 0.000056955,
+      "y": 0.000046305,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/Y",
+      "x": 0.000057400,
+      "y": 0.000046305,
+      "arrival": 8.311e-11,
+      "slew": 2.945e-11
+    },
+    {
+      "pin": "_13293_/CLK",
+      "x": 0.000059065,
+      "y": 0.000048735,
+      "arrival": 8.467e-11,
+      "slew": 2.972e-11
+    },
+    {
+      "pin": "_13293_/Q",
+      "x": 0.000060177,
+      "y": 0.000048735,
+      "arrival": 1.713e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[8]",
+      "x": 0.000030444,
+      "y": 0.000063958,
+      "arrival": 1.713e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.713e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.429e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12025_/Q",
+  "endpoint": "mem_wdata[4]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_12025_/CLK",
+      "x": 0.000043999,
+      "y": 0.000047655,
+      "arrival": 8.455e-11,
+      "slew": 2.978e-11
+    },
+    {
+      "pin": "_12025_/Q",
+      "x": 0.000045111,
+      "y": 0.000047655,
+      "arrival": 1.712e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[4]",
+      "x": 0.000039276,
+      "y": 0.000063958,
+      "arrival": 1.712e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.712e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.439e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13291_/Q",
+  "endpoint": "mem_addr[6]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/A",
+      "x": 0.000057009,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_56_clk/Y",
+      "x": 0.000057454,
+      "y": 0.000051705,
+      "arrival": 8.317e-11,
+      "slew": 3.070e-11
+    },
+    {
+      "pin": "_13291_/CLK",
+      "x": 0.000058255,
+      "y": 0.000051435,
+      "arrival": 8.406e-11,
+      "slew": 3.077e-11
+    },
+    {
+      "pin": "_13291_/Q",
+      "x": 0.000059367,
+      "y": 0.000051435,
+      "arrival": 1.710e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[6]",
+      "x": 0.000026700,
+      "y": 0.000063958,
+      "arrival": 1.710e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.710e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.460e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13299_/Q",
+  "endpoint": "mem_addr[14]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/A",
+      "x": 0.000039837,
+      "y": 0.000046845,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/Y",
+      "x": 0.000040282,
+      "y": 0.000046845,
+      "arrival": 8.275e-11,
+      "slew": 2.884e-11
+    },
+    {
+      "pin": "_13299_/CLK",
+      "x": 0.000042163,
+      "y": 0.000047115,
+      "arrival": 8.431e-11,
+      "slew": 2.911e-11
+    },
+    {
+      "pin": "_13299_/Q",
+      "x": 0.000043275,
+      "y": 0.000047115,
+      "arrival": 1.708e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[14]",
+      "x": 0.000031020,
+      "y": 0.000063958,
+      "arrival": 1.708e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.708e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.482e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_12029_/Q",
+  "endpoint": "mem_wdata[8]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 8.260e-11,
+      "slew": 2.821e-11
+    },
+    {
+      "pin": "_12029_/CLK",
+      "x": 0.000044809,
+      "y": 0.000056835,
+      "arrival": 8.431e-11,
+      "slew": 2.855e-11
+    },
+    {
+      "pin": "_12029_/Q",
+      "x": 0.000045921,
+      "y": 0.000056835,
+      "arrival": 1.706e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_wdata[8]",
+      "x": 0.000039468,
+      "y": 0.000063958,
+      "arrival": 1.706e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.706e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.498e-11
+},
+{
+  "type": "output_delay",
+  "path_group": "clk",
+  "path_type": "max",
+  "startpoint": "_13313_/Q",
+  "endpoint": "mem_addr[28]",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 8.260e-11,
+      "slew": 2.821e-11
+    },
+    {
+      "pin": "_13313_/CLK",
+      "x": 0.000049345,
+      "y": 0.000056565,
+      "arrival": 8.430e-11,
+      "slew": 2.855e-11
+    },
+    {
+      "pin": "_13313_/Q",
+      "x": 0.000050457,
+      "y": 0.000056565,
+      "arrival": 1.706e-10,
+      "slew": 2.846e-11
+    },
+    {
+      "pin": "mem_addr[28]",
+      "x": 0.000035916,
+      "y": 0.000063958,
+      "arrival": 1.706e-10,
+      "slew": 2.846e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "data_arrival_time": 1.706e-10,
+  "crpr": 0.000e+00,
+  "margin": 2.000e-10,
+  "required_time": 2.056e-10,
+  "slack": 3.499e-11
+}
+]
+}

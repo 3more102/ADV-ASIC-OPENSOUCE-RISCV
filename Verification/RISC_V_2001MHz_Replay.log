@@ -1,0 +1,14 @@
+PASS original archive SHA-256
+Replay outputs: /tmp/tmp.OdErKxgQRc
+PASS exact ODB, SPEF, netlist and original DRT evidence
+               0.500457   slack (MET)
+               0.013036   slack (MET)
+               0.000207   slack (MET)
+               0.013036   slack (MET)
+              -0.000043   slack (VIOLATED)
+               0.013036   slack (MET)
+PASS exact accepted timing, next 1 MHz boundary fails
+PASS unloaded parasitics: 2508
+PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065
+mapped_longer_tb.v:39: $finish called at 160810 (1s)
+PASS 2001 MHz native extracted timing and mapped replay

@@ -1,0 +1,161 @@
+{
+  "old_instances": 8288,
+  "new_instances": 8294,
+  "added": [
+    "idle_tie__12918_",
+    "idle_tie__12919_",
+    "idle_tie__13450_",
+    "idle_tie__13498_",
+    "idle_tie_controlclone__13474_",
+    "idle_tie_dup__13473_"
+  ],
+  "removed": [],
+  "changed": {
+    "_08152_": {
+      "old": [
+        "INV_X2",
+        {
+          "A": "_02458_",
+          "ZN": "_02459_"
+        }
+      ],
+      "new": [
+        "NOR2_X2",
+        {
+          "A1": "net149",
+          "A2": "net51",
+          "ZN": "_02459_"
+        }
+      ]
+    },
+    "_12918_": {
+      "old": [
+        "DFF_X2",
+        {
+          "D": "_00008_[2]",
+          "CK": "clknet_leaf_48_clk",
+          "Q": "rhs_q[2]",
+          "QN": "_05945_"
+        }
+      ],
+      "new": [
+        "DFFRS_X2",
+        {
+          "D": "_00008_[2]",
+          "RN": "idle_tie__12918__net",
+          "SN": "idle_tie__12918__net",
+          "CK": "clknet_leaf_48_clk",
+          "Q": "rhs_q[2]",
+          "QN": "_05945_"
+        }
+      ]
+    },
+    "_12919_": {
+      "old": [
+        "DFF_X2",
+        {
+          "D": "_00008_[3]",
+          "CK": "clknet_leaf_48_clk",
+          "Q": "rhs_q[3]",
+          "QN": "_00123_"
+        }
+      ],
+      "new": [
+        "DFFRS_X2",
+        {
+          "D": "_00008_[3]",
+          "RN": "idle_tie__12919__net",
+          "SN": "idle_tie__12919__net",
+          "CK": "clknet_leaf_48_clk",
+          "Q": "rhs_q[3]",
+          "QN": "_00123_"
+        }
+      ]
+    },
+    "_13450_": {
+      "old": [
+        "DFF_X1",
+        {
+          "D": "_01403_",
+          "CK": "clknet_leaf_53_clk",
+          "Q": "mem_wdata[9]",
+          "QN": "_04719_"
+        }
+      ],
+      "new": [
+        "SDFF_X1",
+        {
+          "D": "_01403_",
+          "SE": "idle_tie__13450__net",
+          "SI": "idle_tie__13450__net",
+          "CK": "clknet_leaf_53_clk",
+          "Q": "mem_wdata[9]",
+          "QN": "_04719_"
+        }
+      ]
+    },
+    "_13498_": {
+      "old": [
+        "DFF_X1",
+        {
+          "D": "_01340_",
+          "CK": "clknet_leaf_34_clk",
+          "Q": "pc[10]",
+          "QN": "_04781_"
+        }
+      ],
+      "new": [
+        "SDFF_X1",
+        {
+          "D": "_01340_",
+          "SE": "idle_tie__13498__net",
+          "SI": "idle_tie__13498__net",
+          "CK": "clknet_leaf_34_clk",
+          "Q": "pc[10]",
+          "QN": "_04781_"
+        }
+      ]
+    },
+    "controlclone__13474_": {
+      "old": [
+        "DFF_X2",
+        {
+          "D": "_00121_",
+          "CK": "clknet_leaf_37_clk",
+          "Q": "controlclone__13474__q"
+        }
+      ],
+      "new": [
+        "DFFRS_X2",
+        {
+          "D": "_00121_",
+          "RN": "idle_tie_controlclone__13474__net",
+          "SN": "idle_tie_controlclone__13474__net",
+          "CK": "clknet_leaf_37_clk",
+          "Q": "controlclone__13474__q"
+        }
+      ]
+    },
+    "dup__13473_": {
+      "old": [
+        "DFF_X2",
+        {
+          "D": "net28",
+          "CK": "clknet_leaf_37_clk",
+          "Q": "dup__13473__Q"
+        }
+      ],
+      "new": [
+        "DFFRS_X2",
+        {
+          "D": "net28",
+          "RN": "idle_tie_dup__13473__net",
+          "SN": "idle_tie_dup__13473__net",
+          "CK": "clknet_leaf_37_clk",
+          "Q": "dup__13473__Q"
+        }
+      ]
+    }
+  },
+  "all_old_ff_connections_preserved": true
+}

@@ -1,0 +1,170 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline, targeted route-only supplemental DRC closure",
+  "peak": 2067,
+  "setup": 0.000186,
+  "hold": 0.005359,
+  "area": 21207,
+  "drc": 0,
+  "supplemental_drc_markers": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\nmapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.516393,
+      0.005359,
+      0.0
+    ],
+    [
+      2066.0,
+      0.00042,
+      0.005359,
+      0.0
+    ],
+    [
+      2067.0,
+      0.000186,
+      0.005359,
+      0.0
+    ],
+    [
+      2068.0,
+      -4.8e-05,
+      0.005359,
+      -4.8e-05
+    ],
+    [
+      2069.0,
+      -0.000282,
+      0.005359,
+      -0.000282
+    ],
+    [
+      2070.0,
+      -0.000515,
+      0.005359,
+      -0.000515
+    ]
+  ],
+  "inactive_scan_pins": [
+    "_13438_/SE",
+    "_13438_/SI",
+    "_13440_/SE",
+    "_13440_/SI",
+    "_13445_/SE",
+    "_13445_/SI",
+    "_13450_/SE",
+    "_13450_/SI",
+    "_13458_/SE",
+    "_13458_/SI",
+    "_13464_/SE",
+    "_13464_/SI",
+    "_13466_/SE",
+    "_13466_/SI",
+    "_13471_/SE",
+    "_13471_/SI",
+    "_13472_/SE",
+    "_13472_/SI",
+    "_13490_/SE",
+    "_13490_/SI",
+    "_13498_/SE",
+    "_13498_/SI",
+    "_13508_/SE",
+    "_13508_/SI",
+    "_13511_/SE",
+    "_13511_/SI",
+    "_13512_/SE",
+    "_13512_/SI",
+    "_13515_/SE",
+    "_13515_/SI",
+    "_14717_/SE",
+    "_14717_/SI",
+    "_14721_/SE",
+    "_14721_/SI",
+    "_14722_/SE",
+    "_14722_/SI",
+    "_14723_/SE",
+    "_14723_/SI",
+    "_14725_/SE",
+    "_14725_/SI",
+    "_14726_/SE",
+    "_14726_/SI",
+    "_14727_/SE",
+    "_14727_/SI",
+    "_14728_/SE",
+    "_14728_/SI",
+    "_14733_/SE",
+    "_14733_/SI",
+    "lateport__13468_/SE",
+    "lateport__13468_/SI"
+  ],
+  "inactive_scan_count": 50,
+  "inactive_async_pins": [
+    "_12918_/RN",
+    "_12918_/SN",
+    "_12919_/RN",
+    "_12919_/SN",
+    "_14706_/RN",
+    "_14706_/SN",
+    "controlclone__13474_/RN",
+    "controlclone__13474_/SN",
+    "dup__13473_/RN",
+    "dup__13473_/SN"
+  ],
+  "inactive_async_count": 10,
+  "cycles": 16065,
+  "target1000": [
+    1000.0,
+    0.516393,
+    0.005359,
+    0.0
+  ],
+  "next_fail": [
+    2068.0,
+    -4.8e-05,
+    0.005359,
+    -4.8e-05
+  ],
+  "pin_geometry": {
+    "port_count": 172,
+    "moved_outputs": 19,
+    "unchanged_vs_2067_pre_drc": true,
+    "unchanged_die": true
+  },
+  "independent_replay_pass": true,
+  "route_only": true,
+  "native_supplemental_replay_pass": true,
+  "sha256": {
+    "carry1000.odb": "d395e41a2cefc65b0ad5e23880a79000bfa0c7ee789d490a5fb8a3a93d602079",
+    "carry1000.spef": "dbc3820f86ace762e82115953998e7ab7846284f81bcfe5f2e140f4bad9c76ec",
+    "carry1000.v": "f7c699e7bbd30d845f00678f4a67f85aa420aa61a8a60d6d17e73afb7513de86",
+    "openroad_native_route.png": "ef659e7ed8318c8ba7ce7765c63e43e008fba0752304ff9983a800eb5b994337",
+    "openroad_native_detail.png": "cd4b1c804561190f3452fcfc5f23708fc2e46553bfdc30fd5a0cb024ff250a1c",
+    "carry1000.final_peak.log": "8b11345d6077e2032116acbfd1e3b03374f1b73da9243230b0bcb4f77569f4e8",
+    "native_timing_cone.png": "320e1c8e0be3eb12848aec49d1893f7d7e84d174e0ec9dd4604d084a90de6442",
+    "native_sim_waveform.png": "8b9bca0e9d764d75c672192870d0dea984478c5344a7bf09d92d5bb9d1dfda8b",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "actual_route.def": "f4057e35fd0dd2f94916013853061c8fc1f804b0437958cdb775fa88b0116694"
+  },
+  "native_archive_sha256": "d772eb32f929110d1da3e343362f6020e9aeb5bdeb9cd12447e07a7e3a933f0d",
+  "independent_replay_sha256": "b09436fd1ce1462e5644551d8936cd29200cb7e98cdc3f679808ae07c5ce51a6",
+  "klayout_filled_count": 15837,
+  "klayout_total": 1,
+  "klayout_top_level_markers": 0,
+  "klayout_stock_cell_markers": [
+    {
+      "cell": "SDFF_X1",
+      "category": "METAL1.5",
+      "count": 1
+    }
+  ],
+  "filled_gds_sha256": "a59435b178a11f7f7025e857320b6ed0d5051c934a9e142cade3daee7c508476",
+  "filled_reextracted_same_peak": true,
+  "filled_native_supplemental_markers": 17,
+  "filled_native_marker_type": "signal-to-filler Metal1 Short",
+  "fully_signoff_clean": false
+}

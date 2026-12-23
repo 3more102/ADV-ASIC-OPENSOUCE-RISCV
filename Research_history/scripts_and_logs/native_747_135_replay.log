@@ -1,0 +1,11 @@
+Evidence directory: /tmp/tmp.Cqbyu0ne6Y
+RISC_V_750Resize_Native_Candidate.tar.gz: OK
+RISC_V_PCFront_Native_Route.tar.gz: OK
+ELECTRICAL_VIOLATORS_BEGIN
+ELECTRICAL_VIOLATORS_END
+               0.000301   slack (MET)
+               0.004060   slack (MET)
+PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=6313
+/workspace/scratch/28f8c030598d/riscv-own/mapped_tb.v:39: $finish called at 63220 (1s)
+routed.fasm: OK
+PASS native 747 MHz ASIC + strict 135 MHz FPGA replay

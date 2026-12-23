@@ -1,0 +1,37 @@
+{
+  "device": "xc7z020clg400-3",
+  "clock_to_q_ps": 258,
+  "routing_arcs": [
+    {
+      "from_": "u.$auto$ff.cc:337:slice$7649/Q",
+      "to": "u.$abc$101220$lut$aiger101219$9362/A5",
+      "report_delay_ps": 1953.999996,
+      "native_sdf_typ_ps": 1954.0
+    },
+    {
+      "from_": "u.$abc$101220$lut$aiger101219$9362/O6",
+      "to": "u.$abc$101220$lut$aiger101219$9366/A1",
+      "report_delay_ps": 915.000021,
+      "native_sdf_typ_ps": 915.0
+    },
+    {
+      "from_": "u.$abc$101220$lut$aiger101219$9366/O6",
+      "to": "u.$auto$abc_ops_reintegrate.cc:772:reintegrate$101266/A3",
+      "report_delay_ps": 514.999986,
+      "native_sdf_typ_ps": 515.0
+    },
+    {
+      "from_": "u.$auto$abc_ops_reintegrate.cc:772:reintegrate$101266/O5",
+      "to": "u.$auto$ff.cc:337:slice$7337/D",
+      "report_delay_ps": 15.0,
+      "native_sdf_typ_ps": 15.0
+    }
+  ],
+  "critical_path_report_sum_ns": 4.024999990127981,
+  "computed_MHz": 248.4472055783045,
+  "native_report_MHz": 248.44720458984375,
+  "native_constraint_MHz": 245.09803771972656,
+  "native_fasm_sha256": "4a6dc7b418289151ee041b7ebc6450673b734f6e804978a9a35576cd877b6470",
+  "sdf_sha256": "a15a74eea3d3c2a2c7c75cfcf731cbeafd64b2ec3bcf1e9351756f64f583d181",
+  "scope": "separate nextpnr X-Ray speed-grade scaled timing model; native strict internal setup, not board or same-grade architectural improvement"
+}

@@ -1,0 +1,156 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline; tied inactive DFFRS-X2 and scan FFs, parallel NOR",
+  "peak": 2045,
+  "setup": 1.1e-05,
+  "hold": 0.006276,
+  "area": 21182,
+  "drc": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\n/tmp/RISCV_DATA_PACKAGE/ASIC/native/mapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.511014,
+      0.006276,
+      0.0
+    ],
+    [
+      2042.0,
+      0.00073,
+      0.006276,
+      0.0
+    ],
+    [
+      2043.0,
+      0.00049,
+      0.006276,
+      0.0
+    ],
+    [
+      2044.0,
+      0.000251,
+      0.006276,
+      0.0
+    ],
+    [
+      2045.0,
+      1.1e-05,
+      0.006276,
+      0.0
+    ],
+    [
+      2046.0,
+      -0.000228,
+      0.006276,
+      -0.000228
+    ],
+    [
+      2047.0,
+      -0.000466,
+      0.006276,
+      -0.000466
+    ],
+    [
+      2050.0,
+      -0.001181,
+      0.006276,
+      -0.001625
+    ]
+  ],
+  "inactive_scan_pins": [
+    "_13440_/SE",
+    "_13440_/SI",
+    "_13445_/SE",
+    "_13445_/SI",
+    "_13450_/SE",
+    "_13450_/SI",
+    "_13471_/SE",
+    "_13471_/SI",
+    "_13498_/SE",
+    "_13498_/SI",
+    "_13508_/SE",
+    "_13508_/SI",
+    "_13512_/SE",
+    "_13512_/SI",
+    "_14717_/SE",
+    "_14717_/SI",
+    "_14721_/SE",
+    "_14721_/SI",
+    "_14722_/SE",
+    "_14722_/SI",
+    "_14723_/SE",
+    "_14723_/SI",
+    "_14725_/SE",
+    "_14725_/SI",
+    "_14727_/SE",
+    "_14727_/SI",
+    "_14733_/SE",
+    "_14733_/SI",
+    "lateport__13468_/SE",
+    "lateport__13468_/SI"
+  ],
+  "inactive_scan_count": 30,
+  "inactive_async_pins": [
+    "_12918_/RN",
+    "_12918_/SN",
+    "_12919_/RN",
+    "_12919_/SN",
+    "controlclone__13474_/RN",
+    "controlclone__13474_/SN",
+    "dup__13473_/RN",
+    "dup__13473_/SN"
+  ],
+  "inactive_async_count": 8,
+  "cycles": 16065,
+  "target1000": [
+    1000.0,
+    0.511014,
+    0.006276,
+    0.0
+  ],
+  "next_fail": [
+    2046.0,
+    -0.000228,
+    0.006276,
+    -0.000228
+  ],
+  "pin_geometry": {
+    "port_count": 172,
+    "moved_outputs": 19,
+    "unchanged_inputs_clock": true,
+    "unchanged_die": true,
+    "same_layer": true,
+    "min_center_spacing_um": 0.38,
+    "geometry_verified": true,
+    "scope": "educational floorplan with no fixed package pinout; output pin placements changed explicitly",
+    "unchanged_vs_2042": true
+  },
+  "routing_layers": {
+    "allowed_signal": "metal2-metal8",
+    "allowed_clock": "metal3-metal8",
+    "native_def_route_segments": {
+      "metal3": 27380,
+      "metal2": 80557,
+      "metal1": 31137,
+      "metal4": 1271,
+      "metal5": 38,
+      "metal6": 1
+    },
+    "scope": "DEF ROUTED/NEW records, not total length"
+  },
+  "sha256": {
+    "carry1000.odb": "b854f3719a9859d36f4e3d706f2348d3af9be47568ea6962434ba43810ed1831",
+    "carry1000.spef": "6b110e347aa4cb54e62b1038d5bc040e99cedfe37c1d8674dcf1efec39f012fc",
+    "carry1000.v": "e693a4159585ceca2ec8828d290c057458b345866635b85f7c18f56b2373887d",
+    "openroad_native_route.png": "a32f9f6301345b83dd0edfd2aa99009ead7ae053befa5b419b1a37aadc1a7459",
+    "openroad_native_detail.png": "5e3bffc29ddc361b13d3d47833490656b7cf9b222c2848c3b658f769828fb90c",
+    "carry1000.final_peak.log": "69f5b379a9692aa86ca6b7938c14e71f47cbdeec4c69ac5710720a544e285604",
+    "native_timing_cone.png": "42a699a2eee8074090ae425972b1a4867646099b66c675cf8c874425ee2e4e8d",
+    "native_sim_waveform.png": "8b9bca0e9d764d75c672192870d0dea984478c5344a7bf09d92d5bb9d1dfda8b"
+  },
+  "native_archive_sha256": "543757ceebb07fc526fd58083867867d68051b93b2f76b4382d0acb28c9d65ed"
+}

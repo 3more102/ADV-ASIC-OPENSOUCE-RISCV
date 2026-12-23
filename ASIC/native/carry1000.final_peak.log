@@ -1,0 +1,93 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+ELECTRICAL_VIOLATORS_BEGIN
+ELECTRICAL_VIOLATORS_END
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_14679_/Q                               0.198535    0.125010    0.073525 (MET)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+_13828_/Q                             121.154999  119.149864    2.005137 (MET)
+
+                                        Required      Actual
+Pin                                        Width       Width       Slack
+------------------------------------------------------------------------
+_13498_/CK (high)                       0.067899    0.231525    0.163626 (MET)
+
+SETUP_PATH
+Startpoint: _13439_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_wstrb[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.032778    0.032778 ^ clkbuf_0_clk/Z (BUF_X16)
+   0.053150    0.085928 ^ clkbuf_3_7__f_clk/Z (BUF_X16)
+   0.031516    0.117444 ^ fastdata_leaf/Z (BUF_X4)
+   0.000317    0.117761 ^ _13439_/CK (DFF_X1)
+   0.113237    0.230999 ^ _13439_/Q (DFF_X1)
+   0.002608    0.233607 ^ mem_wstrb[2] (out)
+               0.233607   data arrival time
+
+   0.483793    0.483793   clock clk (rise edge)
+   0.000000    0.483793   clock network delay (propagated)
+  -0.050000    0.433793   clock uncertainty
+   0.000000    0.433793   clock reconvergence pessimism
+  -0.200000    0.233793   output external delay
+               0.233793   data required time
+-----------------------------------------------------------------
+               0.233793   data required time
+              -0.233607   data arrival time
+-----------------------------------------------------------------
+               0.000186   slack (MET)
+
+
+HOLD_PATH
+Startpoint: instr[6] (input port clocked by clk)
+Endpoint: _13779_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+   0.080000    0.080000 ^ input external delay
+   0.000000    0.080000 ^ instr[6] (in)
+   0.043539    0.123539 ^ hold164/Z (BUF_X2)
+   0.022542    0.146081 v _09936_/ZN (NOR4_X1)
+   0.031616    0.177697 ^ _09947_/ZN (AOI21_X1)
+   0.008980    0.186676 v _09958_/ZN (INV_X1)
+   0.000066    0.186742 v _13779_/D (DFF_X2)
+               0.186742   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.032778    0.032778 ^ clkbuf_0_clk/Z (BUF_X16)
+   0.053150    0.085928 ^ clkbuf_3_7__f_clk/Z (BUF_X16)
+   0.039388    0.125316 ^ clkbuf_leaf_51_clk/Z (BUF_X8)
+   0.002054    0.127370 ^ _13779_/CK (DFF_X2)
+   0.050000    0.177370   clock uncertainty
+   0.000000    0.177370   clock reconvergence pessimism
+   0.004013    0.181383   library hold time
+               0.181383   data required time
+-----------------------------------------------------------------
+               0.181383   data required time
+              -0.186742   data arrival time
+-----------------------------------------------------------------
+               0.005359   slack (MET)
+
+

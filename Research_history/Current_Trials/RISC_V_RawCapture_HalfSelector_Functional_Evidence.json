@@ -1,0 +1,25 @@
+{
+  "raw_capture": {
+    "source_sha256": "3d7be067f06fde29acb87218d6379353a74ee3b444ac9dd7ae99932a01b49cfa",
+    "RTL_tests": {
+      "lazy_tb": "PASS PIPE=2 retired=1563 checked_register_values=50016 total_cycles=17628\n/tmp/raw_capture_test/lazy_tb.v:40: $finish called at 176480 (1s)\n",
+      "program_tb": "PASS fetched program PIPE=2 retired=206 cycles=2182 sum=1596 data=16 fib values\n/tmp/raw_capture_test/program_tb.v:40: $finish called at 21850 (1s)\n",
+      "negative_tb": "PASS PIPE=2 10 illegal/misaligned cases plus stalled-memory/reset\n/tmp/raw_capture_test/negative_tb.v:42: $finish called at 2230 (1s)\n",
+      "carry_reset_directed_tb": "PASS 32 directed reset interruptions at all ALU/load pipeline phases\n/tmp/raw_capture_test/carry_reset_directed_tb.v:28: $finish called at 6580 (1s)\n",
+      "transaction_miter": "PASS 1563 transaction equivalence cases, 50016 register-value pairs, 1..5 bus stall cycles, exact added cycles 1563\n/tmp/raw_capture_test/transaction_miter.v:40: $finish called at 176270 (1s)\n"
+    },
+    "heldout": "PASS PIPE=2 retired=10063 checked_register_values=322016 total_cycles=113258\n/tmp/raw_capture_test/lazy_tb.v:40: $finish called at 1132780 (1s)\n",
+    "latency_note": "one extra cycle per retired instruction; exact event sequence checked with 1..5 stalls"
+  },
+  "FPGA_half_selector": {
+    "source_sha256": "9e16794f87a3cdcd0fb63e2bd0dec98be624dbdb0a882a4f63107862132ba344",
+    "mapped_explicit_FDRE_count": 124,
+    "RTL_mapped_tests": {
+      "lazy_tb": "PASS PIPE=2 retired=1563 checked_register_values=50016 total_cycles=12752\n/tmp/extreme_bankselect_half_dxg_aq5u/lazy_tb_long.v:40: $finish called at 127680 (1s)\n",
+      "program_tb": "PASS fetched program PIPE=2 retired=206 cycles=1543 sum=1596 data=16 fib values\n/workspace/scratch/28f8c030598d/riscv-own/program_tb.v:40: $finish called at 15460 (1s)\n",
+      "negative_tb": "PASS PIPE=2 10 illegal/misaligned cases plus stalled-memory/reset\n/workspace/scratch/28f8c030598d/riscv-own/negative_tb.v:42: $finish called at 1370 (1s)\n",
+      "miter": "PASS 20000 cycle protocol equivalence; completed bus samples=217, fault samples=1598 retired=1831\n/workspace/scratch/28f8c030598d/riscv-own/ungated/miter/tb.v:31: $finish called at 200020 (1s)\n",
+      "wrapper": "PASS FPGA wrapper PIPE=0 retired=1563 signature_registers=32\n/tmp/extreme_bankselect_half_dxg_aq5u/fpga_tb_long.v:47: $finish called at 163150 (1s)\n"
+    }
+  }
+}

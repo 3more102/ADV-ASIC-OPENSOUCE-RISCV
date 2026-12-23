@@ -1,0 +1,1645 @@
+{
+  "scope": "Independent core, single corner TT, FPGA internal setup only",
+  "asic_files": {
+    "electrical_eco_global.odb": "32c37debaf9e5fdf2a79b93e2e76e0a9c69ec0c29b05e4eb4f8a65430f9efa9e",
+    "electrical_eco.v": "4a354f6ef6bdbd7a32d53498e7142366258cde23f2a775feb23b024a8e77480a",
+    "joint.spef": "e7a1faf8b6028c800829f2dc81eb06e0a5488cc2af8dd7b2a7fca887d0c85275",
+    "joint.odb": "84637de9539f547d80a985ddad0adc9f34cc2d21b0d1a0c8b2a39af27323ecae",
+    "electrical_eco_layout.csv": "4386e4a9258c4dd96e72c236d3353348cdbb6de569b19685714648a9ca2a620c",
+    "electrical_eco.spef": "1d225137233ca585c1879b743e966c7eb37e9bd83c2f5b42776acc19cb3f8b72",
+    "electrical_eco.odb": "6ca9f90cd8ae8d5f21989770dfb8311b8d3e2936c469576cd20f8d11276b556c"
+  },
+  "asic_runs": {
+    "electrical_eco.drc": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": ""
+    },
+    "electrical_eco.function.log": {
+      "sha256": "cc05278899403098a7ab6ea804cd1397b36cbad87a4d12a7f123bf060f4a87ef",
+      "text": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=5907\nmapped_tb.v:39: $finish called at 59160 (1s)\n"
+    },
+    "electrical_eco.function.exit": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "text": "0\n"
+    },
+    "electrical_eco.freq.log": {
+      "sha256": "ebed50fb38c9d5120be38490edec3964685ac2daebc371dd97180e6272720298",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\n[INFO ORD-0030] Using 2 thread(s).\nFREQUENCY 575\nworst slack 0.031169\nworst slack 0.018247\ntns 0.000000\nFREQUENCY 580\nworst slack 0.016176\nworst slack 0.018247\ntns 0.000000\nFREQUENCY 583\nworst slack 0.007304\nworst slack 0.018247\ntns 0.000000\nFREQUENCY 584\nworst slack 0.004367\nworst slack 0.018247\ntns 0.000000\nFREQUENCY 585\nworst slack 0.001440\nworst slack 0.018247\ntns 0.000000\nFREQUENCY 586\nworst slack -0.001477\nworst slack 0.018247\ntns -0.001477\nFREQUENCY 587\nworst slack -0.004384\nworst slack 0.018247\ntns -0.004829\nFREQUENCY 590\nworst slack -0.013046\nworst slack 0.018247\ntns -0.026462\nFREQUENCY 600\nworst slack -0.041295\nworst slack 0.018247\ntns -0.138381\n"
+    },
+    "electrical_eco.final_electrical.log": {
+      "sha256": "e7124ac58acb8738e740e4057bb8b2169ac433a700f20ae50f86fa7573e62f80",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\n[INFO ORD-0030] Using 2 thread(s).\nELECTRICAL_VIOLATORS_BEGIN\nELECTRICAL_VIOLATORS_END\nmax slew\n\nPin                                        Limit        Slew       Slack\n------------------------------------------------------------------------\n_12975_/ZN                              0.198535    0.175987    0.022548 (MET)\n\nmax capacitance\n\nPin                                        Limit         Cap       Slack\n------------------------------------------------------------------------\n_08814_/ZN                             11.482200   10.515991    0.966209 (MET)\n\n                                        Required      Actual\nPin                                        Width       Width       Slack\n------------------------------------------------------------------------\n_16022_/CK (low)                        0.080862    0.842495    0.761632 (MET)\n\nSETUP_PATH\nStartpoint: _15923_ (rising edge-triggered flip-flop clocked by clk)\nEndpoint: _15888_ (rising edge-triggered flip-flop clocked by clk)\nPath Group: clk\nPath Type: max\n\n      Delay        Time   Description\n-----------------------------------------------------------------\n   0.000000    0.000000   clock clk (rise edge)\n   0.000000    0.000000   clock source latency\n   0.000000    0.000000 ^ clk (in)\n   0.089492    0.089492 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.079667    0.169159 ^ clkbuf_4_9_0_clk/Z (CLKBUF_X3)\n   0.045893    0.215052 ^ clkbuf_leaf_181_clk/Z (CLKBUF_X3)\n   0.000146    0.215198 ^ _15923_/CK (DFF_X2)\n   0.167047    0.382245 ^ _15923_/Q (DFF_X2)\n   0.033996    0.416241 ^ max_cap108/Z (BUF_X16)\n   0.088445    0.504686 ^ _08794_/Z (XOR2_X2)\n   0.047075    0.551761 ^ _08796_/ZN (XNOR2_X2)\n   0.019778    0.571540 v _08798_/ZN (AOI21_X2)\n   0.048281    0.619820 ^ _08801_/ZN (OAI21_X1)\n   0.023449    0.643269 v _08803_/ZN (AOI21_X2)\n   0.039644    0.682913 ^ _08806_/ZN (OAI21_X2)\n   0.020640    0.703553 v _08812_/ZN (AOI211_X2)\n   0.152226    0.855779 ^ _08814_/ZN (OAI33_X1)\n   0.036482    0.892260 v _08816_/ZN (OAI211_X2)\n   0.052662    0.944922 v _08818_/ZN (AND3_X1)\n   0.137283    1.082205 ^ _08820_/ZN (OAI33_X1)\n   0.035435    1.117640 v _08822_/ZN (AOI21_X2)\n   0.056376    1.174016 ^ _08825_/ZN (OAI211_X1)\n   0.033672    1.207688 v _08826_/ZN (NAND3_X1)\n   0.035904    1.243592 ^ _08827_/ZN (NAND2_X1)\n   0.023614    1.267206 v _08828_/ZN (AOI21_X2)\n   0.043418    1.310624 ^ _08831_/ZN (OAI211_X2)\n   0.029701    1.340325 v _08834_/ZN (NAND3_X2)\n   0.049961    1.390286 ^ _08852_/ZN (OAI21_X1)\n   0.018102    1.408388 v _08856_/ZN (NAND2_X1)\n   0.020974    1.429362 ^ _08857_/ZN (NAND2_X1)\n   0.019245    1.448607 v _08858_/ZN (INV_X1)\n   0.046700    1.495307 ^ _08860_/ZN (AOI211_X2)\n   0.022045    1.517352 v _08861_/ZN (AOI21_X2)\n   0.045983    1.563335 ^ _08862_/ZN (OAI21_X1)\n   0.034232    1.597567 v _08863_/ZN (NAND2_X1)\n   0.043225    1.640793 ^ _08882_/ZN (OAI211_X1)\n   0.048700    1.689493 ^ _08885_/ZN (XNOR2_X1)\n   0.017530    1.707023 v _08948_/ZN (AOI221_X2)\n   0.053066    1.760089 ^ _08949_/ZN (AOI21_X1)\n   0.019046    1.779136 v _08950_/ZN (AOI211_X1)\n   0.061178    1.840314 ^ _08951_/ZN (AOI211_X1)\n   0.000031    1.840344 ^ _15888_/D (DFF_X1)\n               1.840344   data arrival time\n\n   1.709402    1.709402   clock clk (rise edge)\n   0.000000    1.709402   clock source latency\n   0.000000    1.709402 ^ clk (in)\n   0.089492    1.798894 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.082984    1.881878 ^ clkbuf_4_12_0_clk/Z (CLKBUF_X3)\n   0.047076    1.928954 ^ clkbuf_leaf_80_clk/Z (CLKBUF_X3)\n   0.000190    1.929144 ^ _15888_/CK (DFF_X1)\n  -0.050000    1.879144   clock uncertainty\n   0.000000    1.879144   clock reconvergence pessimism\n  -0.037359    1.841785   library setup time\n               1.841785   data required time\n-----------------------------------------------------------------\n               1.841785   data required time\n              -1.840344   data arrival time\n-----------------------------------------------------------------\n               0.001440   slack (MET)\n\n\nHOLD_PATH\nStartpoint: instr[31] (input port clocked by clk)\nEndpoint: _15974_ (rising edge-triggered flip-flop clocked by clk)\nPath Group: clk\nPath Type: min\n\n      Delay        Time   Description\n-----------------------------------------------------------------\n   0.000000    0.000000   clock clk (rise edge)\n   0.000000    0.000000   clock network delay (propagated)\n   0.080000    0.080000 ^ input external delay\n   0.000000    0.080000 ^ instr[31] (in)\n   0.027030    0.107030 ^ hold172/Z (CLKBUF_X1)\n   0.040273    0.147303 ^ hold50/Z (CLKBUF_X1)\n   0.082219    0.229522 ^ hold173/Z (CLKBUF_X1)\n   0.026864    0.256386 v _15370_/ZN (AOI22_X1)\n   0.028414    0.284800 v hold174/Z (CLKBUF_X1)\n   0.010497    0.295297 ^ _15372_/ZN (INV_X1)\n   0.000018    0.295315 ^ _15974_/D (DFF_X2)\n               0.295315   data arrival time\n\n   0.000000    0.000000   clock clk (rise edge)\n   0.000000    0.000000   clock source latency\n   0.000000    0.000000 ^ clk (in)\n   0.089492    0.089492 ^ clkbuf_0_clk/Z (CLKBUF_X3)\n   0.082984    0.172477 ^ clkbuf_4_12_0_clk/Z (CLKBUF_X3)\n   0.046617    0.219093 ^ clkbuf_leaf_123_clk/Z (CLKBUF_X3)\n   0.000139    0.219232 ^ _15974_/CK (DFF_X2)\n   0.050000    0.269232   clock uncertainty\n   0.000000    0.269232   clock reconvergence pessimism\n   0.007836    0.277068   library hold time\n               0.277068   data required time\n-----------------------------------------------------------------\n               0.277068   data required time\n              -0.295315   data arrival time\n-----------------------------------------------------------------\n               0.018247   slack (MET)\n\n\n"
+    },
+    "electrical_eco_retry.tcl": {
+      "sha256": "d238317343842d889fbb4a864ef4de46b89fb7a6962d1a57949e52b858512eb1",
+      "text": "set_thread_count 2\nset platform $::env(PLATFORM)\nread_liberty $platform/lib/NangateOpenCellLibrary_typical.lib\nread_db joint.odb\nread_sdc ../../flow.sdc\nsource $platform/setRC.tcl\nread_spef joint.spef\nset_propagated_clock [all_clocks]\nset_routing_layers -signal metal2-metal6 -clock metal3-metal6\n# Guard existing final route: only this in-memory copy is changed.\nglobal_route -start_incremental\nrepair_design -cap_margin 4 -slew_margin 0 -max_utilization 65\ndetailed_placement\nglobal_route -end_incremental\nestimate_parasitics -global_routing\nreport_worst_slack -max -digits 6\nreport_worst_slack -min -digits 6\nwrite_db electrical_eco_global.odb\ndetailed_route -output_drc electrical_eco.drc -or_seed 17 -droute_end_iter 15\nwrite_db electrical_eco.odb\nwrite_verilog electrical_eco.v\nextract_parasitics -ext_model_file $platform/rcx_patterns.rules\nwrite_spef electrical_eco.spef\nread_spef electrical_eco.spef\nreport_worst_slack -max -digits 6\nreport_worst_slack -min -digits 6\nreport_tns -digits 6\nreport_check_types -violators -max_slew -max_capacitance -min_pulse_width\nreport_design_area\nexit\n"
+    },
+    "final_electrical_check.tcl": {
+      "sha256": "15c2fd53bb098824bf270d25654ec502422a8aa601164d7b45bc922a91a1a4c6",
+      "text": "set_thread_count 2\nset platform $::env(PLATFORM)\nread_liberty $platform/lib/NangateOpenCellLibrary_typical.lib\nread_db electrical_eco.odb\nsource $platform/setRC.tcl\nread_spef electrical_eco.spef\nset freq 585\ncreate_clock -name clk -period [expr {1000.0/$freq}] [get_ports clk]\nset_clock_uncertainty 0.050 [get_clocks clk]\nset_input_delay -clock clk -max 0.20 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]\nset_input_delay -clock clk -min 0.08 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]\nset_output_delay -clock clk -max 0.20 [all_outputs]\nset_output_delay -clock clk -min 0.08 [all_outputs]\nset_load 0.01 [all_outputs]\nset_propagated_clock [all_clocks]\nputs \"ELECTRICAL_VIOLATORS_BEGIN\"\nreport_check_types -violators -max_slew -max_capacitance -min_pulse_width\nputs \"ELECTRICAL_VIOLATORS_END\"\nreport_check_types -max_slew -max_capacitance -min_pulse_width -digits 6\nputs \"SETUP_PATH\"\nreport_checks -path_delay max -format full_clock_expanded -digits 6\nputs \"HOLD_PATH\"\nreport_checks -path_delay min -format full_clock_expanded -digits 6\nexit\n"
+    },
+    "electrical_eco.audit.log": {
+      "sha256": "603d6d8055baefe2bf30e720be6dea99a3ce3b32b64326b1e9d36395e8f542b3",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\n[INFO ORD-0030] Using 2 thread(s).\nNETS 10828\nINPUTS 68\nFound 1623 unannotated drivers.\n _15626_/QN\n _15627_/QN\n _15628_/QN\n _15629_/QN\n _15630_/QN\n _15631_/QN\n _15632_/QN\n _15633_/QN\n _15634_/QN\n _15635_/QN\n _15636_/QN\n _15637_/QN\n _15638_/QN\n _15639_/QN\n _15640_/QN\n _15641_/QN\n _15642_/QN\n _15643_/QN\n _15644_/QN\n _15645_/QN\n _15646_/QN\n _15647_/QN\n _15648_/QN\n _15649_/QN\n _15650_/QN\n _15651_/QN\n _15652_/QN\n _15653_/QN\n _15654_/QN\n _15655_/QN\n _15656_/QN\n _15657_/QN\n _15658_/QN\n _15659_/QN\n _15660_/QN\n _15663_/QN\n _15665_/QN\n _15666_/QN\n _15667_/QN\n _15668_/QN\n _15669_/QN\n _15676_/QN\n _15677_/QN\n _15678_/QN\n _15679_/QN\n _15680_/QN\n _15681_/QN\n _15682_/QN\n _15683_/QN\n _15684_/QN\n _15685_/QN\n _15686_/QN\n _15687_/QN\n _15688_/QN\n _15689_/QN\n _15691_/QN\n _15692_/QN\n _15693_/QN\n _15694_/QN\n _15695_/QN\n _15696_/QN\n _15697_/QN\n _15698_/QN\n _15699_/QN\n _15700_/QN\n _15701_/QN\n _15702_/QN\n _15703_/QN\n _15704_/QN\n _15705_/QN\n _15706_/QN\n _15707_/QN\n _15708_/QN\n _15709_/QN\n _15710_/QN\n _15711_/QN\n _15712_/QN\n _15713_/QN\n _15714_/QN\n _15715_/QN\n _15716_/QN\n _15717_/QN\n _15718_/QN\n _15719_/QN\n _15720_/QN\n _15721_/QN\n _15722_/QN\n _15723_/QN\n _15724_/QN\n _15725_/QN\n _15726_/QN\n _15727_/QN\n _15728_/QN\n _15729_/QN\n _15730_/QN\n _15731_/QN\n _15732_/QN\n _15733_/QN\n _15734_/QN\n _15735_/QN\n _15736_/QN\n _15737_/QN\n _15738_/QN\n _15739_/QN\n _15740_/QN\n _15741_/QN\n _15742_/QN\n _15743_/QN\n _15744_/QN\n _15745_/QN\n _15746_/QN\n _15747_/QN\n _15748_/QN\n _15749_/QN\n _15750_/QN\n _15751_/QN\n _15752_/QN\n _15753_/QN\n _15754_/QN\n _15755_/QN\n _15756_/QN\n _15757_/QN\n _15758_/QN\n _15759_/QN\n _15760_/QN\n _15761_/QN\n _15762_/QN\n _15763_/QN\n _15764_/QN\n _15765_/QN\n _15766_/QN\n _15767_/QN\n _15768_/QN\n _15769_/QN\n _15770_/QN\n _15771_/QN\n _15772_/QN\n _15773_/QN\n _15774_/QN\n _15775_/QN\n _15776_/QN\n _15777_/QN\n _15778_/QN\n _15779_/QN\n _15780_/QN\n _15781_/QN\n _15782_/QN\n _15783_/QN\n _15784_/QN\n _15785_/QN\n _15786_/QN\n _15787_/QN\n _15788_/QN\n _15789_/QN\n _15790_/QN\n _15791_/QN\n _15792_/QN\n _15793_/QN\n _15794_/QN\n _15795_/QN\n _15796_/QN\n _15797_/QN\n _15798_/QN\n _15799_/QN\n _15800_/QN\n _15801_/QN\n _15802_/QN\n _15803_/QN\n _15804_/QN\n _15805_/QN\n _15806_/QN\n _15807_/QN\n _15808_/QN\n _15809_/QN\n _15810_/QN\n _15811_/QN\n _15812_/QN\n _15813_/QN\n _15814_/QN\n _15815_/QN\n _15816_/QN\n _15817_/QN\n _15818_/QN\n _15819_/QN\n _15820_/QN\n _15821_/QN\n _15822_/QN\n _15823_/QN\n _15824_/QN\n _15825_/QN\n _15826_/QN\n _15827_/QN\n _15828_/QN\n _15829_/QN\n _15830_/QN\n _15831_/QN\n _15832_/QN\n _15833_/QN\n _15834_/QN\n _15835_/QN\n _15836_/QN\n _15837_/QN\n _15838_/QN\n _15839_/QN\n _15840_/QN\n _15841_/QN\n _15842_/QN\n _15843_/QN\n _15844_/QN\n _15845_/QN\n _15846_/QN\n _15847_/QN\n _15848_/QN\n _15849_/QN\n _15850_/QN\n _15851_/QN\n _15852_/QN\n _15853_/QN\n _15854_/QN\n _15855_/QN\n _15856_/QN\n _15857_/QN\n _15858_/QN\n _15859_/QN\n _15860_/QN\n _15861_/QN\n _15862_/QN\n _15863_/QN\n _15864_/QN\n _15865_/QN\n _15866_/QN\n _15867_/QN\n _15868_/QN\n _15869_/QN\n _15870_/QN\n _15871_/QN\n _15872_/QN\n _15873_/QN\n _15874_/QN\n _15875_/QN\n _15876_/QN\n _15877_/QN\n _15878_/QN\n _15879_/QN\n _15880_/QN\n _15881_/QN\n _15882_/QN\n _15883_/QN\n _15884_/QN\n _15885_/QN\n _15886_/QN\n _15887_/QN\n _15888_/QN\n _15889_/QN\n _15890_/QN\n _15891_/QN\n _15892_/QN\n _15893_/QN\n _15894_/QN\n _15895_/QN\n _15896_/QN\n _15897_/QN\n _15898_/QN\n _15899_/QN\n _15900_/QN\n _15901_/QN\n _15902_/QN\n _15903_/QN\n _15904_/QN\n _15905_/QN\n _15906_/QN\n _15907_/QN\n _15908_/QN\n _15909_/QN\n _15910_/QN\n _15911_/QN\n _15912_/QN\n _15913_/QN\n _15914_/QN\n _15915_/QN\n _15916_/QN\n _15917_/QN\n _15918_/QN\n _15919_/QN\n _15920_/QN\n _15921_/QN\n _15922_/QN\n _15926_/QN\n _15927_/QN\n _15928_/QN\n _15929_/QN\n _15930_/QN\n _15931_/QN\n _15932_/QN\n _15933_/QN\n _15934_/QN\n _15935_/QN\n _15936_/QN\n _15937_/QN\n _15938_/QN\n _15939_/QN\n _15940_/QN\n _15941_/QN\n _15942_/QN\n _15943_/QN\n _15944_/QN\n _15945_/QN\n _15946_/QN\n _15947_/QN\n _15948_/QN\n _15949_/QN\n _15950_/QN\n _15951_/QN\n _15952_/QN\n _15953_/QN\n _15954_/QN\n _15955_/QN\n _15956_/QN\n _15957_/QN\n _15958_/QN\n _15959_/QN\n _15960_/QN\n _15961_/QN\n _15962_/QN\n _15963_/QN\n _15964_/QN\n _15965_/QN\n _15966_/QN\n _15967_/QN\n _15968_/QN\n _15969_/QN\n _15970_/QN\n _15971_/QN\n _15972_/QN\n _15973_/QN\n _15974_/QN\n _15975_/QN\n _15976_/QN\n _15978_/QN\n _15979_/QN\n _15980_/QN\n _15981_/QN\n _15982_/QN\n _15983_/QN\n _15984_/QN\n _15985_/QN\n _15986_/QN\n _15987_/QN\n _15988_/QN\n _15989_/QN\n _15990_/QN\n _15991_/QN\n _15992_/QN\n _15993_/QN\n _15994_/QN\n _15995_/QN\n _15996_/QN\n _15997_/QN\n _15998_/QN\n _15999_/QN\n _16000_/QN\n _16001_/QN\n _16002_/QN\n _16003_/QN\n _16004_/QN\n _16005_/QN\n _16006_/QN\n _16007_/QN\n _16008_/QN\n _16009_/QN\n _16010_/QN\n _16011_/QN\n _16012_/QN\n _16013_/QN\n _16014_/QN\n _16015_/QN\n _16016_/QN\n _16017_/QN\n _16018_/QN\n _16019_/QN\n _16020_/QN\n _16021_/QN\n _16022_/QN\n _16023_/QN\n _16024_/QN\n _16025_/QN\n _16026_/QN\n _16027_/QN\n _16028_/QN\n _16029_/QN\n _16030_/QN\n _16031_/QN\n _16032_/QN\n _16033_/QN\n _16034_/QN\n _16035_/QN\n _16036_/QN\n _16037_/QN\n _16038_/QN\n _16039_/QN\n _16040_/QN\n _16041_/QN\n _16042_/QN\n _16043_/QN\n _16044_/QN\n _16045_/QN\n _16046_/QN\n _16047_/QN\n _16048_/QN\n _16049_/QN\n _16050_/QN\n _16051_/QN\n _16052_/QN\n _16053_/QN\n _16054_/QN\n _16055_/QN\n _16056_/QN\n _16057_/QN\n _16058_/QN\n _16059_/QN\n _16060_/QN\n _16061_/QN\n _16062_/QN\n _16063_/QN\n _16064_/QN\n _16065_/QN\n _16066_/QN\n _16067_/QN\n _16068_/QN\n _16069_/QN\n _16070_/QN\n _16071_/QN\n _16072_/QN\n _16073_/QN\n _16074_/QN\n _16075_/QN\n _16076_/QN\n _16077_/QN\n _16078_/QN\n _16079_/QN\n _16080_/QN\n _16081_/QN\n _16082_/QN\n _16083_/QN\n _16084_/QN\n _16085_/QN\n _16086_/QN\n _16087_/QN\n _16088_/QN\n _16089_/QN\n _16090_/QN\n _16091_/QN\n _16092_/QN\n _16093_/QN\n _16094_/QN\n _16095_/QN\n _16096_/QN\n _16097_/QN\n _16098_/QN\n _16099_/QN\n _16100_/QN\n _16101_/QN\n _16102_/QN\n _16103_/QN\n _16104_/QN\n _16105_/QN\n _16106_/QN\n _16107_/QN\n _16108_/QN\n _16109_/QN\n _16110_/QN\n _16111_/QN\n _16112_/QN\n _16113_/QN\n _16114_/QN\n _16115_/QN\n _16116_/QN\n _16117_/QN\n _16118_/QN\n _16119_/QN\n _16120_/QN\n _16121_/QN\n _16122_/QN\n _16123_/QN\n _16124_/QN\n _16125_/QN\n _16126_/QN\n _16127_/QN\n _16128_/QN\n _16129_/QN\n _16130_/QN\n _16131_/QN\n _16132_/QN\n _16133_/QN\n _16134_/QN\n _16135_/QN\n _16136_/QN\n _16137_/QN\n _16138_/QN\n _16139_/QN\n _16140_/QN\n _16141_/QN\n _16142_/QN\n _16143_/QN\n _16144_/QN\n _16145_/QN\n _16146_/QN\n _16147_/QN\n _16148_/QN\n _16149_/QN\n _16150_/QN\n _16151_/QN\n _16152_/QN\n _16153_/QN\n _16154_/QN\n _16155_/QN\n _16156_/QN\n _16157_/QN\n _16158_/QN\n _16159_/QN\n _16160_/QN\n _16161_/QN\n _16162_/QN\n _16163_/QN\n _16164_/QN\n _16165_/QN\n _16166_/QN\n _16167_/QN\n _16168_/QN\n _16169_/QN\n _16170_/QN\n _16171_/QN\n _16172_/QN\n _16173_/QN\n _16174_/QN\n _16175_/QN\n _16176_/QN\n _16177_/QN\n _16178_/QN\n _16179_/QN\n _16180_/QN\n _16181_/QN\n _16182_/QN\n _16183_/QN\n _16184_/QN\n _16185_/QN\n _16186_/QN\n _16187_/QN\n _16188_/QN\n _16189_/QN\n _16190_/QN\n _16191_/QN\n _16192_/QN\n _16193_/QN\n _16194_/QN\n _16195_/QN\n _16196_/QN\n _16197_/QN\n _16198_/QN\n _16199_/QN\n _16200_/QN\n _16201_/QN\n _16202_/QN\n _16203_/QN\n _16204_/QN\n _16205_/QN\n _16206_/QN\n _16207_/QN\n _16208_/QN\n _16209_/QN\n _16210_/QN\n _16211_/QN\n _16212_/QN\n _16213_/QN\n _16214_/QN\n _16215_/QN\n _16216_/QN\n _16217_/QN\n _16218_/QN\n _16219_/QN\n _16220_/QN\n _16221_/QN\n _16222_/QN\n _16223_/QN\n _16224_/QN\n _16225_/QN\n _16226_/QN\n _16227_/QN\n _16228_/QN\n _16229_/QN\n _16230_/QN\n _16231_/QN\n _16232_/QN\n _16233_/QN\n _16234_/QN\n _16235_/QN\n _16236_/QN\n _16237_/QN\n _16238_/QN\n _16239_/QN\n _16240_/QN\n _16241_/QN\n _16242_/QN\n _16243_/QN\n _16244_/QN\n _16245_/QN\n _16246_/QN\n _16247_/QN\n _16248_/QN\n _16249_/QN\n _16250_/QN\n _16251_/QN\n _16252_/QN\n _16253_/QN\n _16254_/QN\n _16255_/QN\n _16256_/QN\n _16257_/QN\n _16258_/QN\n _16259_/QN\n _16260_/QN\n _16261_/QN\n _16262_/QN\n _16263_/QN\n _16264_/QN\n _16265_/QN\n _16266_/QN\n _16267_/QN\n _16268_/QN\n _16269_/QN\n _16270_/QN\n _16271_/QN\n _16272_/QN\n _16273_/QN\n _16274_/QN\n _16275_/QN\n _16276_/QN\n _16277_/QN\n _16278_/QN\n _16279_/QN\n _16280_/QN\n _16281_/QN\n _16282_/QN\n _16283_/QN\n _16284_/QN\n _16285_/QN\n _16286_/QN\n _16287_/QN\n _16288_/QN\n _16289_/QN\n _16290_/QN\n _16291_/QN\n _16292_/QN\n _16293_/QN\n _16294_/QN\n _16295_/QN\n _16296_/QN\n _16297_/QN\n _16298_/QN\n _16299_/QN\n _16300_/QN\n _16301_/QN\n _16302_/QN\n _16303_/QN\n _16304_/QN\n _16305_/QN\n _16306_/QN\n _16307_/QN\n _16308_/QN\n _16309_/QN\n _16310_/QN\n _16311_/QN\n _16312_/QN\n _16313_/QN\n _16314_/QN\n _16315_/QN\n _16316_/QN\n _16317_/QN\n _16318_/QN\n _16319_/QN\n _16320_/QN\n _16321_/QN\n _16322_/QN\n _16323_/QN\n _16324_/QN\n _16325_/QN\n _16326_/QN\n _16327_/QN\n _16328_/QN\n _16329_/QN\n _16330_/QN\n _16331_/QN\n _16332_/QN\n _16333_/QN\n _16334_/QN\n _16335_/QN\n _16336_/QN\n _16337_/QN\n _16338_/QN\n _16339_/QN\n _16340_/QN\n _16341_/QN\n _16342_/QN\n _16343_/QN\n _16344_/QN\n _16345_/QN\n _16346_/QN\n _16347_/QN\n _16348_/QN\n _16349_/QN\n _16350_/QN\n _16351_/QN\n _16352_/QN\n _16353_/QN\n _16354_/QN\n _16355_/QN\n _16356_/QN\n _16357_/QN\n _16358_/QN\n _16359_/QN\n _16360_/QN\n _16361_/QN\n _16362_/QN\n _16363_/QN\n _16364_/QN\n _16365_/QN\n _16366_/QN\n _16367_/QN\n _16368_/QN\n _16369_/QN\n _16370_/QN\n _16371_/QN\n _16372_/QN\n _16373_/QN\n _16374_/QN\n _16375_/QN\n _16376_/QN\n _16377_/QN\n _16378_/QN\n _16379_/QN\n _16380_/QN\n _16381_/QN\n _16382_/QN\n _16383_/QN\n _16384_/QN\n _16385_/QN\n _16386_/QN\n _16387_/QN\n _16388_/QN\n _16389_/QN\n _16390_/QN\n _16391_/QN\n _16392_/QN\n _16393_/QN\n _16394_/QN\n _16395_/QN\n _16396_/QN\n _16397_/QN\n _16398_/QN\n _16399_/QN\n _16400_/QN\n _16401_/QN\n _16402_/QN\n _16403_/QN\n _16404_/QN\n _16405_/QN\n _16406_/QN\n _16407_/QN\n _16408_/QN\n _16409_/QN\n _16410_/QN\n _16411_/QN\n _16412_/QN\n _16413_/QN\n _16414_/QN\n _16415_/QN\n _16416_/QN\n _16417_/QN\n _16418_/QN\n _16419_/QN\n _16420_/QN\n _16421_/QN\n _16422_/QN\n _16423_/QN\n _16424_/QN\n _16425_/QN\n _16426_/QN\n _16427_/QN\n _16428_/QN\n _16429_/QN\n _16430_/QN\n _16431_/QN\n _16432_/QN\n _16433_/QN\n _16434_/QN\n _16435_/QN\n _16436_/QN\n _16437_/QN\n _16438_/QN\n _16439_/QN\n _16440_/QN\n _16441_/QN\n _16442_/QN\n _16443_/QN\n _16444_/QN\n _16445_/QN\n _16446_/QN\n _16447_/QN\n _16448_/QN\n _16449_/QN\n _16450_/QN\n _16451_/QN\n _16452_/QN\n _16453_/QN\n _16454_/QN\n _16455_/QN\n _16456_/QN\n _16457_/QN\n _16458_/QN\n _16459_/QN\n _16460_/QN\n _16461_/QN\n _16462_/QN\n _16463_/QN\n _16464_/QN\n _16465_/QN\n _16466_/QN\n _16467_/QN\n _16468_/QN\n _16469_/QN\n _16470_/QN\n _16471_/QN\n _16472_/QN\n _16473_/QN\n _16474_/QN\n _16475_/QN\n _16476_/QN\n _16477_/QN\n _16478_/QN\n _16479_/QN\n _16480_/QN\n _16481_/QN\n _16482_/QN\n _16483_/QN\n _16484_/QN\n _16485_/QN\n _16486_/QN\n _16487_/QN\n _16488_/QN\n _16489_/QN\n _16490_/QN\n _16491_/QN\n _16492_/QN\n _16493_/QN\n _16494_/QN\n _16495_/QN\n _16496_/QN\n _16497_/QN\n _16498_/QN\n _16499_/QN\n _16500_/QN\n _16501_/QN\n _16502_/QN\n _16503_/QN\n _16504_/QN\n _16505_/QN\n _16506_/QN\n _16507_/QN\n _16508_/QN\n _16509_/QN\n _16510_/QN\n _16511_/QN\n _16512_/QN\n _16513_/QN\n _16514_/QN\n _16515_/QN\n _16516_/QN\n _16517_/QN\n _16518_/QN\n _16519_/QN\n _16520_/QN\n _16521_/QN\n _16522_/QN\n _16523_/QN\n _16524_/QN\n _16525_/QN\n _16526_/QN\n _16527_/QN\n _16528_/QN\n _16529_/QN\n _16530_/QN\n _16531_/QN\n _16532_/QN\n _16533_/QN\n _16534_/QN\n _16535_/QN\n _16536_/QN\n _16537_/QN\n _16538_/QN\n _16539_/QN\n _16540_/QN\n _16541_/QN\n _16542_/QN\n _16543_/QN\n _16544_/QN\n _16545_/QN\n _16546_/QN\n _16547_/QN\n _16548_/QN\n _16549_/QN\n _16550_/QN\n _16551_/QN\n _16552_/QN\n _16553_/QN\n _16554_/QN\n _16555_/QN\n _16556_/QN\n _16557_/QN\n _16558_/QN\n _16559_/QN\n _16560_/QN\n _16561_/QN\n _16562_/QN\n _16563_/QN\n _16564_/QN\n _16565_/QN\n _16566_/QN\n _16567_/QN\n _16568_/QN\n _16569_/QN\n _16570_/QN\n _16571_/QN\n _16572_/QN\n _16573_/QN\n _16574_/QN\n _16575_/QN\n _16576_/QN\n _16577_/QN\n _16578_/QN\n _16579_/QN\n _16580_/QN\n _16581_/QN\n _16582_/QN\n _16583_/QN\n _16584_/QN\n _16585_/QN\n _16586_/QN\n _16587_/QN\n _16588_/QN\n _16589_/QN\n _16590_/QN\n _16591_/QN\n _16592_/QN\n _16593_/QN\n _16594_/QN\n _16595_/QN\n _16596_/QN\n _16597_/QN\n _16598_/QN\n _16599_/QN\n _16600_/QN\n _16601_/QN\n _16602_/QN\n _16603_/QN\n _16604_/QN\n _16605_/QN\n _16606_/QN\n _16607_/QN\n _16608_/QN\n _16609_/QN\n _16610_/QN\n _16611_/QN\n _16612_/QN\n _16613_/QN\n _16614_/QN\n _16615_/QN\n _16616_/QN\n _16617_/QN\n _16618_/QN\n _16619_/QN\n _16620_/QN\n _16621_/QN\n _16622_/QN\n _16623_/QN\n _16624_/QN\n _16625_/QN\n _16626_/QN\n _16627_/QN\n _16628_/QN\n _16629_/QN\n _16630_/QN\n _16631_/QN\n _16632_/QN\n _16633_/QN\n _16634_/QN\n _16635_/QN\n _16636_/QN\n _16637_/QN\n _16638_/QN\n _16639_/QN\n _16640_/QN\n _16641_/QN\n _16642_/QN\n _16643_/QN\n _16644_/QN\n _16645_/QN\n _16646_/QN\n _16647_/QN\n _16648_/QN\n _16649_/QN\n _16650_/QN\n _16651_/QN\n _16652_/QN\n _16653_/QN\n _16654_/QN\n _16655_/QN\n _16656_/QN\n _16657_/QN\n _16658_/QN\n _16659_/QN\n _16660_/QN\n _16661_/QN\n _16662_/QN\n _16663_/QN\n _16664_/QN\n _16665_/QN\n _16666_/QN\n _16667_/QN\n _16668_/QN\n _16669_/QN\n _16670_/QN\n _16671_/QN\n _16672_/QN\n _16673_/QN\n _16674_/QN\n _16675_/QN\n _16676_/QN\n _16677_/QN\n _16678_/QN\n _16679_/QN\n _16680_/QN\n _16681_/QN\n _16682_/QN\n _16683_/QN\n _16684_/QN\n _16685_/QN\n _16686_/QN\n _16687_/QN\n _16688_/QN\n _16689_/QN\n _16690_/QN\n _16691_/QN\n _16692_/QN\n _16693_/QN\n _16694_/QN\n _16695_/QN\n _16696_/QN\n _16697_/QN\n _16698_/QN\n _16699_/QN\n _16700_/QN\n _16701_/QN\n _16702_/QN\n _16703_/QN\n _16704_/QN\n _16705_/QN\n _16706_/QN\n _16707_/QN\n _16708_/QN\n _16709_/QN\n _16710_/QN\n _16711_/QN\n _16712_/QN\n _16713_/QN\n _16714_/QN\n _16715_/QN\n _16716_/QN\n _16717_/QN\n _16718_/QN\n _16719_/QN\n _16720_/QN\n _16721_/QN\n _16722_/QN\n _16723_/QN\n _16724_/QN\n _16725_/QN\n _16726_/QN\n _16727_/QN\n _16728_/QN\n _16729_/QN\n _16730_/QN\n _16731_/QN\n _16732_/QN\n _16733_/QN\n _16734_/QN\n _16735_/QN\n _16736_/QN\n _16737_/QN\n _16738_/QN\n _16739_/QN\n _16740_/QN\n _16741_/QN\n _16742_/QN\n _16743_/QN\n _16744_/QN\n _16745_/QN\n _16746_/QN\n _16747_/QN\n _16748_/QN\n _16749_/QN\n _16750_/QN\n _16751_/QN\n _16752_/QN\n _16753_/QN\n _16754_/QN\n _16755_/QN\n _16756_/QN\n _16757_/QN\n _16758_/QN\n _16759_/QN\n _16760_/QN\n _16761_/QN\n _16762_/QN\n _16763_/QN\n _16764_/QN\n _16765_/QN\n _16766_/QN\n _16767_/QN\n _16768_/QN\n _16769_/QN\n _16770_/QN\n _16771_/QN\n _16772_/QN\n _16773_/QN\n _16774_/QN\n _16775_/QN\n _16776_/QN\n _16777_/QN\n _16778_/QN\n _16779_/QN\n _16780_/QN\n _16781_/QN\n _16782_/QN\n _16783_/QN\n _16784_/QN\n _16785_/QN\n _16786_/QN\n _16787_/QN\n _16788_/QN\n _16789_/QN\n _16790_/QN\n _16791_/QN\n _16792_/QN\n _16793_/QN\n _16794_/QN\n _16795_/QN\n _16796_/QN\n _16797_/QN\n _16798_/QN\n _16799_/QN\n _16800_/QN\n _16801_/QN\n _16802_/QN\n _16803_/QN\n _16804_/QN\n _16805_/QN\n _16806_/QN\n _16807_/QN\n _16808_/QN\n _16809_/QN\n _16810_/QN\n _16811_/QN\n _16812_/QN\n _16813_/QN\n _16814_/QN\n _16815_/QN\n _16816_/QN\n _16817_/QN\n _16818_/QN\n _16819_/QN\n _16820_/QN\n _16821_/QN\n _16822_/QN\n _16823_/QN\n _16824_/QN\n _16825_/QN\n _16826_/QN\n _16827_/QN\n _16828_/QN\n _16829_/QN\n _16830_/QN\n _16831_/QN\n _16832_/QN\n _16833_/QN\n _16834_/QN\n _16835_/QN\n _16836_/QN\n _16837_/QN\n _16838_/QN\n _16839_/QN\n _16840_/QN\n _16841_/QN\n _16842_/QN\n _16843_/QN\n _16844_/QN\n _16845_/QN\n _16846_/QN\n _16847_/QN\n _16848_/QN\n _16849_/QN\n _16850_/QN\n _16851_/QN\n _16852_/QN\n _16853_/QN\n _16854_/QN\n _16855_/QN\n _16856_/QN\n _16857_/QN\n _16858_/QN\n _16859_/QN\n _16860_/QN\n _16861_/QN\n _16862_/QN\n _16863_/QN\n _16864_/QN\n _16865_/QN\n _16866_/QN\n _16867_/QN\n _16868_/QN\n _16869_/QN\n _16870_/QN\n _16871_/QN\n _16872_/QN\n _16873_/QN\n _16874_/QN\n _16875_/QN\n _16876_/QN\n _16877_/QN\n _16878_/QN\n _16879_/QN\n _16880_/QN\n _16881_/QN\n _16882_/QN\n _16883_/QN\n _16884_/QN\n _16885_/QN\n _16886_/QN\n _16887_/QN\n _16888_/QN\n _16889_/QN\n _16890_/QN\n _16891_/QN\n _16892_/QN\n _16893_/QN\n _16894_/QN\n _16895_/QN\n _16896_/QN\n _16897_/QN\n _16898_/QN\n _16899_/QN\n _16900_/QN\n _16901_/QN\n _16902_/QN\n _16903_/QN\n _16904_/QN\n _16905_/QN\n _16906_/QN\n _16907_/QN\n _16908_/QN\n _16909_/QN\n _16910_/QN\n _16911_/QN\n _16912_/QN\n _16913_/QN\n _16914_/QN\n _16915_/QN\n _16916_/QN\n _16917_/QN\n _16918_/QN\n _16919_/QN\n _16920_/QN\n _16921_/QN\n _16922_/QN\n _16923_/QN\n _16924_/QN\n _16925_/QN\n _16926_/QN\n _16927_/QN\n _16928_/QN\n _16929_/QN\n _16930_/QN\n _16931_/QN\n _16932_/QN\n _16933_/QN\n _16934_/QN\n _16935_/QN\n _16936_/QN\n _16937_/QN\n _16938_/QN\n _16939_/QN\n _16940_/QN\n _16941_/QN\n _16942_/QN\n _16943_/QN\n _16944_/QN\n _16945_/QN\n _16946_/QN\n _16947_/QN\n _16948_/QN\n _16949_/QN\n _16950_/QN\n _16951_/QN\n _16952_/QN\n _16953_/QN\n _16954_/QN\n _16955_/QN\n _16956_/QN\n _16957_/QN\n _16958_/QN\n _16959_/QN\n _16960_/QN\n _16961_/QN\n _16962_/QN\n _16963_/QN\n _16964_/QN\n _16965_/QN\n _16966_/QN\n _16967_/QN\n _16968_/QN\n _16969_/QN\n _16970_/QN\n _16971_/QN\n _16972_/QN\n _16973_/QN\n _16974_/QN\n _16975_/QN\n _16976_/QN\n _16977_/QN\n _16978_/QN\n _16979_/QN\n _16980_/QN\n _16981_/QN\n _16982_/QN\n _16983_/QN\n _16984_/QN\n _16985_/QN\n _16986_/QN\n _16987_/QN\n _16988_/QN\n _16989_/QN\n _16990_/QN\n _16991_/QN\n _16992_/QN\n _16993_/QN\n _16994_/QN\n _16995_/QN\n _16996_/QN\n _16997_/QN\n _16998_/QN\n _16999_/QN\n _17000_/QN\n _17001_/QN\n _17002_/QN\n _17003_/QN\n _17004_/QN\n _17005_/QN\n _17006_/QN\n _17007_/QN\n _17008_/QN\n _17009_/QN\n _17010_/QN\n _17011_/QN\n _17012_/QN\n _17013_/QN\n _17014_/QN\n _17015_/QN\n _17016_/QN\n _17017_/QN\n _17018_/QN\n _17019_/QN\n _17020_/QN\n _17021_/QN\n _17022_/QN\n _17023_/QN\n _17024_/QN\n _17025_/QN\n _17026_/QN\n _17027_/QN\n _17028_/QN\n _17029_/QN\n _17030_/QN\n _17031_/QN\n _17032_/QN\n _17033_/QN\n _17034_/QN\n _17035_/QN\n _17036_/QN\n _17037_/QN\n _17038_/QN\n _17039_/QN\n _17040_/QN\n _17041_/QN\n _17042_/QN\n _17043_/QN\n _17044_/QN\n _17045_/QN\n _17046_/QN\n _17047_/QN\n _17048_/QN\n _17049_/QN\n _17050_/QN\n _17051_/QN\n _17052_/QN\n _17053_/QN\n _17054_/QN\n _17055_/QN\n _17056_/QN\n _17057_/QN\n _17058_/QN\n _17059_/QN\n _17060_/QN\n _17061_/QN\n _17062_/QN\n _17063_/QN\n clkload0/ZN\n clkload1/Z\n clkload10/ZN\n clkload100/Z\n clkload101/Z\n clkload102/Z\n clkload103/Z\n clkload104/Z\n clkload105/Z\n clkload106/Z\n clkload107/Z\n clkload108/Z\n clkload109/Z\n clkload11/ZN\n clkload110/Z\n clkload111/Z\n clkload112/Z\n clkload113/Z\n clkload114/Z\n clkload115/Z\n clkload116/Z\n clkload117/Z\n clkload118/ZN\n clkload119/Z\n clkload12/ZN\n clkload120/Z\n clkload121/Z\n clkload122/ZN\n clkload123/Z\n clkload124/ZN\n clkload125/Z\n clkload126/Z\n clkload127/Z\n clkload128/ZN\n clkload129/Z\n clkload13/ZN\n clkload130/Z\n clkload131/Z\n clkload132/Z\n clkload133/Z\n clkload134/Z\n clkload135/ZN\n clkload136/Z\n clkload137/Z\n clkload138/Z\n clkload139/ZN\n clkload14/Z\n clkload140/Z\n clkload141/Z\n clkload142/ZN\n clkload143/ZN\n clkload144/ZN\n clkload145/Z\n clkload146/Z\n clkload147/Z\n clkload148/Z\n clkload149/Z\n clkload15/Z\n clkload150/ZN\n clkload151/Z\n clkload152/Z\n clkload153/Z\n clkload154/ZN\n clkload155/ZN\n clkload156/ZN\n clkload157/Z\n clkload158/ZN\n clkload159/ZN\n clkload16/ZN\n clkload160/ZN\n clkload161/Z\n clkload162/ZN\n clkload163/ZN\n clkload164/ZN\n clkload165/Z\n clkload166/ZN\n clkload167/ZN\n clkload168/ZN\n clkload169/ZN\n clkload17/Z\n clkload170/Z\n clkload171/ZN\n clkload172/ZN\n clkload173/Z\n clkload174/ZN\n clkload175/Z\n clkload176/ZN\n clkload177/Z\n clkload178/Z\n clkload179/ZN\n clkload18/ZN\n clkload180/ZN\n clkload181/ZN\n clkload182/ZN\n clkload183/Z\n clkload184/ZN\n clkload185/ZN\n clkload186/Z\n clkload187/Z\n clkload188/Z\n clkload189/Z\n clkload19/ZN\n clkload190/ZN\n clkload191/ZN\n clkload192/ZN\n clkload193/Z\n clkload194/Z\n clkload195/Z\n clkload196/ZN\n clkload197/ZN\n clkload198/Z\n clkload2/ZN\n clkload20/Z\n clkload21/ZN\n clkload22/Z\n clkload23/ZN\n clkload24/ZN\n clkload25/Z\n clkload26/Z\n clkload27/Z\n clkload28/Z\n clkload29/Z\n clkload3/ZN\n clkload30/ZN\n clkload31/Z\n clkload32/Z\n clkload33/Z\n clkload34/Z\n clkload35/ZN\n clkload36/ZN\n clkload37/ZN\n clkload38/Z\n clkload39/Z\n clkload4/ZN\n clkload40/Z\n clkload41/ZN\n clkload42/ZN\n clkload43/ZN\n clkload44/Z\n clkload45/ZN\n clkload46/ZN\n clkload47/Z\n clkload48/Z\n clkload49/ZN\n clkload5/ZN\n clkload50/Z\n clkload51/ZN\n clkload52/Z\n clkload53/Z\n clkload54/Z\n clkload55/ZN\n clkload56/Z\n clkload57/Z\n clkload58/Z\n clkload59/ZN\n clkload6/ZN\n clkload60/Z\n clkload61/Z\n clkload62/ZN\n clkload63/Z\n clkload64/Z\n clkload65/ZN\n clkload66/Z\n clkload67/ZN\n clkload68/Z\n clkload69/Z\n clkload7/ZN\n clkload70/Z\n clkload71/ZN\n clkload72/Z\n clkload73/ZN\n clkload74/Z\n clkload75/Z\n clkload76/Z\n clkload77/Z\n clkload78/Z\n clkload79/ZN\n clkload8/Z\n clkload80/ZN\n clkload81/ZN\n clkload82/Z\n clkload83/Z\n clkload84/Z\n clkload85/Z\n clkload86/Z\n clkload87/ZN\n clkload88/Z\n clkload89/ZN\n clkload9/ZN\n clkload90/Z\n clkload91/ZN\n clkload92/ZN\n clkload93/Z\n clkload94/Z\n clkload95/Z\n clkload96/Z\n clkload97/Z\n clkload98/Z\n clkload99/Z\nFound 0 partially unannotated drivers.\nWarning: There are 2 unconstrained endpoints.\n  mem_addr[0]\n  mem_addr[1]\nworst slack 1.625371\nworst slack 0.018247\ntns 0.000000\nDesign area 17834 u^2 31% utilization.\n"
+    },
+    "electrical_eco_retry.log": {
+      "sha256": "48d996f343a4607da35380230c0e84600df1bff1a7869ecf5c0e412d85e110eb",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\n[INFO ORD-0030] Using 2 thread(s).\n[WARNING RSZ-0021] no estimated parasitics. Using wire load models.\n[INFO RSZ-0058] Using max wire length 591um.\n[INFO RSZ-0036] Found 2 capacitance violations.\n[INFO RSZ-0038] Inserted 1 buffers in 2 nets.\n[WARNING DPL-0038] No 1-site fill cells detected.  To remove 1-site gaps use the -disallow_one_site_gaps flag.\nPlacement Analysis\n---------------------------------\ntotal displacement          2.6 u\naverage displacement        0.0 u\nmax displacement            1.4 u\noriginal HPWL          110024.0 u\nlegalized HPWL         110027.4 u\ndelta HPWL                    0 %\n\nworst slack 1.791460\nworst slack -0.082176\n[INFO DRT-0149] Reading tech and libs.\n\nUnits:                2000\nNumber of layers:     21\nNumber of macros:     134\nNumber of vias:       27\nNumber of viarulegen: 19\n\n[INFO DRT-0150] Reading design.\n[WARNING DRT-0120] Large net _01451_ has 141 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01455_ has 233 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01458_ has 170 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01717_ has 135 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01719_ has 168 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01721_ has 151 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net _01723_ has 151 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[15] has 517 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[16] has 358 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[18] has 304 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[20] has 492 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[21] has 376 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net instr[23] has 298 pins which may impact routing performance. Consider optimization.\n[WARNING DRT-0120] Large net net70 has 102 pins which may impact routing performance. Consider optimization.\n\nDesign:                   riscv_core\nDie area:                 ( 0 0 ) ( 500000 500000 )\nNumber of track patterns: 20\nNumber of DEF vias:       0\nNumber of components:     9514\nNumber of terminals:      172\nNumber of snets:          0\nNumber of nets:           10828\n\n[INFO DRT-0167] List of default vias:\n  Layer via1\n    default via: via1_7\n  Layer via2\n    default via: via2_5\n  Layer via3\n    default via: via3_2\n  Layer via4\n    default via: via4_0\n  Layer via5\n    default via: via5_0\n  Layer via6\n    default via: via6_0\n  Layer via7\n    default via: via7_0\n  Layer via8\n    default via: via8_0\n  Layer via9\n    default via: via9_0\n[INFO DRT-0162] Library cell analysis.\n[INFO DRT-0163] Instance analysis.\n[INFO DRT-0164] Number of unique instances = 141.\n[INFO DRT-0168] Init region query.\n[INFO DRT-0024]   Complete active.\n[INFO DRT-0024]   Complete Fr_VIA.\n[INFO DRT-0024]   Complete metal1.\n[INFO DRT-0024]   Complete via1.\n[INFO DRT-0024]   Complete metal2.\n[INFO DRT-0024]   Complete via2.\n[INFO DRT-0024]   Complete metal3.\n[INFO DRT-0024]   Complete via3.\n[INFO DRT-0024]   Complete metal4.\n[INFO DRT-0024]   Complete via4.\n[INFO DRT-0024]   Complete metal5.\n[INFO DRT-0024]   Complete via5.\n[INFO DRT-0024]   Complete metal6.\n[INFO DRT-0024]   Complete via6.\n[INFO DRT-0024]   Complete metal7.\n[INFO DRT-0024]   Complete via7.\n[INFO DRT-0024]   Complete metal8.\n[INFO DRT-0024]   Complete via8.\n[INFO DRT-0024]   Complete metal9.\n[INFO DRT-0024]   Complete via9.\n[INFO DRT-0024]   Complete metal10.\n[INFO DRT-0033] active shape region query size = 0.\n[INFO DRT-0033] FR_VIA shape region query size = 0.\n[INFO DRT-0033] metal1 shape region query size = 197293.\n[INFO DRT-0033] via1 shape region query size = 0.\n[INFO DRT-0033] metal2 shape region query size = 172.\n[INFO DRT-0033] via2 shape region query size = 0.\n[INFO DRT-0033] metal3 shape region query size = 0.\n[INFO DRT-0033] via3 shape region query size = 0.\n[INFO DRT-0033] metal4 shape region query size = 0.\n[INFO DRT-0033] via4 shape region query size = 0.\n[INFO DRT-0033] metal5 shape region query size = 0.\n[INFO DRT-0033] via5 shape region query size = 0.\n[INFO DRT-0033] metal6 shape region query size = 0.\n[INFO DRT-0033] via6 shape region query size = 0.\n[INFO DRT-0033] metal7 shape region query size = 0.\n[INFO DRT-0033] via7 shape region query size = 0.\n[INFO DRT-0033] metal8 shape region query size = 0.\n[INFO DRT-0033] via8 shape region query size = 0.\n[INFO DRT-0033] metal9 shape region query size = 0.\n[INFO DRT-0033] via9 shape region query size = 0.\n[INFO DRT-0033] metal10 shape region query size = 0.\n[INFO DRT-0165] Start pin access.\n[INFO DRT-0078]   Complete 831 pins.\n[INFO DRT-0079]   Complete 100 unique inst patterns.\n[INFO DRT-0081]   Complete 141 unique inst patterns.\n[INFO DRT-0084]   Complete 4724 groups.\n#scanned instances     = 9514\n#unique  instances     = 141\n#stdCellGenAp          = 5592\n#stdCellValidPlanarAp  = 0\n#stdCellValidViaAp     = 3837\n#stdCellPinNoAp        = 0\n#stdCellPinCnt         = 34551\n#instTermValidViaApCnt = 0\n#macroGenAp            = 0\n#macroValidPlanarAp    = 0\n#macroValidViaAp       = 0\n#macroNoAp             = 0\n[INFO DRT-0166] Complete pin access.\n[INFO DRT-0267] cpu time = 00:00:55, elapsed time = 00:00:28, memory = 444.07 (MB), peak = 443.81 (MB)\n\n[INFO DRT-0157] Number of guides:     86651\n\n[INFO DRT-0169] Post process guides.\n[INFO DRT-0176] GCELLGRID X 0 DO 119 STEP 4200 ;\n[INFO DRT-0177] GCELLGRID Y 0 DO 119 STEP 4200 ;\n[INFO DRT-0028]   Complete active.\n[INFO DRT-0028]   Complete Fr_VIA.\n[INFO DRT-0028]   Complete metal1.\n[INFO DRT-0028]   Complete via1.\n[INFO DRT-0028]   Complete metal2.\n[INFO DRT-0028]   Complete via2.\n[INFO DRT-0028]   Complete metal3.\n[INFO DRT-0028]   Complete via3.\n[INFO DRT-0028]   Complete metal4.\n[INFO DRT-0028]   Complete via4.\n[INFO DRT-0028]   Complete metal5.\n[INFO DRT-0028]   Complete via5.\n[INFO DRT-0028]   Complete metal6.\n[INFO DRT-0028]   Complete via6.\n[INFO DRT-0028]   Complete metal7.\n[INFO DRT-0028]   Complete via7.\n[INFO DRT-0028]   Complete metal8.\n[INFO DRT-0028]   Complete via8.\n[INFO DRT-0028]   Complete metal9.\n[INFO DRT-0028]   Complete via9.\n[INFO DRT-0028]   Complete metal10.\n[INFO DRT-0178] Init guide query.\n[INFO DRT-0035]   Complete active (guide).\n[INFO DRT-0035]   Complete Fr_VIA (guide).\n[INFO DRT-0035]   Complete metal1 (guide).\n[INFO DRT-0035]   Complete via1 (guide).\n[INFO DRT-0035]   Complete metal2 (guide).\n[INFO DRT-0035]   Complete via2 (guide).\n[INFO DRT-0035]   Complete metal3 (guide).\n[INFO DRT-0035]   Complete via3 (guide).\n[INFO DRT-0035]   Complete metal4 (guide).\n[INFO DRT-0035]   Complete via4 (guide).\n[INFO DRT-0035]   Complete metal5 (guide).\n[INFO DRT-0035]   Complete via5 (guide).\n[INFO DRT-0035]   Complete metal6 (guide).\n[INFO DRT-0035]   Complete via6 (guide).\n[INFO DRT-0035]   Complete metal7 (guide).\n[INFO DRT-0035]   Complete via7 (guide).\n[INFO DRT-0035]   Complete metal8 (guide).\n[INFO DRT-0035]   Complete via8 (guide).\n[INFO DRT-0035]   Complete metal9 (guide).\n[INFO DRT-0035]   Complete via9 (guide).\n[INFO DRT-0035]   Complete metal10 (guide).\n[INFO DRT-0036] active guide region query size = 0.\n[INFO DRT-0036] FR_VIA guide region query size = 0.\n[INFO DRT-0036] metal1 guide region query size = 29075.\n[INFO DRT-0036] via1 guide region query size = 0.\n[INFO DRT-0036] metal2 guide region query size = 22284.\n[INFO DRT-0036] via2 guide region query size = 0.\n[INFO DRT-0036] metal3 guide region query size = 9949.\n[INFO DRT-0036] via3 guide region query size = 0.\n[INFO DRT-0036] metal4 guide region query size = 352.\n[INFO DRT-0036] via4 guide region query size = 0.\n[INFO DRT-0036] metal5 guide region query size = 54.\n[INFO DRT-0036] via5 guide region query size = 0.\n[INFO DRT-0036] metal6 guide region query size = 0.\n[INFO DRT-0036] via6 guide region query size = 0.\n[INFO DRT-0036] metal7 guide region query size = 0.\n[INFO DRT-0036] via7 guide region query size = 0.\n[INFO DRT-0036] metal8 guide region query size = 0.\n[INFO DRT-0036] via8 guide region query size = 0.\n[INFO DRT-0036] metal9 guide region query size = 0.\n[INFO DRT-0036] via9 guide region query size = 0.\n[INFO DRT-0036] metal10 guide region query size = 0.\n[INFO DRT-0179] Init gr pin query.\n[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 470.79 (MB), peak = 470.47 (MB)\n[INFO DRT-0245] skipped writing guide updates to database.\n[INFO DRT-0185] Post process initialize RPin region query.\n[INFO DRT-0181] Start track assignment.\n[INFO DRT-0184] Done with 22636 vertical wires in 3 frboxes and 39078 horizontal wires in 3 frboxes.\n[INFO DRT-0186] Done with 12056 vertical wires in 3 frboxes and 9953 horizontal wires in 3 frboxes.\n[INFO DRT-0182] Complete track assignment.\n[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:02, memory = 576.18 (MB), peak = 575.78 (MB)\n[INFO DRT-0187] Start routing data preparation.\n[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 576.18 (MB), peak = 575.78 (MB)\n[INFO DRT-0194] Start detail routing.\n[INFO DRT-0195] Start 0th optimization iteration.\n    Completing 10% with 0 violations.\n    elapsed time = 00:00:00, memory = 597.21 (MB).\n    Completing 20% with 0 violations.\n    elapsed time = 00:00:03, memory = 694.60 (MB).\n    Completing 30% with 147 violations.\n    elapsed time = 00:00:04, memory = 724.21 (MB).\n    Completing 40% with 147 violations.\n    elapsed time = 00:00:06, memory = 751.34 (MB).\n    Completing 50% with 147 violations.\n    elapsed time = 00:00:08, memory = 732.12 (MB).\n    Completing 60% with 305 violations.\n    elapsed time = 00:00:09, memory = 732.02 (MB).\n    Completing 70% with 305 violations.\n    elapsed time = 00:00:11, memory = 757.30 (MB).\n    Completing 80% with 451 violations.\n    elapsed time = 00:00:12, memory = 757.30 (MB).\n    Completing 90% with 451 violations.\n    elapsed time = 00:00:14, memory = 757.30 (MB).\n    Completing 100% with 585 violations.\n    elapsed time = 00:00:16, memory = 747.33 (MB).\n[INFO DRT-0199]   Number of violations = 700.\nViol/Layer      metal1   via1 metal2   via2 metal3 metal4\nCut Spacing          0      1      0      2      0      0\nMetal Spacing       12      0     41      0      9      0\nRecheck              1      0     69      0     45      0\nShort               21      0    343      0    154      2\n[INFO DRT-0267] cpu time = 00:00:32, elapsed time = 00:00:16, memory = 1148.74 (MB), peak = 1148.48 (MB)\nTotal wire length = 167756 um.\nTotal wire length on LAYER metal1 = 365 um.\nTotal wire length on LAYER metal2 = 71079 um.\nTotal wire length on LAYER metal3 = 80571 um.\nTotal wire length on LAYER metal4 = 12666 um.\nTotal wire length on LAYER metal5 = 3062 um.\nTotal wire length on LAYER metal6 = 11 um.\nTotal wire length on LAYER metal7 = 0 um.\nTotal wire length on LAYER metal8 = 0 um.\nTotal wire length on LAYER metal9 = 0 um.\nTotal wire length on LAYER metal10 = 0 um.\nTotal number of vias = 77923.\nUp-via summary (total 77923):\n\n----------------\n active        0\n metal1    34046\n metal2    39927\n metal3     3707\n metal4      239\n metal5        4\n metal6        0\n metal7        0\n metal8        0\n metal9        0\n----------------\n           77923\n\n\n[INFO DRT-0195] Start 1st optimization iteration.\n    Completing 10% with 700 violations.\n    elapsed time = 00:00:01, memory = 1148.75 (MB).\n    Completing 20% with 700 violations.\n    elapsed time = 00:00:02, memory = 1148.75 (MB).\n    Completing 30% with 587 violations.\n    elapsed time = 00:00:03, memory = 1148.75 (MB).\n    Completing 40% with 587 violations.\n    elapsed time = 00:00:05, memory = 1148.75 (MB).\n    Completing 50% with 587 violations.\n    elapsed time = 00:00:07, memory = 1148.75 (MB).\n    Completing 60% with 421 violations.\n    elapsed time = 00:00:08, memory = 1148.75 (MB).\n    Completing 70% with 421 violations.\n    elapsed time = 00:00:10, memory = 1148.75 (MB).\n    Completing 80% with 285 violations.\n    elapsed time = 00:00:11, memory = 1148.75 (MB).\n    Completing 90% with 285 violations.\n    elapsed time = 00:00:13, memory = 1148.75 (MB).\n    Completing 100% with 123 violations.\n    elapsed time = 00:00:14, memory = 1148.75 (MB).\n[INFO DRT-0199]   Number of violations = 123.\nViol/Layer      metal2 metal3\nMetal Spacing       21      0\nShort               81     21\n[INFO DRT-0267] cpu time = 00:00:29, elapsed time = 00:00:14, memory = 1149.04 (MB), peak = 1164.07 (MB)\nTotal wire length = 167676 um.\nTotal wire length on LAYER metal1 = 351 um.\nTotal wire length on LAYER metal2 = 70969 um.\nTotal wire length on LAYER metal3 = 80583 um.\nTotal wire length on LAYER metal4 = 12697 um.\nTotal wire length on LAYER metal5 = 3061 um.\nTotal wire length on LAYER metal6 = 11 um.\nTotal wire length on LAYER metal7 = 0 um.\nTotal wire length on LAYER metal8 = 0 um.\nTotal wire length on LAYER metal9 = 0 um.\nTotal wire length on LAYER metal10 = 0 um.\nTotal number of vias = 77949.\nUp-via summary (total 77949):\n\n----------------\n active        0\n metal1    34012\n metal2    39964\n metal3     3731\n metal4      238\n metal5        4\n metal6        0\n metal7        0\n metal8        0\n metal9        0\n----------------\n           77949\n\n\n[INFO DRT-0195] Start 2nd optimization iteration.\n    Completing 10% with 123 violations.\n    elapsed time = 00:00:00, memory = 1149.04 (MB).\n    Completing 20% with 123 violations.\n    elapsed time = 00:00:00, memory = 1149.04 (MB).\n    Completing 30% with 124 violations.\n    elapsed time = 00:00:00, memory = 1064.00 (MB).\n    Completing 40% with 124 violations.\n    elapsed time = 00:00:01, memory = 1064.00 (MB).\n    Completing 50% with 124 violations.\n    elapsed time = 00:00:02, memory = 1064.00 (MB).\n    Completing 60% with 113 violations.\n    elapsed time = 00:00:02, memory = 1064.00 (MB).\n    Completing 70% with 113 violations.\n    elapsed time = 00:00:03, memory = 1064.00 (MB).\n    Completing 80% with 87 violations.\n    elapsed time = 00:00:03, memory = 1064.00 (MB).\n    Completing 90% with 87 violations.\n    elapsed time = 00:00:04, memory = 1064.00 (MB).\n    Completing 100% with 80 violations.\n    elapsed time = 00:00:04, memory = 1064.00 (MB).\n[INFO DRT-0199]   Number of violations = 80.\nViol/Layer      metal2 metal3\nMetal Spacing        9      0\nShort               59     12\n[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:04, memory = 1149.10 (MB), peak = 1164.07 (MB)\nTotal wire length = 167665 um.\nTotal wire length on LAYER metal1 = 352 um.\nTotal wire length on LAYER metal2 = 70943 um.\nTotal wire length on LAYER metal3 = 80571 um.\nTotal wire length on LAYER metal4 = 12719 um.\nTotal wire length on LAYER metal5 = 3067 um.\nTotal wire length on LAYER metal6 = 11 um.\nTotal wire length on LAYER metal7 = 0 um.\nTotal wire length on LAYER metal8 = 0 um.\nTotal wire length on LAYER metal9 = 0 um.\nTotal wire length on LAYER metal10 = 0 um.\nTotal number of vias = 77931.\nUp-via summary (total 77931):\n\n----------------\n active        0\n metal1    34011\n metal2    39942\n metal3     3735\n metal4      239\n metal5        4\n metal6        0\n metal7        0\n metal8        0\n metal9        0\n----------------\n           77931\n\n\n[INFO DRT-0195] Start 3rd optimization iteration.\n    Completing 10% with 80 violations.\n    elapsed time = 00:00:00, memory = 1149.16 (MB).\n    Completing 20% with 80 violations.\n    elapsed time = 00:00:00, memory = 1149.16 (MB).\n    Completing 30% with 75 violations.\n    elapsed time = 00:00:00, memory = 1149.16 (MB).\n    Completing 40% with 75 violations.\n    elapsed time = 00:00:00, memory = 1149.16 (MB).\n    Completing 50% with 75 violations.\n    elapsed time = 00:00:01, memory = 1149.16 (MB).\n    Completing 60% with 48 violations.\n    elapsed time = 00:00:01, memory = 1149.16 (MB).\n    Completing 70% with 48 violations.\n    elapsed time = 00:00:01, memory = 1149.16 (MB).\n    Completing 80% with 30 violations.\n    elapsed time = 00:00:02, memory = 1149.16 (MB).\n    Completing 90% with 30 violations.\n    elapsed time = 00:00:02, memory = 1149.16 (MB).\n    Completing 100% with 0 violations.\n    elapsed time = 00:00:03, memory = 1149.16 (MB).\n[INFO DRT-0199]   Number of violations = 0.\n[INFO DRT-0267] cpu time = 00:00:06, elapsed time = 00:00:03, memory = 1152.14 (MB), peak = 1164.07 (MB)\nTotal wire length = 167660 um.\nTotal wire length on LAYER metal1 = 347 um.\nTotal wire length on LAYER metal2 = 70819 um.\nTotal wire length on LAYER metal3 = 80570 um.\nTotal wire length on LAYER metal4 = 12817 um.\nTotal wire length on LAYER metal5 = 3093 um.\nTotal wire length on LAYER metal6 = 11 um.\nTotal wire length on LAYER metal7 = 0 um.\nTotal wire length on LAYER metal8 = 0 um.\nTotal wire length on LAYER metal9 = 0 um.\nTotal wire length on LAYER metal10 = 0 um.\nTotal number of vias = 77983.\nUp-via summary (total 77983):\n\n----------------\n active        0\n metal1    34001\n metal2    39959\n metal3     3774\n metal4      245\n metal5        4\n metal6        0\n metal7        0\n metal8        0\n metal9        0\n----------------\n           77983\n\n\n[INFO DRT-0198] Complete detail routing.\nTotal wire length = 167660 um.\nTotal wire length on LAYER metal1 = 347 um.\nTotal wire length on LAYER metal2 = 70819 um.\nTotal wire length on LAYER metal3 = 80570 um.\nTotal wire length on LAYER metal4 = 12817 um.\nTotal wire length on LAYER metal5 = 3093 um.\nTotal wire length on LAYER metal6 = 11 um.\nTotal wire length on LAYER metal7 = 0 um.\nTotal wire length on LAYER metal8 = 0 um.\nTotal wire length on LAYER metal9 = 0 um.\nTotal wire length on LAYER metal10 = 0 um.\nTotal number of vias = 77983.\nUp-via summary (total 77983):\n\n----------------\n active        0\n metal1    34001\n metal2    39959\n metal3     3774\n metal4      245\n metal5        4\n metal6        0\n metal7        0\n metal8        0\n metal9        0\n----------------\n           77983\n\n\n[INFO DRT-0267] cpu time = 00:01:18, elapsed time = 00:00:40, memory = 1152.20 (MB), peak = 1164.07 (MB)\n\n[INFO DRT-0180] Post processing.\n[INFO RCX-0435] Reading extraction model file /workspace/scratch/28f8c030598d/riscv-sequential-gate/physical/platform/rcx_patterns.rules ...\n[INFO RCX-0434] Defined process_corner MinMax0 with ext_model_index 0 (using extRulesFile defaults)\n[INFO RCX-0436] RC segment generation riscv_core (max_merge_res 50.0) ...\n[INFO RCX-0040] Final 44492 rc segments\n[INFO RCX-0439] Coupling Cap extraction riscv_core ...\n[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.\n[INFO RCX-0442] 47% of 84870 wires extracted\n[INFO RCX-0442] 100% of 84870 wires extracted\n[INFO RCX-0045] Extract 10826 nets, 53889 rsegs, 53889 caps, 134833 ccs\n[INFO RCX-0443] 10828 nets finished\nworst slack 1.625371\nworst slack 0.018247\ntns 0.000000\nDesign area 17834 u^2 31% utilization.\n"
+    },
+    "electrical_eco.constants.log": {
+      "sha256": "4f5e93539fa11d33d3d6be6b258b0df3397ff1332c0f143683222ae3000348d4",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n"
+    },
+    "timing_check_retry.tcl": {
+      "sha256": "7f44ccb4edf9e6377372feb6fa6359a90b15a5550b9e36a6d2be75aa6e46b018",
+      "text": "set_thread_count 2\nset platform $::env(PLATFORM);set mode $::env(MODE)\nread_liberty $platform/lib/NangateOpenCellLibrary_typical.lib\nread_db \"$mode.odb\"\nread_sdc ../../flow.sdc\nsource $platform/setRC.tcl\nread_spef \"$mode.spef\"\nset_propagated_clock [all_clocks]\nset blk [ord::get_db_block]\nputs \"NETS [llength [$blk getNets]]\"\nset inputs 0\nforeach bt [$blk getBTerms] {if {[$bt getIoType] eq \"INPUT\"} {incr inputs}}\nputs \"INPUTS $inputs\"\n# Full signoff not claimed; verify every unannotated driver reported is physically unloaded.\nset fp [open \"$mode.unloaded.txt\" w]\nforeach net [$blk getNets] {\n set terms [$net getITerms];set ports [$net getBTerms]\n set sink 0;set drivers {}\n foreach it $terms {\n   set ty [[$it getMTerm] getIoType]\n   if {$ty eq \"INPUT\" || $ty eq \"INOUT\"} {incr sink}\n   if {$ty eq \"OUTPUT\"} {lappend drivers \"[[$it getInst] getName]/[[$it getMTerm] getName]\"}\n }\n foreach bt $ports {if {[$bt getIoType] eq \"OUTPUT\" || [$bt getIoType] eq \"INOUT\"} {incr sink}}\n if {!$sink} {foreach driver $drivers {puts $fp $driver}}\n}\nforeach inst [$blk getInsts] {\n foreach it [$inst getITerms] {\n  if {[[$it getMTerm] getIoType] eq \"OUTPUT\" && [$it getNet] eq \"NULL\"} {puts $fp \"[$inst getName]/[[$it getMTerm] getName]\"}\n }\n}\nclose $fp\nreport_parasitic_annotation -report_unannotated\ncheck_setup -verbose\nreport_worst_slack -max -digits 6\nreport_worst_slack -min -digits 6\nreport_tns -digits 6\nreport_design_area\nexit\n"
+    },
+    "electrical_eco.layout.log": {
+      "sha256": "d9b8ace08244421d417afe0e198e538a353191f0d4ea45661e879f841b89f148",
+      "text": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\n"
+    },
+    "freq_retry.tcl": {
+      "sha256": "92d5792b071b39e08be6c0fb3bc3293de59d638e8d89f2024038d651a6b1f6b3",
+      "text": "set_thread_count 2\nset platform $::env(PLATFORM)\nset mode $::env(MODE)\nread_liberty $platform/lib/NangateOpenCellLibrary_typical.lib\nread_db \"$mode.odb\"\nsource $platform/setRC.tcl\nread_spef \"$mode.spef\"\nforeach freq {575 580 583 584 585 586 587 590 600} {\n set period [expr {1000.0/$freq}]\n create_clock -name clk -period $period [get_ports clk]\n set_clock_uncertainty 0.050 [get_clocks clk]\n set_input_delay -clock clk -max 0.20 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]\n set_input_delay -clock clk -min 0.08 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]\n set_output_delay -clock clk -max 0.20 [all_outputs]\n set_output_delay -clock clk -min 0.08 [all_outputs]\n set_load 0.01 [all_outputs]\n set_propagated_clock [all_clocks]\n puts \"FREQUENCY $freq\"\n report_worst_slack -max -digits 6\n report_worst_slack -min -digits 6\n report_tns -digits 6\n}\nexit\n"
+    },
+    "electrical_eco_retry.exit": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "text": "0\n"
+    },
+    "electrical_eco.compile.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "text": ""
+    }
+  },
+  "fpga_routes": {
+    "tune6_w10": {
+      "hashes": {
+        "report.json": "0ac3e976db8571547c25b7159978930931c0898523743bf677e37f0687c7eead",
+        "run.log": "a451afce6dc9a43d43f8a7895cd01bd763f245720aae9445798d996022ac2357",
+        "audit.json": "05ecb1784227f6c1bf7a6e91a3ebdd8877670cb08e08771982bb713edf9c35cb",
+        "routed.fasm": "64938affb851fd8302a8bc9eb9a0436d017aa88aaa2ceffeea555fbf6250b678",
+        "routed.json": "d7e19c66c98c4eb3b8f2590919881904062075df49fb0331163448cc806afb70"
+      },
+      "audit": {
+        "mhz": 109.32545471191406,
+        "constraint": 100,
+        "ff": 480,
+        "ram_lut_cells": 96,
+        "pads": 78,
+        "ff_expected": 1092,
+        "ff_observed": 1092,
+        "ff_missing": [],
+        "ff_extra": [],
+        "ram_expected": 640,
+        "ram_observed": 640,
+        "ram_missing": [],
+        "ram_extra": [],
+        "utilization": {
+          "BUFGCTRL": 1,
+          "CARRY4": 47,
+          "IOB33_INBUF_EN": 38,
+          "IOB33_OUTBUF": 40,
+          "PAD": 78,
+          "SELMUX2_1": 4,
+          "SLICE_FFX": 480,
+          "SLICE_LUTX": 1151
+        },
+        "timing_complete_internal": true
+      },
+      "critical_paths": [
+        {
+          "from": "posedge clk",
+          "path": [
+            {
+              "delay": 0.3499999940395355,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4132",
+                "loc": [
+                  173,
+                  27
+                ],
+                "port": "Q"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4132",
+                "loc": [
+                  173,
+                  27
+                ],
+                "port": "Q"
+              },
+              "type": "clk-to-q"
+            },
+            {
+              "delay": 1.4249999523162842,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4132",
+                "loc": [
+                  173,
+                  27
+                ],
+                "port": "Q"
+              },
+              "net": "u.a[30]",
+              "sources": [
+                "../core_fast.v:34.14-34.15"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o37",
+                "loc": [
+                  172,
+                  29
+                ],
+                "port": "A1"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o37",
+                "loc": [
+                  172,
+                  29
+                ],
+                "port": "A1"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o37",
+                "loc": [
+                  172,
+                  29
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.9589999914169312,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o37",
+                "loc": [
+                  172,
+                  29
+                ],
+                "port": "O6"
+              },
+              "net": "u.$techmap85704$abc$62708$lut$aiger62707$1273.A[1]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "A1"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "A1"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.5019999742507935,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "O5"
+              },
+              "net": "u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "A3"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "A3"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.0190000534057617,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  172,
+                  48
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.A[6]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "S0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.3140000104904175,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "S0"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.21899999678134918,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "0"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.5709999799728394,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  43
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$techmap85715$abc$62708$lut$aiger$o1396.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  47
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  47
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  47
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 2.1630001068115234,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  47
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$aiger$o1771",
+              "sources": [],
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  172,
+                  36
+                ],
+                "port": "CE"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.10000000149011612,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  172,
+                  36
+                ],
+                "port": "CE"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  172,
+                  36
+                ],
+                "port": "CE"
+              },
+              "type": "setup"
+            }
+          ],
+          "to": "posedge clk"
+        }
+      ],
+      "native_tail": "96  3.86 Net u.$techmap85704$abc$62708$lut$aiger62707$1273.A[1] (172,29) -> (172,48)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1273.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  4.01 Source u.$abc$62708$lut$aiger62707$1273.O5\nInfo:    routing  0.50  4.51 Net u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2] (172,48) -> (172,48)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1277.A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.64 Source u.$abc$62708$lut$aiger62707$1277.O6\nInfo:    routing  1.02  5.66 Net u.$abc$62708$lut$aiger62707$1356.A[6] (172,48) -> (172,43)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  5.97 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  5.97 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 (172,43) -> (172,43)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14\nInfo:      logic  0.22  6.19 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.57  6.76 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (172,43) -> (172,47)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A3\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  6.88 Source u.$abc$62708$lut$aiger$o1771.O6\nInfo:    routing  2.16  9.05 Net u.$abc$62708$aiger$o1771 (172,47) -> (172,36)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4266.CE\nInfo:      setup  0.10  9.15 Source u.$auto$ff.cc:337:slice$4266.CE\nInfo: 1.51 ns logic, 7.64 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 109.33 MHz (PASS at 100.00 MHz)\n\nInfo: Slack histogram:\nInfo:  legend: * represents 5 endpoint(s)\nInfo:          + represents [1,5) endpoint(s)\nInfo: [   853,   1271) |**+\nInfo: [  1271,   1689) |****+\nInfo: [  1689,   2107) |*********+\nInfo: [  2107,   2525) |****************+\nInfo: [  2525,   2943) |*******+\nInfo: [  2943,   3361) |*******+\nInfo: [  3361,   3779) |*****+\nInfo: [  3779,   4197) |********** \nInfo: [  4197,   4615) |*******+\nInfo: [  4615,   5033) |********** \nInfo: [  5033,   5451) |****************+\nInfo: [  5451,   5869) |****************+\nInfo: [  5869,   6287) |*************+\nInfo: [  6287,   6705) |**********************+\nInfo: [  6705,   7123) |********+\nInfo: [  7123,   7541) |********************+\nInfo: [  7541,   7959) |************************************************************ \nInfo: [  7959,   8377) |***********************************************+\nInfo: [  8377,   8795) |**********************************+\nInfo: [  8795,   9213) |*******+\nInfo: Running post-routing legalisation...\nInfo:     3857 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)\nInfo: Timing after re-mapping permuted LUT inputs:\n\nInfo: Critical path report for clock '$abc$85543$aiger$o0' (posedge -> posedge):\nInfo:       type curr  total name\nInfo:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$4132.Q\nInfo:    routing  1.42  1.77 Net u.a[30] (173,27) -> (172,29)\nInfo:                          Sink u.$abc$62708$lut$aiger$o37.A1\nInfo:                          Defined in:\nInfo:                               ../core_fast.v:34.14-34.15\nInfo:      logic  0.12  1.90 Source u.$abc$62708$lut$aiger$o37.O6\nInfo:    routing  1.96  3.86 Net u.$techmap85704$abc$62708$lut$aiger62707$1273.A[1] (172,29) -> (172,48)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1273.A1\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  4.01 Source u.$abc$62708$lut$aiger62707$1273.O5\nInfo:    routing  0.50  4.51 Net u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2] (172,48) -> (172,48)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1277.A3\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.64 Source u.$abc$62708$lut$aiger62707$1277.O6\nInfo:    routing  1.02  5.66 Net u.$abc$62708$lut$aiger62707$1356.A[6] (172,48) -> (172,43)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  5.97 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  5.97 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 (172,43) -> (172,43)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14\nInfo:      logic  0.22  6.19 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.57  6.76 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (172,43) -> (172,47)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  6.88 Source u.$abc$62708$lut$aiger$o1771.O6\nInfo:    routing  2.16  9.05 Net u.$abc$62708$aiger$o1771 (172,47) -> (172,36)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4266.CE\nInfo:      setup  0.10  9.15 Source u.$auto$ff.cc:337:slice$4266.CE\nInfo: 1.51 ns logic, 7.64 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 109.33 MHz (PASS at 100.00 MHz)\n\nInfo: Clock '$abc$85543$aiger$o0' is reported as 'clk', the port it comes from.\n\nInfo: Program finished normally.\n"
+    },
+    "tune7_w15": {
+      "hashes": {
+        "report.json": "df8ffa7c7b849e68800fb72a4e2ffb8a50716fa30664764e4390b34b7473065c",
+        "run.log": "b798638315788f1156695dc7e3b8276add7283380c9d956ed5f6272720e12069",
+        "audit.json": "3b2791594e40dd253924348af325873b35af5233330bf9d1e2889ad40777dd33",
+        "routed.fasm": "e4f94620db0bba80352b80d1dd9e4f7e187f793eb8d8a3bd08276f69af7f5461",
+        "routed.json": "b72e754ea0fc1baf9d70cd85aae9b510bfd80c0ef96a7564976906d7e91ebaa7"
+      },
+      "audit": {
+        "mhz": 108.10810852050781,
+        "constraint": 100,
+        "ff": 480,
+        "ram_lut_cells": 96,
+        "pads": 78,
+        "ff_expected": 1092,
+        "ff_observed": 1092,
+        "ff_missing": [],
+        "ff_extra": [],
+        "ram_expected": 640,
+        "ram_observed": 640,
+        "ram_missing": [],
+        "ram_extra": [],
+        "utilization": {
+          "BUFGCTRL": 1,
+          "CARRY4": 47,
+          "IOB33_INBUF_EN": 38,
+          "IOB33_OUTBUF": 40,
+          "PAD": 78,
+          "SELMUX2_1": 4,
+          "SLICE_FFX": 480,
+          "SLICE_LUTX": 1125
+        },
+        "timing_complete_internal": true
+      },
+      "critical_paths": [
+        {
+          "from": "posedge clk",
+          "path": [
+            {
+              "delay": 0.3499999940395355,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4160",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4160",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "type": "clk-to-q"
+            },
+            {
+              "delay": 2.1610000133514404,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4160",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "net": "u.b[24]",
+              "sources": [
+                "../core_fast.v:35.14-35.15"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o35",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "A1"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o35",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "A1"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o35",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.4299999475479126,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o35",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "O6"
+              },
+              "net": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0]",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "A4"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0]",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "A4"
+              },
+              "to": {
+                "cell": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0]",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0,
+              "from": {
+                "cell": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0]",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "O6"
+              },
+              "net": "u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$legal$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0]",
+              "sources": [],
+              "to": {
+                "cell": "u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "S0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.5839999914169312,
+              "from": {
+                "cell": "u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "S0"
+              },
+              "to": {
+                "cell": "u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "O3"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.8169999718666077,
+              "from": {
+                "cell": "u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$",
+                "loc": [
+                  176,
+                  38
+                ],
+                "port": "O3"
+              },
+              "net": "u.$techmap85712$abc$62708$lut$aiger62707$1266.A[5]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1266",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "A6"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1266",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "A6"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1266",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.47099998593330383,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1266",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.A[7]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  38
+                ],
+                "port": "S0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.3140000104904175,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  38
+                ],
+                "port": "S0"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  38
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.9589999914169312,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  172,
+                  38
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$techmap85715$abc$62708$lut$aiger$o1396.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  169,
+                  42
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  169,
+                  42
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  169,
+                  42
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.5390000343322754,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  169,
+                  42
+                ],
+                "port": "O5"
+              },
+              "net": "u.$abc$62708$aiger$o1771",
+              "sources": [],
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "CE"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.10000000149011612,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "CE"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "CE"
+              },
+              "type": "setup"
+            }
+          ],
+          "to": "posedge clk"
+        }
+      ],
+      "native_tail": " Net u.b[24] (172,34) -> (172,44)\nInfo:                          Sink u.$abc$62708$lut$aiger$o35.A2\nInfo:                          Defined in:\nInfo:                               ../core_fast.v:35.14-35.15\nInfo:      logic  0.12  2.64 Source u.$abc$62708$lut$aiger$o35.O6\nInfo:    routing  1.43  4.07 Net u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1] (172,44) -> (176,38)\nInfo:                          Sink u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0].A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.19 Source u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0].O6\nInfo:    routing  0.00  4.19 Net u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$legal$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0] (176,38) -> (176,38)\nInfo:                          Sink u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.S0\nInfo:      logic  0.58  4.78 Source u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.O3\nInfo:    routing  0.82  5.59 Net u.$techmap85712$abc$62708$lut$aiger62707$1266.A[5] (176,38) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1266.A6\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  5.72 Source u.$abc$62708$lut$aiger62707$1266.O6\nInfo:    routing  0.47  6.19 Net u.$abc$62708$lut$aiger62707$1356.A[7] (169,37) -> (172,38)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  6.50 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.96  7.46 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (172,38) -> (169,42)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A3\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  7.61 Source u.$abc$62708$lut$aiger$o1771.O5\nInfo:    routing  1.54  9.15 Net u.$abc$62708$aiger$o1771 (169,42) -> (163,34)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4268.CE\nInfo:      setup  0.10  9.25 Source u.$auto$ff.cc:337:slice$4268.CE\nInfo: 1.87 ns logic, 7.38 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 108.11 MHz (PASS at 100.00 MHz)\n\nInfo: Slack histogram:\nInfo:  legend: * represents 5 endpoint(s)\nInfo:          + represents [1,5) endpoint(s)\nInfo: [   750,   1174) |**+\nInfo: [  1174,   1598) |*******+\nInfo: [  1598,   2022) |*************+\nInfo: [  2022,   2446) |*********+\nInfo: [  2446,   2870) |******+\nInfo: [  2870,   3294) |*******+\nInfo: [  3294,   3718) |*****+\nInfo: [  3718,   4142) |**************+\nInfo: [  4142,   4566) |*********+\nInfo: [  4566,   4990) |**********+\nInfo: [  4990,   5414) |*****************+\nInfo: [  5414,   5838) |****+\nInfo: [  5838,   6262) |***+\nInfo: [  6262,   6686) |**********+\nInfo: [  6686,   7110) |******************+\nInfo: [  7110,   7534) |**************************************+\nInfo: [  7534,   7958) |************************************************************ \nInfo: [  7958,   8382) |**************************************************+\nInfo: [  8382,   8806) |*******************************+\nInfo: [  8806,   9230) |*****+\nInfo: Running post-routing legalisation...\nInfo:     3799 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)\nInfo: Timing after re-mapping permuted LUT inputs:\n\nInfo: Critical path report for clock '$abc$85543$aiger$o0' (posedge -> posedge):\nInfo:       type curr  total name\nInfo:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$4160.Q\nInfo:    routing  2.16  2.51 Net u.b[24] (172,34) -> (172,44)\nInfo:                          Sink u.$abc$62708$lut$aiger$o35.A1\nInfo:                          Defined in:\nInfo:                               ../core_fast.v:35.14-35.15\nInfo:      logic  0.12  2.64 Source u.$abc$62708$lut$aiger$o35.O6\nInfo:    routing  1.43  4.07 Net u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1] (172,44) -> (176,38)\nInfo:                          Sink u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0].A4\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.19 Source u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$LUT$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0].O6\nInfo:    routing  0.00  4.19 Net u.$techmap85698$abc$62708$lut$aiger62707$1274.A[1]$legal$u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$$S[0] (176,38) -> (176,38)\nInfo:                          Sink u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.S0\nInfo:      logic  0.58  4.78 Source u.$../core_fast.v:62$ge$1296.genblk1.slice[2].genblk1.carry4$split$muxcy0$PACKED_CARRY4$.O3\nInfo:    routing  0.82  5.59 Net u.$techmap85712$abc$62708$lut$aiger62707$1266.A[5] (176,38) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1266.A6\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  5.72 Source u.$abc$62708$lut$aiger62707$1266.O6\nInfo:    routing  0.47  6.19 Net u.$abc$62708$lut$aiger62707$1356.A[7] (169,37) -> (172,38)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  6.50 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.96  7.46 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (172,38) -> (169,42)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  7.61 Source u.$abc$62708$lut$aiger$o1771.O5\nInfo:    routing  1.54  9.15 Net u.$abc$62708$aiger$o1771 (169,42) -> (163,34)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4268.CE\nInfo:      setup  0.10  9.25 Source u.$auto$ff.cc:337:slice$4268.CE\nInfo: 1.87 ns logic, 7.38 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 108.11 MHz (PASS at 100.00 MHz)\n\nInfo: Clock '$abc$85543$aiger$o0' is reported as 'clk', the port it comes from.\n\nInfo: Program finished normally.\n"
+    },
+    "tune8_w20": {
+      "hashes": {
+        "report.json": "4655d7fc4a41e8eb2440da5532f6364ae7e13cca8dd2c347b7759297453920a0",
+        "run.log": "0417b6a664583859dbe425ec1fac1946ee09a4810fca2b7ee742efb60905f18e",
+        "audit.json": "e924e6681f0718547240109a85c20b3068fc7e0cabdd7064fdab7f8a3f54193e",
+        "routed.fasm": "827b5372d8318fa9d5ea0a37f8ce5b413ea93672f58e8b800ebecefa3df9222f",
+        "routed.json": "d0bc4cd4009ee89fa94b301ee6095967fa9574b48b36689bfe1710d93d9a7507"
+      },
+      "audit": {
+        "mhz": 105.37407684326172,
+        "constraint": 100,
+        "ff": 480,
+        "ram_lut_cells": 96,
+        "pads": 78,
+        "ff_expected": 1092,
+        "ff_observed": 1092,
+        "ff_missing": [],
+        "ff_extra": [],
+        "ram_expected": 640,
+        "ram_observed": 640,
+        "ram_missing": [],
+        "ram_extra": [],
+        "utilization": {
+          "BUFGCTRL": 1,
+          "CARRY4": 47,
+          "IOB33_INBUF_EN": 38,
+          "IOB33_OUTBUF": 40,
+          "PAD": 78,
+          "SELMUX2_1": 4,
+          "SLICE_FFX": 480,
+          "SLICE_LUTX": 1130
+        },
+        "timing_complete_internal": true
+      },
+      "critical_paths": [
+        {
+          "from": "posedge clk",
+          "path": [
+            {
+              "delay": 0.3499999940395355,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4019",
+                "loc": [
+                  173,
+                  37
+                ],
+                "port": "Q"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4019",
+                "loc": [
+                  173,
+                  37
+                ],
+                "port": "Q"
+              },
+              "type": "clk-to-q"
+            },
+            {
+              "delay": 2.0369999408721924,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4019",
+                "loc": [
+                  173,
+                  37
+                ],
+                "port": "Q"
+              },
+              "net": "u.op_jal",
+              "sources": [
+                "../core_fast.v:25.6-25.12"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1305",
+                "loc": [
+                  163,
+                  40
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1305",
+                "loc": [
+                  163,
+                  40
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1305",
+                "loc": [
+                  163,
+                  40
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.8489999771118164,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1305",
+                "loc": [
+                  163,
+                  40
+                ],
+                "port": "O5"
+              },
+              "net": "u.$techmap86459$auto$abc_ops_reintegrate.cc:772:reintegrate$62775.A[1]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1306",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1306",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1306",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.6660000085830688,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1306",
+                "loc": [
+                  163,
+                  34
+                ],
+                "port": "O5"
+              },
+              "net": "u.$techmap86502$auto$abc_ops_reintegrate.cc:772:reintegrate$62817.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1311",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1311",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1311",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.8560000061988831,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1311",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "O5"
+              },
+              "net": "u.$techmap85695$abc$62708$lut$aiger62707$1334.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1334",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "A2"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1334",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "A2"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1334",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.5899999737739563,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1334",
+                "loc": [
+                  169,
+                  35
+                ],
+                "port": "O5"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.A[4]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "A4"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "A4"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:86.46-86.71",
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:78.16-78.18"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "1"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.22499999403953552,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "1"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.16-84.18"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "1"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.22499999403953552,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "1"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.8090000152587891,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  36
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$techmap85715$abc$62708$lut$aiger$o1396.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.15000000596046448,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "O5"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.9079999923706055,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  44
+                ],
+                "port": "O5"
+              },
+              "net": "u.$abc$62708$aiger$o1771",
+              "sources": [],
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  169,
+                  31
+                ],
+                "port": "CE"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.10000000149011612,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  169,
+                  31
+                ],
+                "port": "CE"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4266",
+                "loc": [
+                  169,
+                  31
+                ],
+                "port": "CE"
+              },
+              "type": "setup"
+            }
+          ],
+          "to": "posedge clk"
+        }
+      ],
+      "native_tail": ".genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  6.30 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 (169,36) -> (169,36)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.1\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.16-84.18\nInfo:      logic  0.22  6.52 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.81  7.33 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (169,36) -> (172,44)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A3\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  7.48 Source u.$abc$62708$lut$aiger$o1771.O5\nInfo:    routing  1.91  9.39 Net u.$abc$62708$aiger$o1771 (172,44) -> (169,31)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4266.CE\nInfo:      setup  0.10  9.49 Source u.$auto$ff.cc:337:slice$4266.CE\nInfo: 1.77 ns logic, 7.72 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 105.37 MHz (PASS at 100.00 MHz)\n\nInfo: Slack histogram:\nInfo:  legend: * represents 6 endpoint(s)\nInfo:          + represents [1,6) endpoint(s)\nInfo: [   510,    945) |+\nInfo: [   945,   1380) |*****+\nInfo: [  1380,   1815) |**************+\nInfo: [  1815,   2250) |****+\nInfo: [  2250,   2685) |******+\nInfo: [  2685,   3120) |**+\nInfo: [  3120,   3555) |***+\nInfo: [  3555,   3990) |****+\nInfo: [  3990,   4425) |*******+\nInfo: [  4425,   4860) |*************+\nInfo: [  4860,   5295) |****************+\nInfo: [  5295,   5730) |**********+\nInfo: [  5730,   6165) |**+\nInfo: [  6165,   6600) |**+\nInfo: [  6600,   7035) |********+\nInfo: [  7035,   7470) |***********************+\nInfo: [  7470,   7905) |************************************+\nInfo: [  7905,   8340) |************************************************************ \nInfo: [  8340,   8775) |***********************************+\nInfo: [  8775,   9210) |**********+\nInfo: Running post-routing legalisation...\nInfo:     3787 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)\nInfo: Timing after re-mapping permuted LUT inputs:\n\nInfo: Critical path report for clock '$abc$85543$aiger$o0' (posedge -> posedge):\nInfo:       type curr  total name\nInfo:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$4019.Q\nInfo:    routing  2.04  2.39 Net u.op_jal (173,37) -> (163,40)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1305.A5\nInfo:                          Defined in:\nInfo:                               ../core_fast.v:25.6-25.12\nInfo:      logic  0.15  2.54 Source u.$abc$62708$lut$aiger62707$1305.O5\nInfo:    routing  0.85  3.39 Net u.$techmap86459$auto$abc_ops_reintegrate.cc:772:reintegrate$62775.A[1] (163,40) -> (163,34)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1306.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  3.54 Source u.$abc$62708$lut$aiger62707$1306.O5\nInfo:    routing  0.67  4.20 Net u.$techmap86502$auto$abc_ops_reintegrate.cc:772:reintegrate$62817.A[3] (163,34) -> (169,35)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1311.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  4.35 Source u.$abc$62708$lut$aiger62707$1311.O5\nInfo:    routing  0.86  5.21 Net u.$techmap85695$abc$62708$lut$aiger62707$1334.A[3] (169,35) -> (169,35)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1334.A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  5.36 Source u.$abc$62708$lut$aiger62707$1334.O5\nInfo:    routing  0.59  5.95 Net u.$abc$62708$lut$aiger62707$1356.A[4] (169,35) -> (169,36)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.A4\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  6.07 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.O6\nInfo:    routing  0.00  6.07 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 (169,36) -> (169,36)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.1\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:86.46-86.71\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:78.16-78.18\nInfo:      logic  0.22  6.30 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  6.30 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 (169,36) -> (169,36)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.1\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.16-84.18\nInfo:      logic  0.22  6.52 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.81  7.33 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (169,36) -> (172,44)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.15  7.48 Source u.$abc$62708$lut$aiger$o1771.O5\nInfo:    routing  1.91  9.39 Net u.$abc$62708$aiger$o1771 (172,44) -> (169,31)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4266.CE\nInfo:      setup  0.10  9.49 Source u.$auto$ff.cc:337:slice$4266.CE\nInfo: 1.77 ns logic, 7.72 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 105.37 MHz (PASS at 100.00 MHz)\n\nInfo: Clock '$abc$85543$aiger$o0' is reported as 'clk', the port it comes from.\n\nInfo: Program finished normally.\n"
+    },
+    "tune9_w25": {
+      "hashes": {
+        "report.json": "71a21dced2cf13eb773381eb88cc3443cbec8679057b5976817a706f6bfd32f3",
+        "run.log": "5e7564c4f7c144bdc6b30fd1f7244b2310e1bc1531b18f3f7843864aff26994b",
+        "audit.json": "6506ca04958e1c106303407f71969e73d18d97f4657955013f460611c28ea455",
+        "routed.fasm": "b91e149c5c9d9dec5aed215fa8ec55cb553c042687c8d62476fec2c796bb9942",
+        "routed.json": "9444b5640529d3d502f778014ea009bfc201061d69abbd1d4e58e1111a3e469d"
+      },
+      "audit": {
+        "mhz": 103.62694549560547,
+        "constraint": 100,
+        "ff": 480,
+        "ram_lut_cells": 96,
+        "pads": 78,
+        "ff_expected": 1092,
+        "ff_observed": 1092,
+        "ff_missing": [],
+        "ff_extra": [],
+        "ram_expected": 640,
+        "ram_observed": 640,
+        "ram_missing": [],
+        "ram_extra": [],
+        "utilization": {
+          "BUFGCTRL": 1,
+          "CARRY4": 47,
+          "IOB33_INBUF_EN": 38,
+          "IOB33_OUTBUF": 40,
+          "PAD": 78,
+          "SELMUX2_1": 4,
+          "SLICE_FFX": 480,
+          "SLICE_LUTX": 1123
+        },
+        "timing_complete_internal": true
+      },
+      "critical_paths": [
+        {
+          "from": "posedge clk",
+          "path": [
+            {
+              "delay": 0.3499999940395355,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4102",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4102",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "type": "clk-to-q"
+            },
+            {
+              "delay": 2.388000011444092,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4102",
+                "loc": [
+                  172,
+                  34
+                ],
+                "port": "Q"
+              },
+              "net": "u.a[0]",
+              "sources": [
+                "../core_fast.v:34.14-34.15"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o15",
+                "loc": [
+                  173,
+                  32
+                ],
+                "port": "A2"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o15",
+                "loc": [
+                  173,
+                  32
+                ],
+                "port": "A2"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o15",
+                "loc": [
+                  173,
+                  32
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.3969999551773071,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o15",
+                "loc": [
+                  173,
+                  32
+                ],
+                "port": "O6"
+              },
+              "net": "u.$techmap85704$abc$62708$lut$aiger62707$1273.A[0]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "A2"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "A2"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.6650000214576721,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1273",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "O6"
+              },
+              "net": "u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "A2"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "A2"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.1890000104904175,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1277",
+                "loc": [
+                  173,
+                  41
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.A[6]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "S0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.3140000104904175,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "S0"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "0"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.21899999678134918,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "0"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "OUT"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 0.7110000252723694,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8",
+                "loc": [
+                  169,
+                  37
+                ],
+                "port": "OUT"
+              },
+              "net": "u.$techmap85715$abc$62708$lut$aiger$o1396.A[3]",
+              "sources": [
+                "/workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22"
+              ],
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  39
+                ],
+                "port": "A5"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.125,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  39
+                ],
+                "port": "A5"
+              },
+              "to": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  39
+                ],
+                "port": "O6"
+              },
+              "type": "logic"
+            },
+            {
+              "delay": 1.8170000314712524,
+              "from": {
+                "cell": "u.$abc$62708$lut$aiger$o1771",
+                "loc": [
+                  172,
+                  39
+                ],
+                "port": "O6"
+              },
+              "net": "u.$abc$62708$aiger$o1771",
+              "sources": [],
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  27
+                ],
+                "port": "CE"
+              },
+              "type": "routing"
+            },
+            {
+              "delay": 0.10000000149011612,
+              "from": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  27
+                ],
+                "port": "CE"
+              },
+              "to": {
+                "cell": "u.$auto$ff.cc:337:slice$4268",
+                "loc": [
+                  163,
+                  27
+                ],
+                "port": "CE"
+              },
+              "type": "setup"
+            }
+          ],
+          "to": "posedge clk"
+        }
+      ],
+      "native_tail": "logic  0.12  2.86 Source u.$abc$62708$lut$aiger$o15.O6\nInfo:    routing  1.40  4.26 Net u.$techmap85704$abc$62708$lut$aiger62707$1273.A[0] (173,32) -> (173,41)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1273.A1\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.39 Source u.$abc$62708$lut$aiger62707$1273.O6\nInfo:    routing  0.67  5.05 Net u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2] (173,41) -> (173,41)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1277.A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  5.18 Source u.$abc$62708$lut$aiger62707$1277.O6\nInfo:    routing  1.19  6.36 Net u.$abc$62708$lut$aiger62707$1356.A[6] (173,41) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  6.68 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  6.68 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 (169,37) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14\nInfo:      logic  0.22  6.90 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.71  7.61 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (169,37) -> (172,39)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A3\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  7.73 Source u.$abc$62708$lut$aiger$o1771.O6\nInfo:    routing  1.82  9.55 Net u.$abc$62708$aiger$o1771 (172,39) -> (163,27)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4268.CE\nInfo:      setup  0.10  9.65 Source u.$auto$ff.cc:337:slice$4268.CE\nInfo: 1.48 ns logic, 8.17 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 103.63 MHz (PASS at 100.00 MHz)\n\nInfo: Slack histogram:\nInfo:  legend: * represents 6 endpoint(s)\nInfo:          + represents [1,6) endpoint(s)\nInfo: [   350,    794) |+\nInfo: [   794,   1238) |*********+\nInfo: [  1238,   1682) |**********+\nInfo: [  1682,   2126) |****+\nInfo: [  2126,   2570) |***+\nInfo: [  2570,   3014) |***+\nInfo: [  3014,   3458) |***** \nInfo: [  3458,   3902) |****+\nInfo: [  3902,   4346) |******+\nInfo: [  4346,   4790) |***+\nInfo: [  4790,   5234) |**************+\nInfo: [  5234,   5678) |***********+\nInfo: [  5678,   6122) |**********+\nInfo: [  6122,   6566) |***+\nInfo: [  6566,   7010) |******+\nInfo: [  7010,   7454) |****************************+\nInfo: [  7454,   7898) |*******************************************+\nInfo: [  7898,   8342) |************************************************************ \nInfo: [  8342,   8786) |********************+\nInfo: [  8786,   9230) |****+\nInfo: Running post-routing legalisation...\nInfo:     3759 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)\nInfo: Timing after re-mapping permuted LUT inputs:\n\nInfo: Critical path report for clock '$abc$85543$aiger$o0' (posedge -> posedge):\nInfo:       type curr  total name\nInfo:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$4102.Q\nInfo:    routing  2.39  2.74 Net u.a[0] (172,34) -> (173,32)\nInfo:                          Sink u.$abc$62708$lut$aiger$o15.A2\nInfo:                          Defined in:\nInfo:                               ../core_fast.v:34.14-34.15\nInfo:      logic  0.12  2.86 Source u.$abc$62708$lut$aiger$o15.O6\nInfo:    routing  1.40  4.26 Net u.$techmap85704$abc$62708$lut$aiger62707$1273.A[0] (173,32) -> (173,41)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1273.A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  4.39 Source u.$abc$62708$lut$aiger62707$1273.O6\nInfo:    routing  0.67  5.05 Net u.$techmap85710$abc$62708$lut$aiger62707$1280.A[2] (173,41) -> (173,41)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1277.A2\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  5.18 Source u.$abc$62708$lut$aiger62707$1277.O6\nInfo:    routing  1.19  6.36 Net u.$abc$62708$lut$aiger62707$1356.A[6] (173,41) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.S0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.31  6.68 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7.OUT\nInfo:    routing  0.00  6.68 Net u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 (169,37) -> (169,37)\nInfo:                          Sink u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.0\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:84.12-84.14\nInfo:      logic  0.22  6.90 Source u.$abc$62708$lut$aiger62707$1356.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8.OUT\nInfo:    routing  0.71  7.61 Net u.$techmap85715$abc$62708$lut$aiger$o1396.A[3] (169,37) -> (172,39)\nInfo:                          Sink u.$abc$62708$lut$aiger$o1771.A5\nInfo:                          Defined in:\nInfo:                               /workspace/scratch/28f8c030598d/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22\nInfo:      logic  0.12  7.73 Source u.$abc$62708$lut$aiger$o1771.O6\nInfo:    routing  1.82  9.55 Net u.$abc$62708$aiger$o1771 (172,39) -> (163,27)\nInfo:                          Sink u.$auto$ff.cc:337:slice$4268.CE\nInfo:      setup  0.10  9.65 Source u.$auto$ff.cc:337:slice$4268.CE\nInfo: 1.48 ns logic, 8.17 ns routing\n\nInfo: Max frequency for clock '$abc$85543$aiger$o0': 103.63 MHz (PASS at 100.00 MHz)\n\nInfo: Clock '$abc$85543$aiger$o0' is reported as 'clk', the port it comes from.\n\nInfo: Program finished normally.\n"
+    }
+  },
+  "exact_common_sdc_sha256": "91a334bfb364fd910ca8a1caffd20280919758a90587555a89f3a2bf73d25c91",
+  "rtl_sha256": "3988f65288bc443a7e28bb79b586ba30d94e42d4ffb9eef79341c5488c099bcd"
+}

@@ -1,0 +1,128 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline",
+  "peak": 2028,
+  "setup": 1.8e-05,
+  "hold": 0.006532,
+  "area": 21140.0,
+  "drc": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\nmapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.506922,
+      0.006532,
+      0.0
+    ],
+    [
+      1900.0,
+      0.033238,
+      0.006532,
+      0.0
+    ],
+    [
+      1950.0,
+      0.019742,
+      0.006532,
+      0.0
+    ],
+    [
+      2000.0,
+      0.006922,
+      0.006532,
+      0.0
+    ],
+    [
+      2025.0,
+      0.000749,
+      0.006532,
+      0.0
+    ],
+    [
+      2026.0,
+      0.000505,
+      0.006532,
+      0.0
+    ],
+    [
+      2027.0,
+      0.000262,
+      0.006532,
+      0.0
+    ],
+    [
+      2028.0,
+      1.8e-05,
+      0.006532,
+      0.0
+    ],
+    [
+      2029.0,
+      -0.000225,
+      0.006532,
+      -0.000429
+    ],
+    [
+      2030.0,
+      -0.000467,
+      0.006532,
+      -0.000915
+    ],
+    [
+      2040.0,
+      -0.002882,
+      0.006532,
+      -0.010558
+    ],
+    [
+      2050.0,
+      -0.005273,
+      0.006532,
+      -0.041166
+    ],
+    [
+      2060.0,
+      -0.007641,
+      0.006532,
+      -0.098577
+    ],
+    [
+      2080.0,
+      -0.012309,
+      0.006532,
+      -0.284815
+    ],
+    [
+      2100.0,
+      -0.016888,
+      0.006532,
+      -0.615911
+    ]
+  ],
+  "target1000": [
+    1000.0,
+    0.506922,
+    0.006532,
+    0.0
+  ],
+  "next_fail": [
+    2029.0,
+    -0.000225,
+    0.006532,
+    -0.000429
+  ],
+  "cycles": 16065,
+  "sha256": {
+    "carry1000.odb": "5e105858528ef626178a4cabff530e9fb49647bc78945803e4cd317f03551b69",
+    "carry1000.spef": "51f1b4adab77d430757bfd31c78706aaa6f5d3ad2368b545e8fbd36eb43d7d6e",
+    "carry1000.v": "3b63f7a2a8ace1696545abe7e2d981199b52694b97e1832a24495f7197704908",
+    "openroad_native_route.png": "3866d67363c9758bce8a3d42c404510d11f834b17df793afa163f70c611546ca",
+    "openroad_native_detail.png": "fbbed9a53ce5fcefdf0660c2fb820039f751ae10a19844c69b2a0e424f583a8a",
+    "carry1000.final_peak.log": "2e1a4f9cef576692f789f00a7cf80dd0e9dbf00a27b87955a51699fd636614fc"
+  },
+  "native_archive_sha256": "3ef9992a4b2a5d934bc98d06355d1fe53f3f6bcaba10f7e4c2f7bed9a9b2060e"
+}

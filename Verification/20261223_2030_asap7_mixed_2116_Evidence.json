@@ -1,0 +1,67 @@
+{
+  "technology": "ASAP7",
+  "peak": 2116,
+  "setup_ps": 0.015765,
+  "hold_ps": 8.776063,
+  "next_fail_ps": -0.207501,
+  "tns_ps": 0,
+  "drc": 0,
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unloaded": 9,
+  "partial": 0,
+  "unconstrained": 2,
+  "cycles": 16065,
+  "retired": 1563,
+  "area_um2": 1562,
+  "die_um": [
+    64,
+    64
+  ],
+  "scope": "Separate predictive mixed RVT/SLVT TT 7nm educational PDK; native LEF DRT and supplement clean, not GDS/PDN/LVS/MCMM or fabricated hardware",
+  "native_dir": "ASIC/asap7_mixed_2116",
+  "replay_dir": "Verification/asap7_mixed_2116_replay",
+  "drc_file": "routed.drc",
+  "replay_exact_files": [
+    "routed.odb",
+    "routed.spef",
+    "routed.v",
+    "routed.drc"
+  ],
+  "sha256": {
+    "routed.odb": "b8447357dfaf11375fb8f272c4330b7a28f56eabfe60079f5441e94c5c1d9e76",
+    "routed.spef": "6f1c4ae7270bb9d4c5ba812b42066a0f7cfc5f9dc4a8dacbedea422d70a3d360",
+    "routed.v": "54ed52d6b648a27033fe856b6f992df93a52931a5864a302d227968eae4edeee",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "asap7_native_route.png": "53dc840849a9bc906a7a6cbd5e045b24f317531d74f292674a3011a7f429a25b",
+    "asap7_native_detail.png": "d90d74c3b3102ddad1f4975239681b99c8c21f82ab49a9c042da2cd402c62910"
+  },
+  "rows": {
+    "1000": [
+      527.425964,
+      8.776063,
+      0.0
+    ],
+    "2115": [
+      0.239198,
+      8.776063,
+      0.0
+    ],
+    "2116": [
+      0.015765,
+      8.776063,
+      0.0
+    ],
+    "2117": [
+      -0.207501,
+      8.776063,
+      -0.207501
+    ]
+  },
+  "original_constraints": {
+    "input_output_max_ps": 200,
+    "input_output_min_ps": 80,
+    "uncertainty_ps": 50,
+    "output_load_fF": 10
+  }
+}

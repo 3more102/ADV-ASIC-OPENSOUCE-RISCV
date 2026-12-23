@@ -1,0 +1,310 @@
+
+-- Running command `read_verilog carry_nibble_prefix_proof.v; prep -top proof; sat -verify -prove bad 0 -show-inputs' --
+
+1. Executing Verilog-2005 frontend: carry_nibble_prefix_proof.v
+Parsing Verilog input from `carry_nibble_prefix_proof.v' to AST representation.
+Generating RTLIL representation for module `\proof'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \proof
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \proof
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $carry_nibble_prefix_proof.v:36$proc$100 in module proof.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 30 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~7 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$148'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$146'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$144'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$142'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$140'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$138'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$136'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:31$proc$134'.
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:36$proc$100'.
+     1/7: $7\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$132
+     2/7: $6\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$128
+     3/7: $5\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$124
+     4/7: $4\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$120
+     5/7: $3\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$116
+     6/7: $2\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$112
+     7/7: $1\less_group$func$carry_nibble_prefix_proof.v:36$5.$result[0:0]$108
+Creating decoders for process `\proof.$carry_nibble_prefix_proof.v:28$proc$16'.
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\proof.\raw[7]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$148'.
+No latch inferred for signal `\proof.\raw[6]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$146'.
+No latch inferred for signal `\proof.\raw[5]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$144'.
+No latch inferred for signal `\proof.\raw[4]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$142'.
+No latch inferred for signal `\proof.\raw[3]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$140'.
+No latch inferred for signal `\proof.\raw[2]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$138'.
+No latch inferred for signal `\proof.\raw[1]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$136'.
+No latch inferred for signal `\proof.\raw[0]' from process `\proof.$carry_nibble_prefix_proof.v:31$proc$134'.
+No latch inferred for signal `\proof.\less_group$func$carry_nibble_prefix_proof.v:36$3.$result' from process `\proof.$carry_nibble_prefix_proof.v:36$proc$100'.
+No latch inferred for signal `\proof.\prefix_carry$func$carry_nibble_prefix_proof.v:28$2.$result' from process `\proof.$carry_nibble_prefix_proof.v:28$proc$16'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$148'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$146'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$144'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$142'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$140'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$138'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$136'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:31$proc$134'.
+Found and cleaned up 7 empty switches in `\proof.$carry_nibble_prefix_proof.v:36$proc$100'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:36$proc$100'.
+Removing empty process `proof.$carry_nibble_prefix_proof.v:28$proc$16'.
+Cleaned up 7 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+<suppressed ~12 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 102 unused wires.
+<suppressed ~2 debug messages>
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+<suppressed ~1 debug messages>
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 106 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:13$reduce_and$42: { $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:16$reduce_and$51: { $carry_nibble_prefix_proof.v:32$xor$80_Y $carry_nibble_prefix_proof.v:32$xor$75_Y $carry_nibble_prefix_proof.v:32$xor$70_Y $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:15$reduce_and$48: { $carry_nibble_prefix_proof.v:32$xor$75_Y $carry_nibble_prefix_proof.v:32$xor$70_Y $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:17$reduce_and$54: { $carry_nibble_prefix_proof.v:32$xor$85_Y $carry_nibble_prefix_proof.v:32$xor$80_Y $carry_nibble_prefix_proof.v:32$xor$75_Y $carry_nibble_prefix_proof.v:32$xor$70_Y $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:14$reduce_and$45: { $carry_nibble_prefix_proof.v:32$xor$70_Y $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+    New input vector for $reduce_and cell $carry_nibble_prefix_proof.v:18$reduce_and$57: { $carry_nibble_prefix_proof.v:32$xor$90_Y $carry_nibble_prefix_proof.v:32$xor$85_Y $carry_nibble_prefix_proof.v:32$xor$80_Y $carry_nibble_prefix_proof.v:32$xor$75_Y $carry_nibble_prefix_proof.v:32$xor$70_Y $carry_nibble_prefix_proof.v:32$xor$65_Y $carry_nibble_prefix_proof.v:32$xor$60_Y }
+  Optimizing cells in module \proof.
+Performed a total of 6 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 106 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \proof.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 106 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:9$or$39 ($or).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:9$or$39 ($or).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:9$or$39 ($or).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$135 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$135 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$137 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$137 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$139 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$139 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$141 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$141 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$143 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$143 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$145 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$145 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$147 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$147 ($add).
+Removed top 1 bits (of 5) from port A of cell proof.$carry_nibble_prefix_proof.v:31$add$149 ($add).
+Removed top 1 bits (of 5) from port B of cell proof.$carry_nibble_prefix_proof.v:31$add$149 ($add).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:8$or$34 ($or).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:8$or$34 ($or).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:8$or$34 ($or).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:9$and$38 ($and).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:9$and$38 ($and).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:9$and$38 ($and).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:7$or$29 ($or).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:7$or$29 ($or).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:7$or$29 ($or).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:8$and$33 ($and).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:8$and$33 ($and).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:8$and$33 ($and).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:8$and$36 ($and).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:8$and$36 ($and).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:8$and$36 ($and).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:7$and$28 ($and).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:7$and$28 ($and).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:7$and$28 ($and).
+Removed top 1 bits (of 8) from port Y of cell proof.$carry_nibble_prefix_proof.v:7$and$31 ($and).
+Removed top 1 bits (of 8) from port A of cell proof.$carry_nibble_prefix_proof.v:7$and$31 ($and).
+Removed top 1 bits (of 8) from port B of cell proof.$carry_nibble_prefix_proof.v:7$and$31 ($and).
+Removed top 1 bits (of 5) from port Y of cell proof.$carry_nibble_prefix_proof.v:31$add$149 ($add).
+Removed top 1 bits (of 8) from wire proof.$carry_nibble_prefix_proof.v:9$and$38_Y.
+Removed top 1 bits (of 8) from wire proof.$carry_nibble_prefix_proof.v:8$and$33_Y.
+Removed top 1 bits (of 8) from wire proof.$carry_nibble_prefix_proof.v:7$and$28_Y.
+Removed top 1 bits (of 8) from wire proof.$0\prefix_carry$func$carry_nibble_prefix_proof.v:28$4.g3[7:0]$26.
+Removed top 1 bits (of 8) from wire proof.$0\prefix_carry$func$carry_nibble_prefix_proof.v:28$4.p2[7:0]$25.
+Removed top 1 bits (of 8) from wire proof.$0\prefix_carry$func$carry_nibble_prefix_proof.v:28$4.g2[7:0]$24.
+Removed top 1 bits (of 8) from wire proof.$0\prefix_carry$func$carry_nibble_prefix_proof.v:28$4.p1[7:0]$23.
+Removed top 1 bits (of 8) from wire proof.$0\prefix_carry$func$carry_nibble_prefix_proof.v:28$4.g1[7:0]$22.
+Removed top 1 bits (of 5) from wire proof.raw[7].
+Removed top 1 bits (of 8) from wire proof.g.
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+Removed 2 unused cells and 11 unused wires.
+<suppressed ~3 debug messages>
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module proof.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\proof'.
+Computing hashes of 104 cells of `\proof'.
+Finding duplicate cells in `\proof'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \proof..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== proof ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       86 wires
+      472 wire bits
+       30 public wires
+      282 public wire bits
+        4 ports
+       66 port bits
+      104 cells
+       18   $add
+       12   $and
+       15   $eq
+        9   $lt
+        7   $mux
+        3   $ne
+       19   $or
+       14   $reduce_and
+        7   $xor
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module proof...
+Found and reported 0 problems.
+
+3. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 104 cells to SAT database.
+Import proof-constraint: \bad = 1'0
+Final proof equation: \bad = 1'0
+Import show expression: \a
+Import show expression: \b
+Import show expression: \cin
+
+Solving problem with 2469 variables and 6837 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+

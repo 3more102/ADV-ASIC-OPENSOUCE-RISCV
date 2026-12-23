@@ -1,0 +1,2895 @@
+{"checks": [
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12083_/Q",
+  "endpoint": "_11987_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_66_clk/A",
+      "x": 0.000040809,
+      "y": 0.000042255,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_66_clk/Y",
+      "x": 0.000041254,
+      "y": 0.000042255,
+      "arrival": 7.743e-11,
+      "slew": 2.322e-11
+    },
+    {
+      "pin": "_12083_/CLK",
+      "x": 0.000041677,
+      "y": 0.000044145,
+      "arrival": 7.831e-11,
+      "slew": 2.333e-11
+    },
+    {
+      "pin": "_12083_/Q",
+      "x": 0.000042789,
+      "y": 0.000044145,
+      "arrival": 1.514e-10,
+      "slew": 1.448e-11
+    },
+    {
+      "pin": "_11987_/D",
+      "x": 0.000041400,
+      "y": 0.000043605,
+      "arrival": 1.518e-10,
+      "slew": 1.452e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_11987_/CLK",
+      "x": 0.000041245,
+      "y": 0.000043605,
+      "arrival": 8.502e-11,
+      "slew": 3.004e-11
+    }
+  ],
+  "data_arrival_time": 1.518e-10,
+  "crpr": -1.151e-12,
+  "margin": 1.757e-11,
+  "required_time": 1.514e-10,
+  "slack": 3.536e-13
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_12362_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10450_/B",
+      "x": 0.000037827,
+      "y": 0.000044415,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10450_/Y",
+      "x": 0.000037972,
+      "y": 0.000044417,
+      "arrival": 1.362e-10,
+      "slew": 8.616e-12
+    },
+    {
+      "pin": "_05466_/B",
+      "x": 0.000038313,
+      "y": 0.000047943,
+      "arrival": 1.362e-10,
+      "slew": 8.616e-12
+    },
+    {
+      "pin": "_05466_/Y",
+      "x": 0.000038398,
+      "y": 0.000047872,
+      "arrival": 1.535e-10,
+      "slew": 7.593e-12
+    },
+    {
+      "pin": "_12362_/D",
+      "x": 0.000038322,
+      "y": 0.000048195,
+      "arrival": 1.535e-10,
+      "slew": 7.593e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/A",
+      "x": 0.000039837,
+      "y": 0.000046845,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/Y",
+      "x": 0.000040282,
+      "y": 0.000046845,
+      "arrival": 8.275e-11,
+      "slew": 2.884e-11
+    },
+    {
+      "pin": "_12362_/CLK",
+      "x": 0.000038167,
+      "y": 0.000048195,
+      "arrival": 8.440e-11,
+      "slew": 2.915e-11
+    }
+  ],
+  "data_arrival_time": 1.535e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.822e-11,
+  "required_time": 1.526e-10,
+  "slack": 8.399e-13
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12068_/Q",
+  "endpoint": "_11292_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/A",
+      "x": 0.000033303,
+      "y": 0.000051705,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000051705,
+      "arrival": 7.807e-11,
+      "slew": 2.608e-11
+    },
+    {
+      "pin": "_12068_/CLK",
+      "x": 0.000033469,
+      "y": 0.000051165,
+      "arrival": 7.957e-11,
+      "slew": 2.636e-11
+    },
+    {
+      "pin": "_12068_/Q",
+      "x": 0.000034581,
+      "y": 0.000051165,
+      "arrival": 1.496e-10,
+      "slew": 8.414e-12
+    },
+    {
+      "pin": "_11292_/D",
+      "x": 0.000033570,
+      "y": 0.000051435,
+      "arrival": 1.497e-10,
+      "slew": 8.414e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/A",
+      "x": 0.000033303,
+      "y": 0.000051705,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_48_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000051705,
+      "arrival": 8.304e-11,
+      "slew": 3.025e-11
+    },
+    {
+      "pin": "_11292_/CLK",
+      "x": 0.000033415,
+      "y": 0.000051435,
+      "arrival": 8.394e-11,
+      "slew": 3.033e-11
+    }
+  ],
+  "data_arrival_time": 1.497e-10,
+  "crpr": -4.967e-12,
+  "margin": 1.868e-11,
+  "required_time": 1.476e-10,
+  "slack": 2.049e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_12361_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10446_/B",
+      "x": 0.000038151,
+      "y": 0.000044955,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10446_/Y",
+      "x": 0.000038296,
+      "y": 0.000044957,
+      "arrival": 1.362e-10,
+      "slew": 8.537e-12
+    },
+    {
+      "pin": "_05465_/B",
+      "x": 0.000038691,
+      "y": 0.000049023,
+      "arrival": 1.362e-10,
+      "slew": 8.537e-12
+    },
+    {
+      "pin": "_05465_/Y",
+      "x": 0.000038776,
+      "y": 0.000048952,
+      "arrival": 1.534e-10,
+      "slew": 7.593e-12
+    },
+    {
+      "pin": "_12361_/D",
+      "x": 0.000038376,
+      "y": 0.000049275,
+      "arrival": 1.534e-10,
+      "slew": 7.593e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_47_clk/A",
+      "x": 0.000040161,
+      "y": 0.000051435,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_47_clk/Y",
+      "x": 0.000040606,
+      "y": 0.000051435,
+      "arrival": 8.243e-11,
+      "slew": 2.724e-11
+    },
+    {
+      "pin": "_12361_/CLK",
+      "x": 0.000038221,
+      "y": 0.000049275,
+      "arrival": 8.352e-11,
+      "slew": 2.738e-11
+    }
+  ],
+  "data_arrival_time": 1.534e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.775e-11,
+  "required_time": 1.513e-10,
+  "slack": 2.130e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_12358_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.129e-10,
+      "slew": 5.174e-11
+    },
+    {
+      "pin": "_05848_/A",
+      "x": 0.000030127,
+      "y": 0.000048237,
+      "arrival": 1.129e-10,
+      "slew": 5.174e-11
+    },
+    {
+      "pin": "_05848_/Y",
+      "x": 0.000030132,
+      "y": 0.000048196,
+      "arrival": 1.273e-10,
+      "slew": 2.305e-11
+    },
+    {
+      "pin": "_06892_/A1",
+      "x": 0.000034803,
+      "y": 0.000047367,
+      "arrival": 1.273e-10,
+      "slew": 2.305e-11
+    },
+    {
+      "pin": "_06892_/Y",
+      "x": 0.000035098,
+      "y": 0.000047385,
+      "arrival": 1.533e-10,
+      "slew": 5.663e-12
+    },
+    {
+      "pin": "_12358_/D",
+      "x": 0.000034110,
+      "y": 0.000047115,
+      "arrival": 1.533e-10,
+      "slew": 5.663e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/A",
+      "x": 0.000034167,
+      "y": 0.000047385,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/Y",
+      "x": 0.000034612,
+      "y": 0.000047385,
+      "arrival": 8.257e-11,
+      "slew": 2.759e-11
+    },
+    {
+      "pin": "_12358_/CLK",
+      "x": 0.000033955,
+      "y": 0.000047115,
+      "arrival": 8.353e-11,
+      "slew": 2.770e-11
+    }
+  ],
+  "data_arrival_time": 1.533e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.763e-11,
+  "required_time": 1.512e-10,
+  "slack": 2.164e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_11882_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10450_/B",
+      "x": 0.000037827,
+      "y": 0.000044415,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10450_/Y",
+      "x": 0.000037972,
+      "y": 0.000044417,
+      "arrival": 1.362e-10,
+      "slew": 8.616e-12
+    },
+    {
+      "pin": "_10452_/A2",
+      "x": 0.000038151,
+      "y": 0.000046017,
+      "arrival": 1.362e-10,
+      "slew": 8.616e-12
+    },
+    {
+      "pin": "_10452_/Y",
+      "x": 0.000038290,
+      "y": 0.000046087,
+      "arrival": 1.551e-10,
+      "slew": 7.591e-12
+    },
+    {
+      "pin": "_11882_/D",
+      "x": 0.000037782,
+      "y": 0.000046305,
+      "arrival": 1.551e-10,
+      "slew": 7.591e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/A",
+      "x": 0.000039837,
+      "y": 0.000046845,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/Y",
+      "x": 0.000040282,
+      "y": 0.000046845,
+      "arrival": 8.275e-11,
+      "slew": 2.884e-11
+    },
+    {
+      "pin": "_11882_/CLK",
+      "x": 0.000037627,
+      "y": 0.000046305,
+      "arrival": 8.459e-11,
+      "slew": 2.922e-11
+    }
+  ],
+  "data_arrival_time": 1.551e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.824e-11,
+  "required_time": 1.528e-10,
+  "slack": 2.303e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_12370_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10314_/B",
+      "x": 0.000035235,
+      "y": 0.000044145,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10314_/Y",
+      "x": 0.000035402,
+      "y": 0.000044145,
+      "arrival": 1.388e-10,
+      "slew": 7.631e-12
+    },
+    {
+      "pin": "_05476_/B",
+      "x": 0.000044469,
+      "y": 0.000042777,
+      "arrival": 1.388e-10,
+      "slew": 7.631e-12
+    },
+    {
+      "pin": "_05476_/Y",
+      "x": 0.000044554,
+      "y": 0.000042847,
+      "arrival": 1.558e-10,
+      "slew": 7.592e-12
+    },
+    {
+      "pin": "_12370_/D",
+      "x": 0.000044262,
+      "y": 0.000042525,
+      "arrival": 1.558e-10,
+      "slew": 7.592e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_12370_/CLK",
+      "x": 0.000044107,
+      "y": 0.000042525,
+      "arrival": 8.479e-11,
+      "slew": 2.990e-11
+    }
+  ],
+  "data_arrival_time": 1.558e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.842e-11,
+  "required_time": 1.532e-10,
+  "slack": 2.591e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12099_/Q",
+  "endpoint": "_11971_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 7.808e-11,
+      "slew": 2.552e-11
+    },
+    {
+      "pin": "_12099_/CLK",
+      "x": 0.000046375,
+      "y": 0.000052785,
+      "arrival": 7.883e-11,
+      "slew": 2.558e-11
+    },
+    {
+      "pin": "_12099_/Q",
+      "x": 0.000047487,
+      "y": 0.000052785,
+      "arrival": 1.507e-10,
+      "slew": 1.091e-11
+    },
+    {
+      "pin": "_11971_/D",
+      "x": 0.000047232,
+      "y": 0.000053055,
+      "arrival": 1.509e-10,
+      "slew": 1.091e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_11971_/CLK",
+      "x": 0.000047077,
+      "y": 0.000053055,
+      "arrival": 8.470e-11,
+      "slew": 3.011e-11
+    }
+  ],
+  "data_arrival_time": 1.509e-10,
+  "crpr": -5.073e-12,
+  "margin": 1.862e-11,
+  "required_time": 1.482e-10,
+  "slack": 2.607e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_11223_/Q",
+  "endpoint": "_10909_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_61_clk/A",
+      "x": 0.000055659,
+      "y": 0.000040635,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_61_clk/Y",
+      "x": 0.000056104,
+      "y": 0.000040635,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11223_/CLK",
+      "x": 0.000055015,
+      "y": 0.000041175,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11223_/Q",
+      "x": 0.000056127,
+      "y": 0.000041175,
+      "arrival": 1.459e-10,
+      "slew": 1.009e-11
+    },
+    {
+      "pin": "_08773_/A",
+      "x": 0.000056453,
+      "y": 0.000042304,
+      "arrival": 1.459e-10,
+      "slew": 1.009e-11
+    },
+    {
+      "pin": "_08773_/Y",
+      "x": 0.000056551,
+      "y": 0.000042280,
+      "arrival": 1.542e-10,
+      "slew": 8.476e-12
+    },
+    {
+      "pin": "_10909_/D",
+      "x": 0.000056628,
+      "y": 0.000042525,
+      "arrival": 1.542e-10,
+      "slew": 8.476e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/A",
+      "x": 0.000056955,
+      "y": 0.000046305,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/Y",
+      "x": 0.000057400,
+      "y": 0.000046305,
+      "arrival": 8.311e-11,
+      "slew": 2.945e-11
+    },
+    {
+      "pin": "_10909_/CLK",
+      "x": 0.000056473,
+      "y": 0.000042525,
+      "arrival": 8.505e-11,
+      "slew": 2.988e-11
+    }
+  ],
+  "data_arrival_time": 1.542e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.856e-11,
+  "required_time": 1.508e-10,
+  "slack": 3.387e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12095_/Q",
+  "endpoint": "_11975_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_59_clk/A",
+      "x": 0.000052581,
+      "y": 0.000046305,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_59_clk/Y",
+      "x": 0.000053026,
+      "y": 0.000046305,
+      "arrival": 7.825e-11,
+      "slew": 2.519e-11
+    },
+    {
+      "pin": "_12095_/CLK",
+      "x": 0.000054745,
+      "y": 0.000045765,
+      "arrival": 7.905e-11,
+      "slew": 2.527e-11
+    },
+    {
+      "pin": "_12095_/Q",
+      "x": 0.000055857,
+      "y": 0.000045765,
+      "arrival": 1.526e-10,
+      "slew": 1.439e-11
+    },
+    {
+      "pin": "_11975_/D",
+      "x": 0.000056034,
+      "y": 0.000045495,
+      "arrival": 1.528e-10,
+      "slew": 1.440e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/A",
+      "x": 0.000056955,
+      "y": 0.000046305,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/Y",
+      "x": 0.000057400,
+      "y": 0.000046305,
+      "arrival": 8.311e-11,
+      "slew": 2.945e-11
+    },
+    {
+      "pin": "_11975_/CLK",
+      "x": 0.000055879,
+      "y": 0.000045495,
+      "arrival": 8.460e-11,
+      "slew": 2.970e-11
+    }
+  ],
+  "data_arrival_time": 1.528e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.752e-11,
+  "required_time": 1.493e-10,
+  "slack": 3.437e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_11291_/Q",
+  "endpoint": "_10996_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_58_clk/A",
+      "x": 0.000048585,
+      "y": 0.000049275,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_58_clk/Y",
+      "x": 0.000049030,
+      "y": 0.000049275,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11291_/CLK",
+      "x": 0.000047401,
+      "y": 0.000051435,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11291_/Q",
+      "x": 0.000048513,
+      "y": 0.000051435,
+      "arrival": 1.459e-10,
+      "slew": 1.009e-11
+    },
+    {
+      "pin": "_10265_/A",
+      "x": 0.000049001,
+      "y": 0.000051484,
+      "arrival": 1.459e-10,
+      "slew": 1.009e-11
+    },
+    {
+      "pin": "_10265_/Y",
+      "x": 0.000049099,
+      "y": 0.000051460,
+      "arrival": 1.542e-10,
+      "slew": 8.476e-12
+    },
+    {
+      "pin": "_10996_/D",
+      "x": 0.000045126,
+      "y": 0.000051165,
+      "arrival": 1.542e-10,
+      "slew": 8.476e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_10996_/CLK",
+      "x": 0.000044971,
+      "y": 0.000051165,
+      "arrival": 8.473e-11,
+      "slew": 3.012e-11
+    }
+  ],
+  "data_arrival_time": 1.542e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.863e-11,
+  "required_time": 1.506e-10,
+  "slack": 3.642e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "instr_valid",
+  "endpoint": "_12369_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "instr_valid",
+      "x": 0.000034572,
+      "y": 0.000063958,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/A",
+      "x": 0.000036054,
+      "y": 0.000054675,
+      "arrival": 8.000e-11,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "hold28/Y",
+      "x": 0.000036231,
+      "y": 0.000054675,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10442_/B",
+      "x": 0.000035775,
+      "y": 0.000045225,
+      "arrival": 1.108e-10,
+      "slew": 4.139e-11
+    },
+    {
+      "pin": "_10442_/Y",
+      "x": 0.000035942,
+      "y": 0.000045225,
+      "arrival": 1.388e-10,
+      "slew": 7.652e-12
+    },
+    {
+      "pin": "_05475_/B",
+      "x": 0.000043821,
+      "y": 0.000045243,
+      "arrival": 1.388e-10,
+      "slew": 7.652e-12
+    },
+    {
+      "pin": "_05475_/Y",
+      "x": 0.000043906,
+      "y": 0.000045172,
+      "arrival": 1.558e-10,
+      "slew": 7.592e-12
+    },
+    {
+      "pin": "_12369_/D",
+      "x": 0.000043452,
+      "y": 0.000044955,
+      "arrival": 1.558e-10,
+      "slew": 7.592e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_12369_/CLK",
+      "x": 0.000043297,
+      "y": 0.000044955,
+      "arrival": 8.363e-11,
+      "slew": 2.945e-11
+    }
+  ],
+  "data_arrival_time": 1.558e-10,
+  "crpr": -0.000e+00,
+  "margin": 1.830e-11,
+  "required_time": 1.519e-10,
+  "slack": 3.877e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12096_/Q",
+  "endpoint": "_11968_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 7.762e-11,
+      "slew": 2.429e-11
+    },
+    {
+      "pin": "_12096_/CLK",
+      "x": 0.000050047,
+      "y": 0.000054135,
+      "arrival": 7.871e-11,
+      "slew": 2.445e-11
+    },
+    {
+      "pin": "_12096_/Q",
+      "x": 0.000051159,
+      "y": 0.000054135,
+      "arrival": 1.508e-10,
+      "slew": 1.207e-11
+    },
+    {
+      "pin": "_11968_/D",
+      "x": 0.000049824,
+      "y": 0.000053595,
+      "arrival": 1.512e-10,
+      "slew": 1.207e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 8.260e-11,
+      "slew": 2.821e-11
+    },
+    {
+      "pin": "_11968_/CLK",
+      "x": 0.000049669,
+      "y": 0.000053595,
+      "arrival": 8.406e-11,
+      "slew": 2.846e-11
+    }
+  ],
+  "data_arrival_time": 1.512e-10,
+  "crpr": -4.974e-12,
+  "margin": 1.782e-11,
+  "required_time": 1.469e-10,
+  "slack": 4.251e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12088_/Q",
+  "endpoint": "_11976_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 7.808e-11,
+      "slew": 2.552e-11
+    },
+    {
+      "pin": "_12088_/CLK",
+      "x": 0.000044971,
+      "y": 0.000050085,
+      "arrival": 7.951e-11,
+      "slew": 2.578e-11
+    },
+    {
+      "pin": "_12088_/Q",
+      "x": 0.000046083,
+      "y": 0.000050085,
+      "arrival": 1.527e-10,
+      "slew": 1.351e-11
+    },
+    {
+      "pin": "_11976_/D",
+      "x": 0.000043776,
+      "y": 0.000046305,
+      "arrival": 1.534e-10,
+      "slew": 1.354e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/A",
+      "x": 0.000044211,
+      "y": 0.000045225,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_65_clk/Y",
+      "x": 0.000044656,
+      "y": 0.000045225,
+      "arrival": 8.252e-11,
+      "slew": 2.933e-11
+    },
+    {
+      "pin": "_11976_/CLK",
+      "x": 0.000043621,
+      "y": 0.000046305,
+      "arrival": 8.409e-11,
+      "slew": 2.959e-11
+    }
+  ],
+  "data_arrival_time": 1.534e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.773e-11,
+  "required_time": 1.490e-10,
+  "slack": 4.357e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12082_/Q",
+  "endpoint": "_11986_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/A",
+      "x": 0.000039837,
+      "y": 0.000046845,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_46_clk/Y",
+      "x": 0.000040282,
+      "y": 0.000046845,
+      "arrival": 7.780e-11,
+      "slew": 2.491e-11
+    },
+    {
+      "pin": "_12082_/CLK",
+      "x": 0.000040597,
+      "y": 0.000045495,
+      "arrival": 7.887e-11,
+      "slew": 2.506e-11
+    },
+    {
+      "pin": "_12082_/Q",
+      "x": 0.000041709,
+      "y": 0.000045495,
+      "arrival": 1.521e-10,
+      "slew": 1.339e-11
+    },
+    {
+      "pin": "_11986_/D",
+      "x": 0.000040860,
+      "y": 0.000045225,
+      "arrival": 1.523e-10,
+      "slew": 1.341e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_66_clk/A",
+      "x": 0.000040809,
+      "y": 0.000042255,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_66_clk/Y",
+      "x": 0.000041254,
+      "y": 0.000042255,
+      "arrival": 8.240e-11,
+      "slew": 2.694e-11
+    },
+    {
+      "pin": "_11986_/CLK",
+      "x": 0.000040705,
+      "y": 0.000045225,
+      "arrival": 8.356e-11,
+      "slew": 2.711e-11
+    }
+  ],
+  "data_arrival_time": 1.523e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.713e-11,
+  "required_time": 1.479e-10,
+  "slack": 4.423e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12084_/Q",
+  "endpoint": "_11980_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/A",
+      "x": 0.000034167,
+      "y": 0.000047385,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/Y",
+      "x": 0.000034612,
+      "y": 0.000047385,
+      "arrival": 7.761e-11,
+      "slew": 2.384e-11
+    },
+    {
+      "pin": "_12084_/CLK",
+      "x": 0.000031309,
+      "y": 0.000048195,
+      "arrival": 7.872e-11,
+      "slew": 2.401e-11
+    },
+    {
+      "pin": "_12084_/Q",
+      "x": 0.000032421,
+      "y": 0.000048195,
+      "arrival": 1.511e-10,
+      "slew": 1.263e-11
+    },
+    {
+      "pin": "_11980_/D",
+      "x": 0.000031140,
+      "y": 0.000047925,
+      "arrival": 1.514e-10,
+      "slew": 1.267e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/A",
+      "x": 0.000034167,
+      "y": 0.000047385,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_45_clk/Y",
+      "x": 0.000034612,
+      "y": 0.000047385,
+      "arrival": 8.257e-11,
+      "slew": 2.759e-11
+    },
+    {
+      "pin": "_11980_/CLK",
+      "x": 0.000030985,
+      "y": 0.000047925,
+      "arrival": 8.389e-11,
+      "slew": 2.780e-11
+    }
+  ],
+  "data_arrival_time": 1.514e-10,
+  "crpr": -4.952e-12,
+  "margin": 1.748e-11,
+  "required_time": 1.464e-10,
+  "slack": 5.007e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_11294_/Q",
+  "endpoint": "_10935_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_52_clk/A",
+      "x": 0.000040755,
+      "y": 0.000056565,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_52_clk/Y",
+      "x": 0.000041200,
+      "y": 0.000056565,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11294_/CLK",
+      "x": 0.000041083,
+      "y": 0.000054675,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11294_/Q",
+      "x": 0.000042195,
+      "y": 0.000054675,
+      "arrival": 1.405e-10,
+      "slew": 7.112e-12
+    },
+    {
+      "pin": "hold259/A",
+      "x": 0.000042426,
+      "y": 0.000054945,
+      "arrival": 1.405e-10,
+      "slew": 7.112e-12
+    },
+    {
+      "pin": "hold259/Y",
+      "x": 0.000042603,
+      "y": 0.000054945,
+      "arrival": 1.577e-10,
+      "slew": 6.590e-12
+    },
+    {
+      "pin": "_10935_/D",
+      "x": 0.000042588,
+      "y": 0.000054675,
+      "arrival": 1.577e-10,
+      "slew": 6.590e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/A",
+      "x": 0.000044697,
+      "y": 0.000052515,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_53_clk/Y",
+      "x": 0.000045142,
+      "y": 0.000052515,
+      "arrival": 8.316e-11,
+      "slew": 2.986e-11
+    },
+    {
+      "pin": "_10935_/CLK",
+      "x": 0.000042433,
+      "y": 0.000054675,
+      "arrival": 8.528e-11,
+      "slew": 3.036e-11
+    }
+  ],
+  "data_arrival_time": 1.577e-10,
+  "crpr": -1.151e-12,
+  "margin": 1.837e-11,
+  "required_time": 1.525e-10,
+  "slack": 5.163e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12086_/Q",
+  "endpoint": "_11982_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_44_clk/A",
+      "x": 0.000033303,
+      "y": 0.000042525,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_44_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000042525,
+      "arrival": 7.640e-11,
+      "slew": 2.568e-11
+    },
+    {
+      "pin": "_12086_/CLK",
+      "x": 0.000031471,
+      "y": 0.000043875,
+      "arrival": 8.108e-11,
+      "slew": 2.876e-11
+    },
+    {
+      "pin": "_12086_/Q",
+      "x": 0.000032583,
+      "y": 0.000043875,
+      "arrival": 1.556e-10,
+      "slew": 1.413e-11
+    },
+    {
+      "pin": "_11982_/D",
+      "x": 0.000031302,
+      "y": 0.000044145,
+      "arrival": 1.558e-10,
+      "slew": 1.414e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/A",
+      "x": 0.000040969,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_6_0_clk/Y",
+      "x": 0.000042100,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_44_clk/A",
+      "x": 0.000033303,
+      "y": 0.000042525,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_44_clk/Y",
+      "x": 0.000033748,
+      "y": 0.000042525,
+      "arrival": 8.101e-11,
+      "slew": 2.999e-11
+    },
+    {
+      "pin": "_11982_/CLK",
+      "x": 0.000031147,
+      "y": 0.000044145,
+      "arrival": 8.665e-11,
+      "slew": 3.384e-11
+    }
+  ],
+  "data_arrival_time": 1.558e-10,
+  "crpr": -4.609e-12,
+  "margin": 1.860e-11,
+  "required_time": 1.506e-10,
+  "slack": 5.165e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_11222_/Q",
+  "endpoint": "_10908_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_61_clk/A",
+      "x": 0.000055659,
+      "y": 0.000040635,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_61_clk/Y",
+      "x": 0.000056104,
+      "y": 0.000040635,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11222_/CLK",
+      "x": 0.000054205,
+      "y": 0.000041445,
+      "arrival": 7.450e-11,
+      "slew": 1.688e-11
+    },
+    {
+      "pin": "_11222_/Q",
+      "x": 0.000055317,
+      "y": 0.000041445,
+      "arrival": 1.474e-10,
+      "slew": 1.189e-11
+    },
+    {
+      "pin": "_08774_/A",
+      "x": 0.000055739,
+      "y": 0.000042296,
+      "arrival": 1.474e-10,
+      "slew": 1.189e-11
+    },
+    {
+      "pin": "_08774_/Y",
+      "x": 0.000055903,
+      "y": 0.000042230,
+      "arrival": 1.561e-10,
+      "slew": 8.794e-12
+    },
+    {
+      "pin": "_10908_/D",
+      "x": 0.000056034,
+      "y": 0.000043335,
+      "arrival": 1.561e-10,
+      "slew": 8.794e-12
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/A",
+      "x": 0.000056955,
+      "y": 0.000046305,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_60_clk/Y",
+      "x": 0.000057400,
+      "y": 0.000046305,
+      "arrival": 8.311e-11,
+      "slew": 2.945e-11
+    },
+    {
+      "pin": "_10908_/CLK",
+      "x": 0.000055879,
+      "y": 0.000043335,
+      "arrival": 8.498e-11,
+      "slew": 2.985e-11
+    }
+  ],
+  "data_arrival_time": 1.561e-10,
+  "crpr": -2.774e-12,
+  "margin": 1.860e-11,
+  "required_time": 1.508e-10,
+  "slack": 5.281e-12
+},
+{
+  "type": "check",
+  "path_group": "clk",
+  "path_type": "min",
+  "startpoint": "_12098_/Q",
+  "endpoint": "_11970_/D",
+  "source_clock": "clk",
+  "source_clock_edge": "rise",
+  "source_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.149e-11,
+      "slew": 1.504e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 4.724e-11,
+      "slew": 1.274e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 7.762e-11,
+      "slew": 2.429e-11
+    },
+    {
+      "pin": "_12098_/CLK",
+      "x": 0.000047023,
+      "y": 0.000054945,
+      "arrival": 7.848e-11,
+      "slew": 2.439e-11
+    },
+    {
+      "pin": "_12098_/Q",
+      "x": 0.000048135,
+      "y": 0.000054945,
+      "arrival": 1.512e-10,
+      "slew": 1.334e-11
+    },
+    {
+      "pin": "_11970_/D",
+      "x": 0.000047610,
+      "y": 0.000053865,
+      "arrival": 1.516e-10,
+      "slew": 1.338e-11
+    }
+  ],
+  "target_clock": "clk",
+  "target_clock_edge": "rise",
+  "target_clock_path": [
+    {
+      "pin": "clk",
+      "x": 0.000027852,
+      "y": 0.000063958,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/A",
+      "x": 0.000030007,
+      "y": 0.000036855,
+      "arrival": 0.000e+00,
+      "slew": 0.000e+00
+    },
+    {
+      "pin": "clkbuf_0_clk/Y",
+      "x": 0.000031138,
+      "y": 0.000036855,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/A",
+      "x": 0.000046369,
+      "y": 0.000047655,
+      "arrival": 2.264e-11,
+      "slew": 1.748e-11
+    },
+    {
+      "pin": "clkbuf_3_7_0_clk/Y",
+      "x": 0.000047500,
+      "y": 0.000047655,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/A",
+      "x": 0.000048315,
+      "y": 0.000054945,
+      "arrival": 5.002e-11,
+      "slew": 1.440e-11
+    },
+    {
+      "pin": "clkbuf_leaf_54_clk/Y",
+      "x": 0.000048760,
+      "y": 0.000054945,
+      "arrival": 8.260e-11,
+      "slew": 2.821e-11
+    },
+    {
+      "pin": "_11970_/CLK",
+      "x": 0.000047455,
+      "y": 0.000053865,
+      "arrival": 8.380e-11,
+      "slew": 2.837e-11
+    }
+  ],
+  "data_arrival_time": 1.516e-10,
+  "crpr": -4.974e-12,
+  "margin": 1.746e-11,
+  "required_time": 1.463e-10,
+  "slack": 5.325e-12
+}
+]
+}

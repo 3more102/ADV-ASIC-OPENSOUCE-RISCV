@@ -1,0 +1,37 @@
+{
+  "device": "xc7z020clg400-3",
+  "clock_to_q_ps": 258,
+  "routing_arcs": [
+    {
+      "from_": "u.$auto$ff.cc:337:slice$7649/Q",
+      "to": "u.$abc$101220$lut$aiger101219$9362/A5",
+      "reported_ps": 1953.999996,
+      "typ_ps": 1954.0
+    },
+    {
+      "from_": "u.$abc$101220$lut$aiger101219$9362/O6",
+      "to": "u.$abc$101220$lut$aiger101219$9366/A1",
+      "reported_ps": 915.000021,
+      "typ_ps": 915.0
+    },
+    {
+      "from_": "u.$abc$101220$lut$aiger101219$9366/O6",
+      "to": "u.$auto$abc_ops_reintegrate.cc:772:reintegrate$101266/A3",
+      "reported_ps": 514.999986,
+      "typ_ps": 515.0
+    },
+    {
+      "from_": "u.$auto$abc_ops_reintegrate.cc:772:reintegrate$101266/O5",
+      "to": "u.$auto$ff.cc:337:slice$7337/D",
+      "reported_ps": 15.0,
+      "typ_ps": 15.0
+    }
+  ],
+  "critical_path_report_sum_ns": 4.024999990127981,
+  "computed_MHz": 248.4472055783045,
+  "native_report_MHz": 248.44720458984375,
+  "native_constraint_MHz": 248.015869140625,
+  "native_fasm_sha256": "15bbcf18996800032ba6a9926c824e3f6ceeae10d5ea2ab5c4f9cdb235519c20",
+  "sdf_sha256": "55fa3310c5190b64d1eb50d693371acf090c33ef93e082d681c761ff06103dc2",
+  "scope": "separate approximate speed-grade timing model; native strict internal setup, not board or same-grade architecture gain"
+}

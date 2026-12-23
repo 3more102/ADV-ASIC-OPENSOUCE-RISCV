@@ -1,0 +1,98 @@
+{
+  "technology": "ASAP7 predictive 7nm RVT TT 0.7V",
+  "scope": "separate library and floorplan, same absolute IO/uncertainty/load; no manufactured chip signoff; native educational result",
+  "peak": 1979,
+  "setup_ps": 0.108552,
+  "hold_ps": 0.19254,
+  "next_fail": [
+    1980.0,
+    -0.146633,
+    0.19254,
+    -0.164507
+  ],
+  "drc": 0,
+  "electrical": 0,
+  "unloaded": 76,
+  "partial": 0,
+  "area_um2": 1571,
+  "cycles": 16065,
+  "retired": 1563,
+  "original_constraints": {
+    "input_output_max_ps": 200,
+    "input_output_min_ps": 80,
+    "uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "die_um": [
+    64,
+    64
+  ],
+  "archive_sha256": "fb6cef31f85b6813998b5b467d63f9ab710011486a1ab8b6c37f3b37315039ae",
+  "sha256": {
+    "routed.odb": "18f500b84c89ed2ffc210c5fba73c3fb471d21a25daecba413e5e2ac4ef684d7",
+    "routed.spef": "8c8bf9e32625c500cf7aa1e0af67230bb37038721317eec3628dd569d30fa58c",
+    "routed.v": "0cf985f391e6b0337cfbae080846a0d4828c02601505e4c1e9bf6b1f0989d966",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "asap7_native_route.png": "444986da19a9713a7d66ae125a6e8722f4c4c5990a73e8cd2b2e351dbefb1d93",
+    "asap7_native_detail.png": "74253684546ecddfa45b6cdf34e2e76ab2e793f6ffe25c854824d4b5f7787ed8"
+  },
+  "rows": [
+    [
+      1800.0,
+      50.358414,
+      0.19254,
+      0.0
+    ],
+    [
+      1900.0,
+      21.118635,
+      0.19254,
+      0.0
+    ],
+    [
+      1950.0,
+      7.623374,
+      0.19254,
+      0.0
+    ],
+    [
+      1975.0,
+      1.131956,
+      0.19254,
+      0.0
+    ],
+    [
+      1978.0,
+      0.364014,
+      0.19254,
+      0.0
+    ],
+    [
+      1979.0,
+      0.108552,
+      0.19254,
+      0.0
+    ],
+    [
+      1980.0,
+      -0.146633,
+      0.19254,
+      -0.164507
+    ],
+    [
+      1981.0,
+      -0.401595,
+      0.19254,
+      -0.674433
+    ],
+    [
+      2000.0,
+      -5.197148,
+      0.19254,
+      -12.561091
+    ]
+  ],
+  "independent_replay_pending": false,
+  "independent_replay_pass": true,
+  "replay_log_sha256": "607b8b1241403a8eb0ebf85916e9f9123cc6cf528e3e74bb2dda18c0cc8637ac"
+}

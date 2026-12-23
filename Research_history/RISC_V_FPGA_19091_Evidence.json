@@ -1,0 +1,68 @@
+{
+  "native_archive_sha256": "febc493c5e4ddb74617149b5586f4883959641d800499390124e5d10c01830aa",
+  "audit": {
+    "mhz": 190.91256713867188,
+    "constraint": 180.01800537109375,
+    "ff": 2243,
+    "ram_lut_cells": 0,
+    "pads": 78,
+    "ff_expected": 4422,
+    "ff_observed": 4422,
+    "ff_missing": [],
+    "ff_extra": [],
+    "ram_expected": 0,
+    "ram_observed": 0,
+    "ram_missing": [],
+    "ram_extra": [],
+    "utilization": {
+      "BUFGCTRL": 1,
+      "CARRY4": 68,
+      "IOB33_INBUF_EN": 38,
+      "IOB33_OUTBUF": 40,
+      "PAD": 78,
+      "SLICE_FFX": 2243,
+      "SLICE_LUTX": 2223
+    },
+    "timing_complete_internal": true
+  },
+  "fasm_sha256": "d271cc7559b6ff670f6a5aa929a0e599c5d910449373bab6f921b3876065908f",
+  "independent_replay_exact_fasm": true,
+  "replay_audit": {
+    "mhz": 190.91256713867188,
+    "constraint": 180.01800537109375,
+    "ff": 2243,
+    "ram_lut_cells": 0,
+    "pads": 78,
+    "ff_expected": 4422,
+    "ff_observed": 4422,
+    "ff_missing": [],
+    "ff_extra": [],
+    "ram_expected": 0,
+    "ram_observed": 0,
+    "ram_missing": [],
+    "ram_extra": [],
+    "utilization": {
+      "BUFGCTRL": 1,
+      "CARRY4": 68,
+      "IOB33_INBUF_EN": 38,
+      "IOB33_OUTBUF": 40,
+      "PAD": 78,
+      "SLICE_FFX": 2243,
+      "SLICE_LUTX": 2223
+    },
+    "timing_complete_internal": true
+  },
+  "mapped_function": "PASS FPGA wrapper PIPE=0 retired=1563 signature_registers=32\n/tmp/bankselect_replay/fpga_tb_long.v:47: $finish called at 163150 (1s)\n",
+  "mapped_netlist_sha256": "bbb9e88fd31ccc255927097395fc86b72a742bb905bf65ab91729a3d8a7c2ddc",
+  "mapped_json_sha256": "197e5e8065eb451248bec813609c75970cbdee39b9c845e60e3d2389eeb2544d",
+  "seed": 2,
+  "weight": 30,
+  "critexp": 4,
+  "requested_mhz": 180,
+  "router_flags": [
+    "--tmg-ripup",
+    "--router2-alt-weights",
+    "--router2-slack-order"
+  ],
+  "scope": "Internal setup only; no external I/O or hold or board measurement."
+}

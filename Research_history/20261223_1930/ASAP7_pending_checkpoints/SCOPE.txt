@@ -1,0 +1,3 @@
+2097 MHz mixed RVT/SLVT native full detail route and electrical clean, mapped functional PASS; independent replay and supplemental native DRC still pending. 2116 MHz mixed x4 slew fix passes timing/mapped but separate drt::check_drc reports eight M4 EOL markers on two nets, rejected. EOL repair global target checkpoint preserved; no final route yet.
+
+Supplemental native DRC completed: 2097 mixed RVT/SLVT has 18 M4 EOL markers, rejected despite full detailed-route summary zero. The x4 2116 candidate has 8 markers. Exact route states remain research only. x4_eolrepair route.tcl needs read_sdc flow_1900.sdc instead of flow_1800.sdc before replay.

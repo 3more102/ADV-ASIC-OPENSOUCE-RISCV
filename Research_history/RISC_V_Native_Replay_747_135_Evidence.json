@@ -1,0 +1,30 @@
+{
+  "scope": "Independent educational RISC-V core; Nangate 45 typical extracted ASIC; internal FPGA timing only, no board or foundry signoff",
+  "asic_archive": {
+    "id": "libfile_a740ef4447808191af04642550d05285",
+    "sha256": "45daea1db6da95da08cf3069278461e64f4dfabd5406324c36f9abd2e36811ef"
+  },
+  "fpga_archive": {
+    "id": "libfile_ce4c245589a4819184b412ac5ca05cc6",
+    "sha256": "db99ba7ba1a6b404f65d1ad81c6f15f641543bf235c495674e54706327abe071"
+  },
+  "verified_replay": "Evidence directory: /tmp/tmp.Cqbyu0ne6Y\nRISC_V_750Resize_Native_Candidate.tar.gz: OK\nRISC_V_PCFront_Native_Route.tar.gz: OK\nELECTRICAL_VIOLATORS_BEGIN\nELECTRICAL_VIOLATORS_END\n               0.000301   slack (MET)\n               0.004060   slack (MET)\nPASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=6313\n/workspace/scratch/28f8c030598d/riscv-own/mapped_tb.v:39: $finish called at 63220 (1s)\nrouted.fasm: OK\nPASS native 747 MHz ASIC + strict 135 MHz FPGA replay\n",
+  "native_gui_exports": "OpenROAD save_image directly on accepted ODB; original PNG files retained. Full GUI window not captured. nextpnr native SVG output blank, rejected instead of presenting fake evidence.",
+  "hashes": {
+    "core_splitmem.v": "11311f8495b92fafe922cc1c3fa462c26c53a6a6aab8a49b1bba5912c36a7e42",
+    "core_pcfront.v": "a6618075ff6a919db717ce240326c1e899e54fc16edd0423acaa21a46fb69773",
+    "flow.sdc": "91a334bfb364fd910ca8a1caffd20280919758a90587555a89f3a2bf73d25c91",
+    "fixed.xdc": "592f0ee8ba110d85049c68a883e7221e5e54cf686b5201244d73ad4597a07bbb",
+    "fpga.sdc": "647f49e6d8d5440e0543e590c64959d40d3e910ad15ed4fc7165f1aa96e81e92",
+    "reproduce_native_747_135.sh": "0d1b5e0984c63e1e3e3d855d251f9fdcf0b6926ed308962d3032f6080d19582a",
+    "native_747_135_replay.log": "0a2d3bfaab715242c9530f2695b11c93cfb9d3763d7f2bb9fb3d54994d336d87",
+    "splitmem/timing747/final_747.tcl": "af34043a415e11a2ff2e12f409db7a26042aaba6f829f8358c1b61ee1fd2bb21",
+    "splitmem/timing747/accepted_fine.json": "7af4639de216ca839ebb376ad08e567d067b88a665a088b9b29782305d739978",
+    "splitmem/timing747/openroad_native_route.png": "e8ed68fd2222757f5f67dca96634658dd1518cc7e38c55293e7a7f6976b2d489",
+    "splitmem/timing747/openroad_native_detail.png": "fa000d9117cef4c19e8e400e952e0255cb8512e4c2c8213c6cb168b606ec0f8d",
+    "splitmem/timing747/openroad_native_capture.tcl": "61f3070e3e86a628093e079298de23d06c779638f9111d9d9cc31d3da8708408",
+    "splitmem/timing747/openroad_native_detail.tcl": "a386720239a6147577be550bf865d2942d62cadf3e1782368c6e1216168e78d1",
+    "pcfront/strict3_target135/report.json": "e791d5d4efc875a2ff77ffc2640826336d09b2d9ae8861c13fef4e06f5ac4d27",
+    "pcfront/strict3_target135/run.log": "c156c802914a5a413f0f8aa8e17f508754fbd8a4b916264c892aa23665671381"
+  }
+}

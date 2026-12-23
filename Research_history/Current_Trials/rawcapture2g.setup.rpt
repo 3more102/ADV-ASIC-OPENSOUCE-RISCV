@@ -1,0 +1,31 @@
+Startpoint: _13516_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: pc[26] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+   0.032937    0.032937 ^ clkbuf_0_clk/Z (BUF_X16)
+   0.077514    0.110451 ^ clkbuf_3_7__f_clk/Z (BUF_X16)
+   0.045508    0.155960 ^ clkbuf_leaf_48_clk/Z (BUF_X32)
+   0.001910    0.157870 ^ _13516_/CK (DFF_X2)
+   0.139554    0.297425 ^ _13516_/Q (DFF_X2)
+   0.007878    0.305302 ^ pc[26] (out)
+               0.305302   data arrival time
+
+   0.500000    0.500000   clock clk (rise edge)
+   0.000000    0.500000   clock network delay (propagated)
+  -0.050000    0.450000   clock uncertainty
+   0.000000    0.450000   clock reconvergence pessimism
+  -0.200000    0.250000   output external delay
+               0.250000   data required time
+-----------------------------------------------------------------
+               0.250000   data required time
+              -0.305302   data arrival time
+-----------------------------------------------------------------
+              -0.055302   slack (VIOLATED)
+
+

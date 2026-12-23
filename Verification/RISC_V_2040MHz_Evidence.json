@@ -1,0 +1,198 @@
+{
+  "accepted": true,
+  "name": "Four-bit prefix carry pipeline",
+  "peak": 2040,
+  "setup": 5.9e-05,
+  "hold": 0.00607,
+  "area": 21168.0,
+  "drc": 0,
+  "electrical": 0,
+  "unannotated": 2515,
+  "unloaded_proven": true,
+  "constants": "OpenROAD v2.0-17598-ga008522d8 \nFeatures included (+) or not (-): +Charts +GPU +GUI +Python : None\nThis program is licensed under the BSD-3 license. See the LICENSE file for details.\nComponents of this program may be licensed under more restrictive licenses which must be honored.\nmem_addr[0] driven by LOGIC0_X1/Z\nmem_addr[1] driven by LOGIC0_X1/Z\n",
+  "func": "PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065\nmapped_longer_tb.v:39: $finish called at 160810 (1s)\n",
+  "rows": [
+    [
+      1000.0,
+      0.509863,
+      0.00607,
+      0.0
+    ],
+    [
+      1900.0,
+      0.036178,
+      0.00607,
+      0.0
+    ],
+    [
+      1950.0,
+      0.022683,
+      0.00607,
+      0.0
+    ],
+    [
+      2000.0,
+      0.009863,
+      0.00607,
+      0.0
+    ],
+    [
+      2025.0,
+      0.00369,
+      0.00607,
+      0.0
+    ],
+    [
+      2030.0,
+      0.002473,
+      0.00607,
+      0.0
+    ],
+    [
+      2040.0,
+      5.9e-05,
+      0.00607,
+      0.0
+    ],
+    [
+      2041.0,
+      -0.000181,
+      0.00607,
+      -0.000181
+    ],
+    [
+      2042.0,
+      -0.000421,
+      0.00607,
+      -0.000421
+    ],
+    [
+      2043.0,
+      -0.000661,
+      0.00607,
+      -0.000801
+    ],
+    [
+      2044.0,
+      -0.000901,
+      0.00607,
+      -0.001555
+    ],
+    [
+      2045.0,
+      -0.00114,
+      0.00607,
+      -0.002511
+    ],
+    [
+      2046.0,
+      -0.001379,
+      0.00607,
+      -0.003641
+    ],
+    [
+      2047.0,
+      -0.001618,
+      0.00607,
+      -0.004834
+    ],
+    [
+      2048.0,
+      -0.001856,
+      0.00607,
+      -0.006027
+    ],
+    [
+      2049.0,
+      -0.002094,
+      0.00607,
+      -0.007219
+    ],
+    [
+      2050.0,
+      -0.002333,
+      0.00607,
+      -0.008541
+    ],
+    [
+      2060.0,
+      -0.004701,
+      0.00607,
+      -0.032385
+    ],
+    [
+      2080.0,
+      -0.009368,
+      0.00607,
+      -0.125383
+    ],
+    [
+      2100.0,
+      -0.013947,
+      0.00607,
+      -0.327317
+    ]
+  ],
+  "inactive_scan_pins": [
+    "_13440_/SE",
+    "_13440_/SI",
+    "_13445_/SE",
+    "_13445_/SI",
+    "_13471_/SE",
+    "_13471_/SI",
+    "_13508_/SE",
+    "_13508_/SI",
+    "_13512_/SE",
+    "_13512_/SI",
+    "_14717_/SE",
+    "_14717_/SI",
+    "_14721_/SE",
+    "_14721_/SI",
+    "_14722_/SE",
+    "_14722_/SI",
+    "_14723_/SE",
+    "_14723_/SI",
+    "_14725_/SE",
+    "_14725_/SI",
+    "_14727_/SE",
+    "_14727_/SI",
+    "_14733_/SE",
+    "_14733_/SI",
+    "lateport__13468_/SE",
+    "lateport__13468_/SI"
+  ],
+  "inactive_scan_count": 26,
+  "inactive_scan_audit_sha256": "fbc856e5d89da3b6fdf83d4103025930dccdeab949efe916503b23655db20575",
+  "target1000": [
+    1000.0,
+    0.509863,
+    0.00607,
+    0.0
+  ],
+  "next_fail": [
+    2041.0,
+    -0.000181,
+    0.00607,
+    -0.000181
+  ],
+  "cycles": 16065,
+  "sha256": {
+    "carry1000.odb": "ce8dea6befbd3bf9a9512fdfb14fb8967a724fc8c0b12b45a92373fb4ed27226",
+    "carry1000.spef": "a1f3a0f62c512f7c663a8dda1e6a2ed8eb277d709e4da300a577d409c29989ef",
+    "carry1000.v": "c827adfb147dc763496a4e58baad75070db721a29d41a95e4fb7caf994bf0d98",
+    "openroad_native_route.png": "23dec1f96de99c2964ecf7939fa90d01d9a0cdbb761adaedf2c698be05cd68e3",
+    "openroad_native_detail.png": "d175fb864a96d4079b5235fb4a2379abeeb0f32b0789436f811aa76f80f9b1b3",
+    "carry1000.final_peak.log": "18484c5a6253d0d57fe7fca5c2b21c9e76980d9cf59d3e9aee6ab17dbe0c37fa"
+  },
+  "native_archive_sha256": "84285dda1493008c763bea77b8b8b1120e3e920975091c6fbeea2e0f1b540c70",
+  "pin_geometry": {
+    "port_count": 172,
+    "moved_outputs": 19,
+    "unchanged_inputs_clock": true,
+    "unchanged_die": true,
+    "same_layer": true,
+    "min_center_spacing_um": 0.38,
+    "geometry_verified": true,
+    "scope": "educational floorplan with no fixed package pinout; output pin placements changed explicitly"
+  }
+}

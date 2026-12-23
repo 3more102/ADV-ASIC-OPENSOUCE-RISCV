@@ -1,0 +1,17 @@
+PASS original archive SHA-256
+Replay /tmp/asap7_replay.iU8yWY
+PASS exact ODB/SPEF/Verilog/DRT and image files
+Found 76 unannotated drivers.
+Found 0 partially unannotated drivers.
+worst slack 0.108552
+worst slack 0.192540
+tns 0.000000
+Found 76 unannotated drivers.
+Found 0 partially unannotated drivers.
+worst slack -0.146633
+worst slack 0.192540
+tns -0.164507
+PASS exact timing boundary, 76 unloaded drivers, zero partial, two tied outputs, zero electrical violations at peak
+PASS PIPE=2 retired=1563 expected_signature_values=32 total_cycles=16065
+mapped_longer_tb.v:39: $finish called at 16081000 (10ps)
+PASS 1979MHz ASAP7 independent extracted timing and mapped functional replay

@@ -1,0 +1,23 @@
+
+-- Running command `read_liberty -lib /tmp/asap7_explore_x4/asap7_rvt_tt_merged.lib; read_verilog mapped_tie.v; hierarchy -check -top riscv_core; check -assert' --
+
+1. Executing Liberty frontend: /tmp/asap7_explore_x4/asap7_rvt_tt_merged.lib
+Imported 202 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: mapped_tie.v
+Parsing Verilog input from `mapped_tie.v' to AST representation.
+Generating RTLIL representation for module `\riscv_core'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \riscv_core
+
+3.2. Analyzing design hierarchy..
+Top module:  \riscv_core
+Removed 0 unused modules.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module riscv_core...
+Found and reported 0 problems.

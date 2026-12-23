@@ -1,0 +1,46 @@
+{
+  "alternate_strict_route": true,
+  "native_archive_sha256": "ca949e31f2b3bfb1549e7a2322c71b4f1465584114549e50601e183b86348132",
+  "audit": {
+    "mhz": 190.43992614746094,
+    "constraint": 190.00570678710938,
+    "ff": 2243,
+    "ram_lut_cells": 0,
+    "pads": 78,
+    "ff_expected": 4422,
+    "ff_observed": 4422,
+    "ff_missing": [],
+    "ff_extra": [],
+    "ram_expected": 0,
+    "ram_observed": 0,
+    "ram_missing": [],
+    "ram_extra": [],
+    "utilization": {
+      "BUFGCTRL": 1,
+      "CARRY4": 68,
+      "IOB33_INBUF_EN": 38,
+      "IOB33_OUTBUF": 40,
+      "PAD": 78,
+      "SLICE_FFX": 2243,
+      "SLICE_LUTX": 2223
+    },
+    "timing_complete_internal": true
+  },
+  "independent_replay_exact_fasm": true,
+  "fasm_sha256": "dfb5942453314e6e2c737e460455e50c2e9646838db1ff8afd0f1de2fec11b45",
+  "mapped_netlist_sha256": "bbb9e88fd31ccc255927097395fc86b72a742bb905bf65ab91729a3d8a7c2ddc",
+  "mapped_json_sha256": "197e5e8065eb451248bec813609c75970cbdee39b9c845e60e3d2389eeb2544d",
+  "mapped_function": "PASS FPGA wrapper PIPE=0 retired=1563 signature_registers=32\n/tmp/bankselect_replay/fpga_tb_long.v:47: $finish called at 163150 (1s)\n",
+  "seed": 2,
+  "weight": 30,
+  "critexp": 4,
+  "requested_mhz": 190,
+  "router_flags": [
+    "--tmg-ripup",
+    "--router2-alt-weights",
+    "--router2-slack-order",
+    "--router2-cong-mult",
+    "1.5"
+  ],
+  "scope": "Independent route, native internal setup only; peak fmax190.912567 remains different route."
+}

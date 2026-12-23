@@ -1,0 +1,252 @@
+
+-- Running command `read_verilog /tmp/static_capture_test/static_legal_proof.v; prep -top static_legal_proof; sat -verify -prove ok 1' --
+
+1. Executing Verilog-2005 frontend: /tmp/static_capture_test/static_legal_proof.v
+Parsing Verilog input from `/tmp/static_capture_test/static_legal_proof.v' to AST representation.
+Generating RTLIL representation for module `\static_legal_proof'.
+Successfully finished Verilog frontend.
+
+2. Executing PREP pass.
+
+2.1. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1.1. Analyzing design hierarchy..
+Top module:  \static_legal_proof
+
+2.1.2. Analyzing design hierarchy..
+Top module:  \static_legal_proof
+Removed 0 unused modules.
+
+2.2. Executing PROC pass (convert processes to netlists).
+
+2.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $/tmp/static_capture_test/static_legal_proof.v:26$proc$121 in module static_legal_proof.
+Marked 1 switch rules as full_case in process $/tmp/static_capture_test/static_legal_proof.v:25$proc$86 in module static_legal_proof.
+Removed a total of 0 dead cases.
+
+2.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 14 assignments to connections.
+
+2.2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~2 debug messages>
+
+2.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:26$proc$121'.
+     1/1: $1\static_bad$func$/tmp/static_capture_test/static_legal_proof.v:26$4.$result[0:0]$150
+Creating decoders for process `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:25$proc$86'.
+     1/1: $1\static_bad$func$/tmp/static_capture_test/static_legal_proof.v:25$3.$result[0:0]$115
+
+2.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\static_legal_proof.\static_bad$func$/tmp/static_capture_test/static_legal_proof.v:26$2.$result' from process `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:26$proc$121'.
+No latch inferred for signal `\static_legal_proof.\static_bad$func$/tmp/static_capture_test/static_legal_proof.v:25$1.$result' from process `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:25$proc$86'.
+
+2.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:26$proc$121'.
+Removing empty process `static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:26$proc$121'.
+Found and cleaned up 1 empty switch in `\static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:25$proc$86'.
+Removing empty process `static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:25$proc$86'.
+Cleaned up 2 empty switches.
+
+2.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+<suppressed ~12 debug messages>
+
+2.3. Executing FUTURE pass.
+
+2.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+
+2.5. Executing CHECK pass (checking for obvious problems).
+Checking module static_legal_proof...
+Found and reported 0 problems.
+
+2.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \static_legal_proof..
+Removed 0 unused cells and 39 unused wires.
+<suppressed ~1 debug messages>
+
+2.7. Executing OPT pass (performing simple optimizations).
+
+2.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+
+2.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\static_legal_proof'.
+Computing hashes of 157 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 118 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 111 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 108 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 106 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 105 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 104 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 103 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+<suppressed ~162 debug messages>
+Removed a total of 54 cells.
+
+2.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \static_legal_proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+2.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \static_legal_proof.
+Performed a total of 0 changes.
+
+2.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\static_legal_proof'.
+Computing hashes of 103 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Computing hashes of 102 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \static_legal_proof..
+Removed 0 unused cells and 47 unused wires.
+<suppressed ~1 debug messages>
+
+2.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+
+2.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \static_legal_proof..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+2.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \static_legal_proof.
+Performed a total of 0 changes.
+
+2.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\static_legal_proof'.
+Computing hashes of 102 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Removed a total of 0 cells.
+
+2.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \static_legal_proof..
+
+2.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+
+2.7.14. Finished fast OPT passes. (There is nothing left to do.)
+
+2.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 7 bits (of 8) from port A of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:3$shl$14 ($shl).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:13$ne$129 ($ne).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:13$eq$132 ($eq).
+Removed top 2 bits (of 3) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:14$eq$138 ($eq).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:14$ne$146 ($ne).
+Removed top 1 bits (of 3) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:20$eq$153 ($eq).
+Removed top 1 bits (of 3) from port B of cell static_legal_proof.$/tmp/static_capture_test/static_legal_proof.v:20$eq$154 ($eq).
+Removed top 2 bits (of 7) from port B of cell static_legal_proof.$procmux$166_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$procmux$166_CMP1 ($eq).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$procmux$169_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell static_legal_proof.$procmux$169_CMP1 ($eq).
+Removed top 5 bits (of 7) from port B of cell static_legal_proof.$procmux$169_CMP2 ($eq).
+Removed top 1 bits (of 7) from port B of cell static_legal_proof.$procmux$169_CMP3 ($eq).
+
+2.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \static_legal_proof..
+
+2.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module static_legal_proof.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\static_legal_proof'.
+Computing hashes of 102 cells of `\static_legal_proof'.
+Finding duplicate cells in `\static_legal_proof'.
+Removed a total of 0 cells.
+
+2.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \static_legal_proof..
+
+2.11.4. Finished fast OPT passes.
+
+2.12. Executing SORT pass.
+
+2.13. Printing statistics.
+
+=== static_legal_proof ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      114 wires
+      243 wire bits
+       32 public wires
+      161 public wire bits
+        3 ports
+       35 port bits
+      102 cells
+        4   $and
+       16   $eq
+       21   $logic_and
+       17   $logic_not
+       16   $logic_or
+        2   $ne
+       20   $or
+        1   $pmux
+        2   $reduce_bool
+        2   $reduce_or
+        1   $shl
+
+2.14. Executing CHECK pass (checking for obvious problems).
+Checking module static_legal_proof...
+Found and reported 0 problems.
+
+3. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up SAT problem:
+Final constraint equation: { } = { }
+Imported 102 cells to SAT database.
+Import proof-constraint: \ok = 1'1
+Final proof equation: \ok = 1'1
+
+Solving problem with 633 variables and 1684 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
