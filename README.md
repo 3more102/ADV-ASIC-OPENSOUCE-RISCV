@@ -46,6 +46,17 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
+## Compact evidence archive restoration
+
+The complete private data ZIP is a separate lossless evidence package; the public repository contains only the documented shareable source and evidence snapshot. The private archive is 488,885,546 bytes with SHA-256 `a9f52752f47e3f2e67e1e3483cb95bad8eeabf93f21e1d6a29660cf9b2f74141`. After unzipping that complete package, from its root run:
+
+```sh
+python3 Scripts/restore_duplicate_evidence.py
+sha256sum -c SHA256SUMS
+```
+
+The restoration script verifies and expands 304 unique history members from one lossless `Research_history/20261224_trials_lossless.tar.xz` payload and restores 147 byte-identical duplicate evidence paths, checking exact SHA-256 identities. The compact archive was checked for CRC integrity, all 1,976 logical hashes, and restoration of missing source/duplicate paths. The accepted 2.477 GHz artifacts remain directly available in the extracted private package. The compressed payload and omitted raw third-party/generated files are not published here; the archival map and publication manifest record their paths and hashes. The restoration command requires the full original package, not a GitHub checkout.
+
 ## Publication boundary
 
 This repository is a public project-source/evidence release, not a mirror of the entire full working extraction. The separate full data archive contains larger generated native ODB/SPEF/DEF/GDS/FASM/SDF files, historical archives, and externally sourced technology models. These are not redistributed here where size or redistribution rights are unclear; the manifest identifies the source path, hash and reason. Existing copyright notices in included files are retained. No default new code license is asserted without the author's selection. Only a student ID is redacted in the public report/source notes. Native numerical evidence is never changed or regenerated for presentation.
