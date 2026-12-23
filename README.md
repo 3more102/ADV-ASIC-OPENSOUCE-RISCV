@@ -1,2 +1,39 @@
-# ADV-ASIC-OPENSOUCE-RISCV
-Open-source RV32I ASIC versus FPGA timing optimization, reproducible RTL, flows, constraints and verification evidence.
+# RISC-V | ASIC vs FPGA — open-source timing research
+
+**Independent educational RV32I subset**, authored for Advanced Digital ASIC Design. The project compares timing optimization in open-source ASIC physical design and FPGA implementation. It is not the unavailable original proprietary course RTL, full ISA certification, fabricated silicon, measured board hardware, or foundry signoff.
+
+## Verified report snapshot (24 December 2026)
+
+| Implementation | Native tool result | Scope |
+|---|---:|---|
+| Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
+| Predictive ASAP7 ASIC | 2.372 GHz | Fresh detailed route and extracted SPEF, setup +0.084349 ps, hold +1.469602 ps; native DRT and supplemental DRC zero, independent extraction and mapped simulation. 2.373 GHz fails. |
+| XC7Z020CLG400-1 FPGA | 190.912567 MHz | Native internal setup estimate from accepted routed implementation; strict 185 MHz pass. Separate alternate strict 190 MHz route. No board measurement. |
+
+FPGA -3 speed-grade experiment and historical alternatives are distinct investigations, not same-grade improvement claims. All accepted FPGA/ASIC comparisons keep the explicit original constraints and disclose the technology, scope, and verification limits. See the study notes for the complete chronology and commands.
+
+## Browse the project
+
+- `RTL/`: selected independently authored cores and FPGA wrapper.
+- `Constraints/`: timing and pin constraints.
+- `tests/`: directed functional, program, randomized vector and mapped testbench source.
+- `Scripts/`: reproducibility and verification scripts, report-generation code.
+- `ASIC/`, `FPGA/`, `Verification/`: selected native run scripts and audit evidence.
+- `Research_history/`: earlier RTL variants, experimental scripts and results. Historical or rejected trials are not accepted Fmax claims.
+- `docs/ARCHIVE_NOTES.md`: technical notes from the full data package, including exact commands, architecture, native tool requirements and evidence scopes. The source workspace used relative and some original environment paths; use the instructions as a reproducibility guide.
+
+## Toolchain and reproduction
+
+Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91aacab1 for the FPGA synthesis), openXC7 nextpnr-xilinx (8f0c4902), Icarus Verilog/vvp, KLayout (educational decks). Install official tools and matching technology files/database separately:
+
+- https://github.com/The-OpenROAD-Project/OpenROAD
+- https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts (Nangate45/FreePDK45 and predictive ASAP7 platforms)
+- https://github.com/YosysHQ/yosys
+- https://github.com/openXC7/nextpnr-xilinx
+- https://github.com/steveicarus/iverilog
+
+The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
+
+## Publication boundary
+
+This repository is a public project-source/evidence release, not a mirror of the entire ~1.4 GB working extraction. The separate full data archive contains larger generated native ODB/SPEF/DEF/GDS/FASM/SDF files, historical archives, and externally sourced technology models. These are not redistributed here where size or redistribution rights are unclear; the manifest identifies the source path, hash and reason. Existing copyright notices in included files are retained. No default new code license is asserted without the author's selection. Only a student ID is redacted in the public report/source notes. Native numerical evidence is never changed or regenerated for presentation.

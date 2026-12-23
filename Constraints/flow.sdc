@@ -1,0 +1,7 @@
+create_clock -name clk -period 3.333333 [get_ports clk]
+set_clock_uncertainty 0.050 [get_clocks clk]
+set_input_delay -clock clk -max 0.20 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]
+set_input_delay -clock clk -min 0.08 [get_ports {reset instr_valid instr[*] mem_ready mem_rdata[*]}]
+set_output_delay -clock clk -max 0.20 [all_outputs]
+set_output_delay -clock clk -min 0.08 [all_outputs]
+set_load 0.01 [all_outputs]

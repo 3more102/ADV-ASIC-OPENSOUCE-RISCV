@@ -1,0 +1,43 @@
+set_thread_count 1
+set R /tmp/RISCV_DATA_PACKAGE
+set plat $R/Research_history/20261223_2030/ASAP7_multiVT_platform
+set prev $R/ASIC/asap7_route_preserving_2195
+foreach f [lsort [glob $plat/lib/NLDM/*]] {read_liberty $f}
+read_db $prev/target.odb
+read_sdc $prev/flow_1900.sdc
+create_clock -name clk -period [expr {1e6/2195}] [get_ports clk]
+set_clock_uncertainty 50 [get_clocks clk]
+source $plat/setRC.tcl
+read_spef $prev/target.spef
+set_propagated_clock [all_clocks]
+proc swap {n vt} {
+ global blk db
+ set i [$blk findInst $n]; if {$i eq "NULL"} {error "missing $n"};set old [$i getMaster];set nm [regsub {_(R|L|SL)$} [$old getName] _${vt}];if {$nm eq [$old getName]} {return}
+ set m [$db findMaster $nm];if {$m eq "NULL" || [$m getWidth]!=[$old getWidth] || [$m getHeight]!=[$old getHeight]} {error "bad swap $n $nm"}
+ set prior {};foreach it [$i getITerms] {lappend prior [list [[$it getMTerm] getName] [$it getNet]]}
+ if {![$i swapMaster $m]} {error "swap fail"}
+ set after {};foreach it [$i getITerms] {lappend after [list [[$it getMTerm] getName] [$it getNet]]}
+ if {[lsort $prior] ne [lsort $after]} {error "net mismatch"}
+ puts "SWAP $n [$old getName] -> $nm"
+}
+set blk [ord::get_db_block];set db [ord::get_db]
+set mode $::env(MODE)
+set pc {};set clk {}
+foreach i [$blk getInsts] {set n [$i getName];if {[regexp {^_120(6[89]|[789][0-9])_$} $n]} {lappend pc $n};if {[string match "clkbuf_*" $n]} {lappend clk $n}}
+puts "PC [llength $pc] CLKS [llength $clk]"
+if {$mode eq "pcL"} {foreach n $pc {swap $n L}}
+if {$mode eq "pcSL"} {foreach n $pc {swap $n SL}}
+if {$mode eq "clockL"} {foreach n $clk {swap $n L}}
+if {$mode eq "clockSL"} {foreach n $clk {swap $n SL}}
+if {$mode eq "pcL_clockL"} {foreach n $pc {swap $n L};foreach n $clk {swap $n L}}
+if {$mode eq "pcSL_clockL"} {foreach n $pc {swap $n SL};foreach n $clk {swap $n L}}
+if {$mode eq "pcSL_clockSL"} {foreach n $pc {swap $n SL};foreach n $clk {swap $n SL}}
+puts "MODE $mode"
+report_worst_slack -max -digits 6
+report_worst_slack -min -digits 6
+report_tns -digits 6
+puts ELECTRICAL
+report_check_types -violators -max_slew -max_capacitance -min_pulse_width
+report_checks -path_delay max -group_count 5 -endpoint_count 1 -format full_clock_expanded -digits 4
+report_checks -path_delay min -group_count 5 -endpoint_count 1 -format full_clock_expanded -digits 4
+exit
