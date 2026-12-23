@@ -1,0 +1,165 @@
+{
+  "technology": "ASAP7 mixed predictive TT",
+  "peak": 2500,
+  "setup_ps": 0.128827,
+  "hold_ps": 0.389813,
+  "tns_ps": 0,
+  "next_fail_ps": -0.031128,
+  "electrical": 0,
+  "full_fresh_detailed_route": false,
+  "native_drt_base": 0,
+  "supplemental_drc_native": 0,
+  "supplemental_drc_replay": 0,
+  "scope": "16 additional same-geometry clock-leaf LVT\u2192SLVT swaps on 2490 exact preserved route; total22 leaf swaps from 2477 full fresh DRT base. Exact pins/nets/placement and logical VT-normalized netlist. Independent reconstructed ODB/DEF/V/SPEF except DATE, both direct DRC0, mapped states PASS. No fresh 2500 full route, GDS full deck, PDN/LVS/MCMM or silicon.",
+  "logic_geometry_cell_pairs": 92,
+  "vt_aux2_overlap": 0,
+  "mapped_retired": 1563,
+  "mapped_register_values": 50016,
+  "mapped_cycles": 17628,
+  "unannotated_unloaded_drivers": 97,
+  "changed_masters": {
+    "clkbuf_leaf_34_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_40_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_43_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_49_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_50_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_51_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_52_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_54_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_55_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_56_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_58_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_59_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_61_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_62_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_63_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ],
+    "clkbuf_leaf_66_clk": [
+      "BUFx8_ASAP7_75t_L",
+      "BUFx8_ASAP7_75t_SL"
+    ]
+  },
+  "native_hashes": {
+    "GDS_scope/asap7_exact_lef_R_L_SL.lyt": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+    "GDS_scope/bundle.gds": "43ac90fb5eef00520076850845a420b3fbfc4cd0382da89c1f581c7ab4c3d129",
+    "GDS_scope/cell_geometry.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "GDS_scope/cell_geometry.log": "ee072ab75481bc3c359c38fa25dd6b28c98fd1262727447cc5b6cffaedb7f0e8",
+    "GDS_scope/cell_geometry.py": "9c10479a5f15d2971d80e02f2c48bdc99808aadf91ef45c285ef6450f5124beb",
+    "GDS_scope/library_cell_gds_geometry.json": "5c28da32ae58d30bb58b641381e6b4c6c7e1bd4426da8c9235928a626e4ff3bd",
+    "GDS_scope/stream.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "GDS_scope/stream.log": "96b189b74e9586fa3fd8b26f251abeea77a8122c7345fb2e2b96f07590fb9266",
+    "GDS_scope/vt_overlap.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "GDS_scope/vt_overlap.log": "89a0aa17d203ba06d55d483e7aaac2b8693f151306899f1366312194b8a6733e",
+    "GDS_scope/vt_overlap_audit.py": "72db3c949607502496c5876acc5b53f8b844e45b99d0d68504f7a43e2dabba83",
+    "GDS_scope/vt_overlap_evidence.json": "66ad93bc38421fc3d7ed1d08231ea7c48b25f48ab8724d55b7e45825be57a3eb",
+    "VT_functional_aliases.v": "bdc76e747ede597f3f5accf81ea8946a162bb9c9bf2439e3c96be3a2f5d3c5d0",
+    "asap7_SEQ_for_icarus.v": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+    "asap7_native_detail.png": "7369e87b1c333be8c9288526fa5d8837eee904c88e1316631118c1de2aeffb69",
+    "asap7_native_route.png": "f535683951bc961de0e102466c0c1c58e36c303c1afc2e4f949d8aa5246f88d7",
+    "audit_2500.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "audit_2500.log": "2a7b8e66c87d17ff964a27953053f03d50d6fdd2df55dcef2ca972e0439dd5df",
+    "audit_2501.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "audit_2501.log": "681af615d8f72577712011c33c5e63620913ea521c1783ff2e03ed77920fca34",
+    "audit_constants_asap7.tcl": "b08dd8085720235824401be48a32ed08e75adc4ae73d5f51f46170347546a352",
+    "audit_routed.tcl": "a4e5c5d909d9cd069683bd51bf39ca791a58f84b54643e1372357e054a7cc27b",
+    "capture.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "capture2500.log": "143ebc2abaae7bdf10f9a28e095c9661fe1a2e0756906a1cf726de23d861fe6c",
+    "capture2500.tcl": "360ca52961cbfe20fc85bf0b29c12c8f642f7c878d5ef467d03954ab2cacfb7a",
+    "check_direct.tcl": "fd5f470946168856edef1a0a6023c6f2481cd8a93125ffadf7400f7981d6883b",
+    "constants.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "derive_vt_models_indexed.py": "e3f2f671bdb6cb31935165ff418208c4cf3f47cf13326704e718368688fd4680",
+    "direct_drc.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "direct_drc.log": "e86cc4801b15606e089f950c8e58d72c80d563c27c9aa01497d02337b63ff30e",
+    "flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+    "mapped.compile.log": "5fdf940ac5e452259b66813b8c88383f10d1765e27fdf6b692e90fdc4a6aa023",
+    "mapped.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "mapped.log": "4c667faadaee18e482be9fca38b453f7dc98b9756f1b52650c9d43b541da7ee8",
+    "mapped_state_tb.v": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+    "model_contract.log": "e67f8bb6974e0e7ec3f104ff34b14505a046fa7f85d2310711b832c78f3426f7",
+    "physical_identity.json": "da83d05c704f0f42b01036b3f9d85d0440213b36ba60b25c2e3e94cd633d02dc",
+    "routed.def": "d48e3dab555931ba015a0e96d47ebc7dbd94f965d34db9b10f9dc91cbd5ed387",
+    "routed.odb": "4fbf7ee0bc2f4ee61bcec61a148b9fbc372bf4ab4d1d1452b7557427f650ab5e",
+    "routed.spef": "7cfc3aff647bdaa67da7f546528e6bd251a3bbed9361811cac7a7a33eb8fc976",
+    "routed.unloaded.txt": "52f2a7c702df489e583230ea841f1f5e8cbaeeeb747f469f8094d415902c0340",
+    "routed.v": "4e4f9ce73cd0c2657f5ed1ba29c207047fb0253096167fd76129098f82621294",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "swap.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "swap.log": "68f1381f617cf057dbac9e791dab319f98e0d298f531e49874fc717693c58d05",
+    "swap.tcl": "9cb114fc3047604098821fcab3569028b657e4762fa4de9ed53b00a5ada0c657",
+    "vt_contract.json": "e55e4edbe9f44b0b3a0d150c8d8dc7781b5bbc60e89ddd6281775f86c44ecb2f"
+  },
+  "replay_hashes": {
+    "VT_functional_aliases.v": "bdc76e747ede597f3f5accf81ea8946a162bb9c9bf2439e3c96be3a2f5d3c5d0",
+    "asap7_SEQ_for_icarus.v": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+    "audit_2500.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "audit_2500.log": "08a7f69a192271f002f2f99ce18725c4a3a270080b03053907f0b7fe7dfc7b70",
+    "audit_2501.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "audit_2501.log": "a77230bb5b140f4dd2cfc90b4421640635158d049446b7d6ef10accfc094ace3",
+    "audit_constants_asap7.tcl": "b08dd8085720235824401be48a32ed08e75adc4ae73d5f51f46170347546a352",
+    "audit_routed.tcl": "a4e5c5d909d9cd069683bd51bf39ca791a58f84b54643e1372357e054a7cc27b",
+    "check_direct.tcl": "fd5f470946168856edef1a0a6023c6f2481cd8a93125ffadf7400f7981d6883b",
+    "constants.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "direct_drc.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "direct_drc.log": "e86cc4801b15606e089f950c8e58d72c80d563c27c9aa01497d02337b63ff30e",
+    "flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+    "mapped.compile.log": "5fdf940ac5e452259b66813b8c88383f10d1765e27fdf6b692e90fdc4a6aa023",
+    "mapped.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "mapped.log": "4c667faadaee18e482be9fca38b453f7dc98b9756f1b52650c9d43b541da7ee8",
+    "mapped_state_tb.v": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+    "routed.def": "d48e3dab555931ba015a0e96d47ebc7dbd94f965d34db9b10f9dc91cbd5ed387",
+    "routed.odb": "4fbf7ee0bc2f4ee61bcec61a148b9fbc372bf4ab4d1d1452b7557427f650ab5e",
+    "routed.spef": "2efaa35397620f5c9554eb5ba485b3928eee5dfc28a521dedfb3ba37acaa3a4e",
+    "routed.unloaded.txt": "52f2a7c702df489e583230ea841f1f5e8cbaeeeb747f469f8094d415902c0340",
+    "routed.v": "4e4f9ce73cd0c2657f5ed1ba29c207047fb0253096167fd76129098f82621294",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "swap.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "swap.log": "7d207bd83d895f5be920b7cdf3af5020393f8199198b6327fe4119baa0b31071",
+    "swap.tcl": "9cb114fc3047604098821fcab3569028b657e4762fa4de9ed53b00a5ada0c657"
+  }
+}
