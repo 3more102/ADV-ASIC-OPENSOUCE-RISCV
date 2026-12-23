@@ -12,6 +12,16 @@
 
 FPGA -3 speed-grade experiment and historical alternatives are distinct investigations, not same-grade improvement claims. All accepted FPGA/ASIC comparisons keep the explicit original constraints and disclose the technology, scope, and verification limits. See the study notes for the complete chronology and commands.
 
+## Report and evidence
+
+- [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
+- [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
+- [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
+- [Latest ASAP7 fresh route](ASIC/asap7_fresh_pcclone_2372/) and [independent verification](Verification/asap7_fresh_pcclone_2372_replay/).
+- [FPGA native evidence](FPGA/native/) and [strict-190 verification](FPGA/strict190/).
+
+Published: 1,360 of 1,689 original logical files (including approved redacted derivatives and manifest metadata), plus this README and public manifest. 329 larger generated/third-party or unsupported files omitted as identified in the manifest. All 32 original native PNG paths are present (21 unique images).
+
 ## Browse the project
 
 - `RTL/`: selected independently authored cores and FPGA wrapper.
