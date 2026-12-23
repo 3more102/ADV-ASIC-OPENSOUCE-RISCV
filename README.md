@@ -7,8 +7,10 @@
 | Implementation | Native tool result | Scope |
 |---|---:|---|
 | Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
-| Predictive ASAP7 ASIC | 2.372 GHz | Fresh detailed route and extracted SPEF, setup +0.084349 ps, hold +1.469602 ps; native DRT and supplemental DRC zero, independent extraction and mapped simulation. 2.373 GHz fails. |
+| Predictive ASAP7 ASIC | 2.477 GHz | Fresh DECODE/READY-output route and extracted SPEF, setup +0.100545 ps, hold +3.018114 ps, TNS 0; native and independent copied-ODB supplemental DRC zero, independent SPEF extraction and mapped simulation. 2.478 GHz fails. |
 | XC7Z020CLG400-1 FPGA | 190.912567 MHz | Native internal setup estimate from accepted routed implementation; strict 185 MHz pass. Separate alternate strict 190 MHz route. No board measurement. |
+
+The latest ASAP7 design adds a DECODE stage and isolated READY output flip-flop, with 32 PC output flip-flops. Both final mapped simulations pass 1,563 retirements, 50,016 architectural state values, and 17,628 cycles. A targeted VT.AUX.2 GDS subset passed; this is not a full GDS rule deck or independently rebuilt PnR.
 
 FPGA -3 speed-grade experiment and historical alternatives are distinct investigations, not same-grade improvement claims. All accepted FPGA/ASIC comparisons keep the explicit original constraints and disclose the technology, scope, and verification limits. See the study notes for the complete chronology and commands.
 
@@ -17,10 +19,10 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
 - [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
 - [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
-- [Latest ASAP7 fresh route](ASIC/asap7_fresh_pcclone_2372/) and [independent verification](Verification/asap7_fresh_pcclone_2372_replay/).
+- [Latest ASAP7 fresh route](ASIC/asap7_fresh_readyclone_2477/) and [independent verification](Verification/asap7_fresh_readyclone_2477_replay/).
 - [FPGA native evidence](FPGA/native/) and [strict-190 verification](FPGA/strict190/).
 
-Published: 1,360 of 1,689 original logical files (including approved redacted derivatives and manifest metadata), plus this README and public manifest. 329 larger generated/third-party or unsupported files omitted as identified in the manifest. All 32 original native PNG paths are present (21 unique images).
+Published: 1,563 of 1,977 original logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 414 larger generated/third-party or unsupported files omitted as identified in the manifest. All 34 selected original native PNG paths are present (23 unique images).
 
 ## Browse the project
 
@@ -46,4 +48,4 @@ The `Scripts/verify_package.py` and native replay shell scripts expect the **ori
 
 ## Publication boundary
 
-This repository is a public project-source/evidence release, not a mirror of the entire ~1.4 GB working extraction. The separate full data archive contains larger generated native ODB/SPEF/DEF/GDS/FASM/SDF files, historical archives, and externally sourced technology models. These are not redistributed here where size or redistribution rights are unclear; the manifest identifies the source path, hash and reason. Existing copyright notices in included files are retained. No default new code license is asserted without the author's selection. Only a student ID is redacted in the public report/source notes. Native numerical evidence is never changed or regenerated for presentation.
+This repository is a public project-source/evidence release, not a mirror of the entire full working extraction. The separate full data archive contains larger generated native ODB/SPEF/DEF/GDS/FASM/SDF files, historical archives, and externally sourced technology models. These are not redistributed here where size or redistribution rights are unclear; the manifest identifies the source path, hash and reason. Existing copyright notices in included files are retained. No default new code license is asserted without the author's selection. Only a student ID is redacted in the public report/source notes. Native numerical evidence is never changed or regenerated for presentation.

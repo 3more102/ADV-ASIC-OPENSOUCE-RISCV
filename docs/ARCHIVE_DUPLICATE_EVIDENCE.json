@@ -1,6 +1,228 @@
 {
-  "description": "Identical byte copies omitted only from compact distribution ZIP; recover exact paths with Scripts/restore_duplicate_evidence.py. Original content is always present at a canonical path.",
+  "description": "Only byte-identical evidence duplicates omitted from compact ZIP; restore exact paths via Scripts/restore_duplicate_evidence.py before replay. All unique content retained.",
   "exact_duplicates": [
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_fresh_pcclone_2372/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "ASIC/asap7_fresh_pcclone_2372/padded.global.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_fresh_readyclone_2477/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_fresh_readyclone_2477/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_fresh_readyclone_2477/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "ASIC/asap7_fresh_readyclone_2477/padded.global.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
+    },
+    {
+      "source": "RTL/core_carry_nibble_earlylegal.v",
+      "destination": "ASIC/asap7_pilot_1979/core_carry_nibble_earlylegal.v",
+      "sha256": "e710270340ec0430e62d15c79ee56e5ea228de5b9e50fe45dce918c2d0e59925",
+      "size_bytes": 13711
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_route_preserving_2195/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_route_preserving_2195/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2195/mapped.compile.log",
+      "destination": "ASIC/asap7_route_preserving_2195/mapped_state.compile.log",
+      "sha256": "92b18fa1cef3bc447705427709528e79607239f36193f620c00b76d52e7a8513",
+      "size_bytes": 64842
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2195/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_route_preserving_2293/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_route_preserving_2293/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2293/liberty_model/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2293/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_route_preserving_2347/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_route_preserving_2347/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2293/liberty_model/mapped_flat_liberty.v",
+      "destination": "ASIC/asap7_route_preserving_2347/liberty_model/mapped_flat_liberty.v",
+      "sha256": "e003db5342fa6dd3ffe9dd50a5c239328c8c60803d0fc4f5667296a51215198e",
+      "size_bytes": 2672423
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2347/liberty_model/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2347/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/nangate45_filled_2011/carry1000.v",
+      "destination": "ASIC/nangate45_filled_2011/filled.v",
+      "sha256": "73a9540f6a86c2469eb4cc502bb00e3d4aa3a3fb14909c375f293fa20e8641ec",
+      "size_bytes": 1438785
+    },
+    {
+      "source": "ASIC/filled_gds_audit/filled.v",
+      "destination": "ASIC/nangate45_filled_2067/carry1000.v",
+      "sha256": "0dfbfd522ac172ec436318fdcdb8d06c28d984da2595ae6a34124cc0120ca728",
+      "size_bytes": 1438984
+    },
+    {
+      "source": "ASIC/filled_gds_audit/filled.lyrdb",
+      "destination": "ASIC/nangate45_filled_2067/filled.lyrdb",
+      "sha256": "6f314140b61581cd9837bd3a97036435b64c7642c839f7e4116ff51092fd5e10",
+      "size_bytes": 24400
+    },
+    {
+      "source": "RTL/core_carry_nibble_earlylegal.v",
+      "destination": "ASIC/native/core_carry_nibble_earlylegal.v",
+      "sha256": "e710270340ec0430e62d15c79ee56e5ea228de5b9e50fe45dce918c2d0e59925",
+      "size_bytes": 13711
+    },
+    {
+      "source": "Figures/native_sim_waveform.png",
+      "destination": "ASIC/native/native_sim_waveform.png",
+      "sha256": "8b9bca0e9d764d75c672192870d0dea984478c5344a7bf09d92d5bb9d1dfda8b",
+      "size_bytes": 26716
+    },
+    {
+      "source": "Figures/openroad_native_detail.png",
+      "destination": "ASIC/native/openroad_native_detail.png",
+      "sha256": "cd4b1c804561190f3452fcfc5f23708fc2e46553bfdc30fd5a0cb024ff250a1c",
+      "size_bytes": 925022
+    },
+    {
+      "source": "FPGA/grade3/native245/report.json",
+      "destination": "FPGA/grade3/replay245/report.json",
+      "sha256": "517815f7ae207c9e21bff9f48003bdafa747421ac3fafa3246c63c73153a79df",
+      "size_bytes": 816349
+    },
+    {
+      "source": "FPGA/grade3/native245/routed.fasm",
+      "destination": "FPGA/grade3/replay245/routed.fasm",
+      "sha256": "4a6dc7b418289151ee041b7ebc6450673b734f6e804978a9a35576cd877b6470",
+      "size_bytes": 3135030
+    },
+    {
+      "source": "FPGA/grade3/native245/routed.sdf",
+      "destination": "FPGA/grade3/replay245/routed.sdf",
+      "sha256": "a15a74eea3d3c2a2c7c75cfcf731cbeafd64b2ec3bcf1e9351756f64f583d181",
+      "size_bytes": 5367100
+    },
+    {
+      "source": "FPGA/grade3/native248/report.json",
+      "destination": "FPGA/grade3/replay248/report.json",
+      "sha256": "091b460b1f0fc055ba121963cd0f33023a0b6683b69751a844c39f9acde84337",
+      "size_bytes": 816354
+    },
+    {
+      "source": "FPGA/grade3/native248/routed.fasm",
+      "destination": "FPGA/grade3/replay248/routed.fasm",
+      "sha256": "15bbcf18996800032ba6a9926c824e3f6ceeae10d5ea2ab5c4f9cdb235519c20",
+      "size_bytes": 3134936
+    },
+    {
+      "source": "FPGA/grade3/native248/routed.sdf",
+      "destination": "FPGA/grade3/replay248/routed.sdf",
+      "sha256": "55fa3310c5190b64d1eb50d693371acf090c33ef93e082d681c761ff06103dc2",
+      "size_bytes": 5367136
+    },
+    {
+      "source": "FPGA/native/router_tmg_target185/routed.fasm",
+      "destination": "FPGA/replay/router_replay_target180/routed.fasm",
+      "sha256": "d271cc7559b6ff670f6a5aa929a0e599c5d910449373bab6f921b3876065908f",
+      "size_bytes": 3166473
+    },
+    {
+      "source": "FPGA/strict190/router_cong_target190/routed.fasm",
+      "destination": "FPGA/strict190/replay/routed.fasm",
+      "sha256": "dfb5942453314e6e2c737e460455e50c2e9646838db1ff8afd0f1de2fec11b45",
+      "size_bytes": 3167503
+    },
+    {
+      "source": "FPGA/strict190/router_cong_target190/routed.json",
+      "destination": "FPGA/strict190/replay/routed.json",
+      "sha256": "601e54d729c5c150e367a68390426e84c11de958082cc16c8cc45c78842940f2",
+      "size_bytes": 12458906
+    },
+    {
+      "source": "FPGA/strict190/replay/report.json",
+      "destination": "FPGA/strict190/router_cong_target190/report.json",
+      "sha256": "8039e0521e9c0cdf3ae1fd71dcdca64608da2cc3326ae17042c3b3a777af9531",
+      "size_bytes": 815581
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_native_route.png",
+      "destination": "Figures/asap7_2116_route.png",
+      "sha256": "53dc840849a9bc906a7a6cbd5e045b24f317531d74f292674a3011a7f429a25b",
+      "size_bytes": 3000003
+    },
     {
       "source": "ASIC/asap7_route_preserving_2195/asap7_native_route.png",
       "destination": "Figures/asap7_2195_route_preserving.png",
@@ -20,16 +242,10 @@
       "size_bytes": 2990174
     },
     {
-      "source": "ASIC/native/openroad_native_route.png",
-      "destination": "Figures/openroad_native_route.png",
-      "sha256": "ef659e7ed8318c8ba7ce7765c63e43e008fba0752304ff9983a800eb5b994337",
-      "size_bytes": 3470920
-    },
-    {
-      "source": "ASIC/native/native_timing_cone.png",
-      "destination": "Figures/native_timing_cone.png",
-      "sha256": "320e1c8e0be3eb12848aec49d1893f7d7e84d174e0ec9dd4604d084a90de6442",
-      "size_bytes": 2789567
+      "source": "ASIC/nangate45_filled_2011/openroad_native_detail.png",
+      "destination": "Figures/nangate2011_filled_detail.png",
+      "sha256": "431662e35125f3f34cc87672436c77b119b2c82fdc758177d72103a83fe296cd",
+      "size_bytes": 1103701
     },
     {
       "source": "ASIC/nangate45_filled_2011/openroad_native_route.png",
@@ -38,22 +254,400 @@
       "size_bytes": 3877031
     },
     {
-      "source": "ASIC/nangate45_filled_2011/openroad_native_detail.png",
-      "destination": "Figures/nangate2011_filled_detail.png",
-      "sha256": "431662e35125f3f34cc87672436c77b119b2c82fdc758177d72103a83fe296cd",
-      "size_bytes": 1103701
-    },
-    {
       "source": "ASIC/nangate45_filled_2067/openroad_native_route.png",
       "destination": "Figures/nangate2067_filled_route.png",
       "sha256": "0611b5e68fc06b3fc41899fc34b4807b8c66e07ffd9bd8fb99578ea3ed87e850",
       "size_bytes": 3877423
     },
     {
-      "source": "ASIC/asap7_mixed_2116/asap7_native_route.png",
-      "destination": "Figures/asap7_2116_route.png",
-      "sha256": "53dc840849a9bc906a7a6cbd5e045b24f317531d74f292674a3011a7f429a25b",
-      "size_bytes": 3000003
+      "source": "ASIC/native/native_timing_cone.png",
+      "destination": "Figures/native_timing_cone.png",
+      "sha256": "320e1c8e0be3eb12848aec49d1893f7d7e84d174e0ec9dd4604d084a90de6442",
+      "size_bytes": 2789567
+    },
+    {
+      "source": "ASIC/native/openroad_native_route.png",
+      "destination": "Figures/openroad_native_route.png",
+      "sha256": "ef659e7ed8318c8ba7ce7765c63e43e008fba0752304ff9983a800eb5b994337",
+      "size_bytes": 3470920
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib.gz",
+      "sha256": "fe9f1c18e88ab129d63ad82adc256f3a85c7e38e47dabbe0a96749b41087dea1",
+      "size_bytes": 4181747
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib.gz",
+      "sha256": "bbe6d904d58c7367de1ed7639e4eae386c65fa0a5af26ae62dc5e4e2ec52b08b",
+      "size_bytes": 3765433
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib",
+      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib",
+      "sha256": "57a0b403485b99ebd676942af4673ac086b86c7c75fbdc3e5c0038501dd22ba3",
+      "size_bytes": 1512690
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Research_history/20261223_1830/ASAP7_x4_pilot/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "Research_history/20261223_1900/FPGA_bitslice/clone_map.log",
+      "destination": "Research_history/20261223_1900/FPGA_bitslice_write/clone_map.log",
+      "sha256": "82ffdd3013aecf607e8ba020cbed48e4ea3b5890ec7410fd497218219416d7cd",
+      "size_bytes": 20010
+    },
+    {
+      "source": "Research_history/20261223_2030/download_manifest.json",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/download_manifest.json",
+      "sha256": "480fa977b1bcb7471e6cf9e934710123fdc09e305c1eba24f55e2633f6d0849f",
+      "size_bytes": 4172
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib.gz",
+      "sha256": "d71c2cbd8778e331c6dc12538648f37a9064781e8d5b339ac2a29e612dcc3a6a",
+      "size_bytes": 4274330
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib.gz",
+      "sha256": "e3e63dd3aae4a96ce0109a8ea2ff19a15cb211c55b9f5d20b1370971e98d6b6a",
+      "size_bytes": 4352757
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib.gz",
+      "sha256": "fc057a5767eecb9bcf6ad9b2aff8caf3f8653e757a5e3babea38cbff509caee9",
+      "size_bytes": 3844312
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib.gz",
+      "sha256": "2fc864b899e44868f3c85ee4273defaa9c72cad751e676c089043390c58c9d76",
+      "size_bytes": 3924913
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib",
+      "sha256": "26a5c376ff4393059bcf0f34dc0ad0b55ba3f1ded4b960e83063aa7e8e4ae8d2",
+      "size_bytes": 1510902
+    },
+    {
+      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib",
+      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib",
+      "sha256": "7bdb83a79a49ccf90466c1ca32996424778b95da3392bdb27ad56c2fbf572ba8",
+      "size_bytes": 1506211
+    },
+    {
+      "source": "ASIC/filled_gds_audit/filled.lyrdb",
+      "destination": "Research_history/20261223_2000/KLayout_technology/filled.lyrdb",
+      "sha256": "6f314140b61581cd9837bd3a97036435b64c7642c839f7e4116ff51092fd5e10",
+      "size_bytes": 24400
+    },
+    {
+      "source": "ASIC/nangate45_filled_2011/filled.lyrdb",
+      "destination": "Research_history/20261223_2000/pending/filled.lyrdb",
+      "sha256": "ddb5fd4cb0f03236cb47efcc3b42cafb2c41d55c13698c326dd0a7f4ae300ae1",
+      "size_bytes": 23898
+    },
+    {
+      "source": "Research_history/20261223_1830/ASAP7_pilot/platform/lef/asap7_tech_1x_201209.lef",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lef/asap7_tech_1x_201209.lef",
+      "sha256": "7694bf4f8ef2f9745e4579f454788a0cf048e8605320f32d1d83ec540ed4ca41",
+      "size_bytes": 20141
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lef/asap7sc7p5t_28_L_1x_220121a.lef",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lef/asap7sc7p5t_28_L_1x_220121a.lef",
+      "sha256": "e67875d5e9962de35080924af6601d7efda8f4f87008cb5f4e656b774c87d62d",
+      "size_bytes": 391403
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lef/asap7sc7p5t_28_SL_1x_220121a.lef",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lef/asap7sc7p5t_28_SL_1x_220121a.lef",
+      "sha256": "ffbbaf0fb519f8e01f7c79c2786b803bc1a3d206ee1cac12991095a705b392ad",
+      "size_bytes": 392463
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_INVBUF_LVT_TT_nldm_220122.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_INVBUF_LVT_TT_nldm_220122.lib.gz",
+      "sha256": "91af942beed0a3ee641700f8d83c3dddea72df1d8b5b405ab4926d7e39f2f871",
+      "size_bytes": 69603
+    },
+    {
+      "source": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib.gz",
+      "sha256": "8d6db2c2f83c3c162be54a5e102b2d379fcaaaef2db5f0b1d4152c395d01fea1",
+      "size_bytes": 69356
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_INVBUF_SLVT_TT_nldm_220122.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_INVBUF_SLVT_TT_nldm_220122.lib.gz",
+      "sha256": "9bff78e90b7cdc66e97e0a58bac19d8ee97a63da4ed6d3d2887941e4edceb776",
+      "size_bytes": 69972
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz",
+      "sha256": "dbdf280dc229085ece9eb188f4cc6562fcd860ef00601b2a76ff9b007f696708",
+      "size_bytes": 451970
+    },
+    {
+      "source": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz",
+      "sha256": "073ac4b6b08f272b6953b0ad54d1d9743767a7d15a0e2964ed86cf44c3dbe00e",
+      "size_bytes": 446864
+    },
+    {
+      "source": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz",
+      "sha256": "a82f090b40851c19239e54d2e99282e274a710249b1129c5912cdb3e5c010536",
+      "size_bytes": 456269
+    },
+    {
+      "source": "Research_history/20261223_1830/ASAP7_pilot/platform/rcx_patterns.rules",
+      "destination": "Research_history/20261223_2030/ASAP7_multiVT_platform/rcx_patterns.rules",
+      "sha256": "32a117e5e866d3de1406e8f18d65b6f1857781f156638941a4769e25ef5252cc",
+      "size_bytes": 117122
+    },
+    {
+      "source": "Research_history/20261223_2030/FPGA_root_seed/fpga_select_seed_placement/root_seed_evidence.json",
+      "destination": "Research_history/20261223_2030/FPGA_root_seed/fpga_select_rootseed_placement/root_seed_evidence.json",
+      "sha256": "0ce5a0d256c3eee9b6d78ea3c13f722eb2ff3fa4f3de085e6a56ffa3ec4b1a4e",
+      "size_bytes": 10745
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/core.v",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/core.v",
+      "sha256": "ef8a1d7ab3c713084c05de61f9a48171c6b5bc591d94cf5e33235b8902de106c",
+      "size_bytes": 13647
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/mapped_clone.v",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/mapped_clone.v",
+      "sha256": "6f0e683252e532f136093de18481dfff3516b2b0e04adbe5f575b50176276c3e",
+      "size_bytes": 999350
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/prepare.log",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/prepare.log",
+      "sha256": "84b7f9989a4781d6bacdebe66da3269a90b6d25463a8690b237bd22935aa0093",
+      "size_bytes": 14886
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/repair_global.log",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/repair_global.log",
+      "sha256": "aeb4c731714b15e13879c93dbb2ac14ad981387a437cb9fbabb2e9e8d13aeedb",
+      "size_bytes": 6314
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/repaired.odb",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/repaired.odb",
+      "sha256": "a2c7b8eb512ad2863d37f7b67c1df4704cde249a15452c9c194909acd8aac97a",
+      "size_bytes": 8809152
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/routed.v",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/repaired.v",
+      "sha256": "68c5e407aed07b45f64aa9191895406674f331043cc4e1bde5c1ebe3b50b49b9",
+      "size_bytes": 980288
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/synth_x4.log",
+      "destination": "Research_history/20261224_0000/asic_nibble_decode/synth_x4.log",
+      "sha256": "2f189a914621da3956ea32f613f6ae7a15e6dc80028a82974deefdb7f6819062",
+      "size_bytes": 273544
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Research_history/20261224_0000/pcclone_fresh/global_after_repair.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Research_history/20261224_0000/pcclone_padded/padded.global.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Research_history/20261224_0000/pcclone_padded/routed.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Research_history/20261224_0000/pcclone_repair/padded.global.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Research_history/20261224_0000/pcclone_repair/routed.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/routed.v",
+      "destination": "Research_history/20261224_0110/decode_2340/repaired.v",
+      "sha256": "68c5e407aed07b45f64aa9191895406674f331043cc4e1bde5c1ebe3b50b49b9",
+      "size_bytes": 980288
+    },
+    {
+      "source": "Verification/fpga_mapped_state_audit/fpga_mapped_state_tb.v",
+      "destination": "Research_history/20261224_0110/fpga_operand_shadow/fpga_mapped_state_tb.v",
+      "sha256": "8ebaeb00cef05292f9da7546377b172213ff145efa123433b81f0e97ad708509",
+      "size_bytes": 4295
+    },
+    {
+      "source": "RTL/core_carry_bankselect.v",
+      "destination": "Research_history/20261224_0110/fpga_widelut_map/core_carry_bankselect.v",
+      "sha256": "ccaaedb91d74f5a911638f8e150c6468b5c6da310ef951f8e1c5c9c85e93887a",
+      "size_bytes": 11758
+    },
+    {
+      "source": "Verification/fpga_mapped_state_audit/fpga_mapped_state_tb.v",
+      "destination": "Research_history/20261224_0110/fpga_widelut_map/fpga_mapped_state_tb.v",
+      "sha256": "8ebaeb00cef05292f9da7546377b172213ff145efa123433b81f0e97ad708509",
+      "size_bytes": 4295
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/VT_functional_aliases.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/VT_functional_aliases.v",
+      "sha256": "55860cf9be2987aca3c21c80df33ba9c1126836c91df4a4c3e27077575ca7e0e",
+      "size_bytes": 39138
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.compile.log",
+      "destination": "Research_history/20261224_0110/readyclone_initial/compile.log",
+      "sha256": "2b71c9bea29bab65c374faa71c52fdbb44650c0b0c514f82085ff2f83319bb59",
+      "size_bytes": 65334
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/core.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/core.v",
+      "sha256": "ef8a1d7ab3c713084c05de61f9a48171c6b5bc591d94cf5e33235b8902de106c",
+      "size_bytes": 13647
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/repaired.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/original.odb",
+      "destination": "Research_history/20261224_0110/readyclone_initial/routed.odb",
+      "sha256": "57a6d15ca1808b939c154858b6876171594fb68e333dbad73e4e204b1a85c8b4",
+      "size_bytes": 14834572
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/routed.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/VT_functional_aliases.v",
+      "destination": "Research_history/20261224_0110/readyfix_plain/VT_functional_aliases.v",
+      "sha256": "55860cf9be2987aca3c21c80df33ba9c1126836c91df4a4c3e27077575ca7e0e",
+      "size_bytes": 39138
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Research_history/20261224_0110/readyfix_plain/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Research_history/20261224_0110/readyfix_plain/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/original.odb",
+      "destination": "Research_history/20261224_0110/readyfix_plain/original.odb",
+      "sha256": "57a6d15ca1808b939c154858b6876171594fb68e333dbad73e4e204b1a85c8b4",
+      "size_bytes": 14834572
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "Research_history/20261224_0110/readyfix_plain/padded.global.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "Research_history/20261224_0110/readyfix_plain/routed.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
+    },
+    {
+      "source": "Verification/RISC_V_2001MHz_Evidence.json",
+      "destination": "Research_history/RISC_V_2001MHz_Evidence.json",
+      "sha256": "1c9161dfa2e45fec07647718cd52a1b9d3da93782296f585c21ade735c85df96",
+      "size_bytes": 5827
+    },
+    {
+      "source": "RTL/core_carry_bankselect.v",
+      "destination": "Research_history/RTL_variants/core_carry_bankselect.v",
+      "sha256": "ccaaedb91d74f5a911638f8e150c6468b5c6da310ef951f8e1c5c9c85e93887a",
+      "size_bytes": 11758
+    },
+    {
+      "source": "RTL/core_carry_nibble_earlylegal.v",
+      "destination": "Research_history/RTL_variants/core_carry_nibble_earlylegal.v",
+      "sha256": "e710270340ec0430e62d15c79ee56e5ea228de5b9e50fe45dce918c2d0e59925",
+      "size_bytes": 13711
+    },
+    {
+      "source": "Verification/carry_bankselect_math_proof.log",
+      "destination": "Research_history/scripts_and_logs/carry_bankselect_math_proof.log",
+      "sha256": "4c0ae9e99685ccae8f8978f2def296e569fe8c5cf6f001e06ba8ce0dd56aac33",
+      "size_bytes": 16411
+    },
+    {
+      "source": "Verification/carry_nibble_prefix_proof.log",
+      "destination": "Research_history/scripts_and_logs/carry_nibble_prefix_proof.log",
+      "sha256": "69210aa1e47f70975493df7791f59d93520ba0b1e9c7c9a96f1e6fe77e5f53da",
+      "size_bytes": 16935
+    },
+    {
+      "source": "Verification/earlylegal_proof.log",
+      "destination": "Research_history/scripts_and_logs/earlylegal_proof.log",
+      "sha256": "b3972c692b146c1827340931cb8137234ad3f6b23858fe27a1a798ef88016fb7",
+      "size_bytes": 9423
+    },
+    {
+      "source": "Scripts/extreme_opt_long.py",
+      "destination": "Research_history/scripts_and_logs/extreme_opt_long.py",
+      "sha256": "a109374ffa7bf40df9f9f6888b19169ee655d8113f39351f57db36208cc4c5aa",
+      "size_bytes": 9651
+    },
+    {
+      "source": "ASIC/native/accepted_fine.json",
+      "destination": "Verification/RISC_V_2067MHz_DRC_Closed_Evidence.json",
+      "sha256": "7a5d086ef5bd859fad6a5d370512465043e2c1cf8f9fcc0cbe96ea2dc4735a3b",
+      "size_bytes": 4568
     },
     {
       "source": "ASIC/asap7_fresh_pcclone_2372/routed.def",
@@ -68,76 +662,76 @@
       "size_bytes": 14772559
     },
     {
-      "source": "ASIC/asap7_route_preserving_2347/target.odb",
-      "destination": "Verification/asap7_route_preserving_2347_replay/target.odb",
-      "sha256": "a751dfee1cd3e754949f1e5953c2093dbe6077fff9a4b9af29e29b57767f824c",
-      "size_bytes": 14386466
+      "source": "ASIC/asap7_fresh_pcclone_2372/routed.v",
+      "destination": "Verification/asap7_fresh_pcclone_2372_replay/routed.v",
+      "sha256": "67013a404c6cb7a4817dc98f09bf540c60be26f7c960b614c36905b3c2417f07",
+      "size_bytes": 973424
     },
     {
-      "source": "ASIC/asap7_route_preserving_2347/target.def",
-      "destination": "Verification/asap7_route_preserving_2347_replay/target.def",
-      "sha256": "50ac3d85f83339693de0276c0155a3485fa37e8312dd6c3eace5ca1c8bafebbe",
-      "size_bytes": 8552964
+      "source": "ASIC/asap7_fresh_readyclone_2477/VT_functional_aliases.v",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/VT_functional_aliases.v",
+      "sha256": "79206ad07ed3869c5dc2ecc2ef1604091f3dc2ad47cff7983ef6f6a448117534",
+      "size_bytes": 39509
     },
     {
-      "source": "ASIC/asap7_route_preserving_2195/target.spef",
-      "destination": "Verification/asap7_route_preserving_2195_replay/routed.spef",
-      "sha256": "d0b544ea6a678039a27e5848cb9ab9d365c0387d54bcce88d292bf13dbe04847",
-      "size_bytes": 15661250
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
     },
     {
-      "source": "ASIC/asap7_route_preserving_2195/target.odb",
-      "destination": "Verification/asap7_route_preserving_2195_replay/routed.odb",
-      "sha256": "1402c48f5ee5bfc5a6756030d5b8ab6bf586e7918419d8fca72f623c40c55e16",
-      "size_bytes": 14385682
+      "source": "ASIC/asap7_fresh_readyclone_2477/mapped.compile.log",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/mapped.compile.log",
+      "sha256": "290789e76f022ae20ca5c52147884ae6a7fad87d7fb10421cf7c4da0259efa98",
+      "size_bytes": 65334
     },
     {
-      "source": "ASIC/filled_gds_audit/filled.v",
-      "destination": "ASIC/nangate45_filled_2067/carry1000.v",
-      "sha256": "0dfbfd522ac172ec436318fdcdb8d06c28d984da2595ae6a34124cc0120ca728",
-      "size_bytes": 1438984
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
     },
     {
-      "source": "ASIC/filled_gds_audit/filled.v",
-      "destination": "Verification/nangate45_filled_2067_replay/carry1000.v",
-      "sha256": "0dfbfd522ac172ec436318fdcdb8d06c28d984da2595ae6a34124cc0120ca728",
-      "size_bytes": 1438984
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.def",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/routed.def",
+      "sha256": "d18a77c992d9283081780e5c77456942ab578b38691c39f1e31362a90053807f",
+      "size_bytes": 8655443
     },
     {
-      "source": "ASIC/nangate45_filled_2067/carry1000.spef",
-      "destination": "Verification/nangate45_filled_2067_replay/carry1000.spef",
-      "sha256": "f6f9cd6d44a8bca0ba36585ea8e7fa279bc99883974f0fe15f7162856e6c6481",
-      "size_bytes": 12116152
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.odb",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/routed.odb",
+      "sha256": "fe49789f000e5eeffdb52bedcb4f7e963a20774258040eb42bb233bcdc78a1df",
+      "size_bytes": 14835581
     },
     {
-      "source": "ASIC/nangate45_filled_2067/carry1000.odb",
-      "destination": "Verification/nangate45_filled_2067_replay/carry1000.odb",
-      "sha256": "92f82984eb964d4d8c03b53fafe6908a9292d8f3b8174bd66e14c5609585e258",
-      "size_bytes": 15681232
+      "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/routed.v",
+      "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+      "size_bytes": 980085
     },
     {
-      "source": "ASIC/nangate45_filled_2011/carry1000.v",
-      "destination": "ASIC/nangate45_filled_2011/filled.v",
-      "sha256": "73a9540f6a86c2469eb4cc502bb00e3d4aa3a3fb14909c375f293fa20e8641ec",
-      "size_bytes": 1438785
+      "source": "ASIC/asap7_fresh_readyclone_2477/vt_contract.json",
+      "destination": "Verification/asap7_fresh_readyclone_2477_replay/vt_contract.json",
+      "sha256": "dd768d4d6d9cb009d950a9ec71cd9e193f3f2af6584d221dc6c8124270fa24cb",
+      "size_bytes": 44323
     },
     {
-      "source": "ASIC/nangate45_filled_2011/carry1000.v",
-      "destination": "Verification/nangate45_filled_2011_replay/carry1000.v",
-      "sha256": "73a9540f6a86c2469eb4cc502bb00e3d4aa3a3fb14909c375f293fa20e8641ec",
-      "size_bytes": 1438785
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Verification/asap7_mixed_2116_replay/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
     },
     {
-      "source": "ASIC/nangate45_filled_2011/carry1000.spef",
-      "destination": "Verification/nangate45_filled_2011_replay/carry1000.spef",
-      "sha256": "ef3b587959d5d498f14f5b3cfc6df8396d5ad0f44b9bae498ffefe10d1fc7c94",
-      "size_bytes": 12115026
+      "source": "ASIC/asap7_mixed_2116/mapped.compile.log",
+      "destination": "Verification/asap7_mixed_2116_replay/mapped.compile.log",
+      "sha256": "d411dd7c88c9f310e151ab1ff8fcc532c39143d11d454183556e97106c5cc965",
+      "size_bytes": 64350
     },
     {
-      "source": "ASIC/nangate45_filled_2011/carry1000.odb",
-      "destination": "Verification/nangate45_filled_2011_replay/carry1000.odb",
-      "sha256": "0d75fabf7e732bf331689cfd501760ee375476625ea589e6810b8b640d28fa57",
-      "size_bytes": 15675878
+      "source": "ASIC/asap7_mixed_2116/routed.odb",
+      "destination": "Verification/asap7_mixed_2116_replay/routed.odb",
+      "sha256": "b8447357dfaf11375fb8f272c4330b7a28f56eabfe60079f5441e94c5c1d9e76",
+      "size_bytes": 14008946
     },
     {
       "source": "ASIC/asap7_mixed_2116/routed.spef",
@@ -146,10 +740,52 @@
       "size_bytes": 15661250
     },
     {
-      "source": "ASIC/asap7_mixed_2116/routed.odb",
-      "destination": "Verification/asap7_mixed_2116_replay/routed.odb",
-      "sha256": "b8447357dfaf11375fb8f272c4330b7a28f56eabfe60079f5441e94c5c1d9e76",
-      "size_bytes": 14008946
+      "source": "ASIC/asap7_mixed_2116/routed.v",
+      "destination": "Verification/asap7_mixed_2116_replay/routed.v",
+      "sha256": "54ed52d6b648a27033fe856b6f992df93a52931a5864a302d227968eae4edeee",
+      "size_bytes": 963630
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2293/liberty_model/mapped_flat_liberty.v",
+      "destination": "Verification/asap7_route_preserving_2195_replay/liberty_model/mapped_flat_liberty.v",
+      "sha256": "e003db5342fa6dd3ffe9dd50a5c239328c8c60803d0fc4f5667296a51215198e",
+      "size_bytes": 2672423
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Verification/asap7_route_preserving_2195_replay/liberty_model/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2195/mapped.compile.log",
+      "destination": "Verification/asap7_route_preserving_2195_replay/mapped.compile.log",
+      "sha256": "92b18fa1cef3bc447705427709528e79607239f36193f620c00b76d52e7a8513",
+      "size_bytes": 64842
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2195/target.odb",
+      "destination": "Verification/asap7_route_preserving_2195_replay/routed.odb",
+      "sha256": "1402c48f5ee5bfc5a6756030d5b8ab6bf586e7918419d8fca72f623c40c55e16",
+      "size_bytes": 14385682
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2195/target.spef",
+      "destination": "Verification/asap7_route_preserving_2195_replay/routed.spef",
+      "sha256": "d0b544ea6a678039a27e5848cb9ab9d365c0387d54bcce88d292bf13dbe04847",
+      "size_bytes": 15661250
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2195/target.v",
+      "destination": "Verification/asap7_route_preserving_2195_replay/routed.v",
+      "sha256": "bfd03b5e4b6ec842367fe6ecf1eb9eb0dc5baab78e732ecb8ed2a1cef3d51917",
+      "size_bytes": 963630
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2293/exact.log",
+      "destination": "Verification/asap7_route_preserving_2293_replay/exact_replay.log",
+      "sha256": "4303b8e4f2bfd2a00753ff70cab920f0de206de371867314459591ea257876af",
+      "size_bytes": 16439
     },
     {
       "source": "ASIC/asap7_route_preserving_2293/target.def",
@@ -164,112 +800,88 @@
       "size_bytes": 14386434
     },
     {
-      "source": "ASIC/asap7_route_preserving_2293/liberty_model/mapped_flat_liberty.v",
-      "destination": "ASIC/asap7_route_preserving_2347/liberty_model/mapped_flat_liberty.v",
-      "sha256": "e003db5342fa6dd3ffe9dd50a5c239328c8c60803d0fc4f5667296a51215198e",
-      "size_bytes": 2672423
+      "source": "ASIC/asap7_route_preserving_2293/target.v",
+      "destination": "Verification/asap7_route_preserving_2293_replay/target.v",
+      "sha256": "7dadce9064fcca76374dbf309354538dc88ffa079411306d0728707332583ed8",
+      "size_bytes": 963641
     },
     {
-      "source": "ASIC/asap7_route_preserving_2293/liberty_model/mapped_flat_liberty.v",
-      "destination": "Verification/asap7_route_preserving_2195_replay/liberty_model/mapped_flat_liberty.v",
-      "sha256": "e003db5342fa6dd3ffe9dd50a5c239328c8c60803d0fc4f5667296a51215198e",
-      "size_bytes": 2672423
+      "source": "ASIC/asap7_route_preserving_2347/exact.log",
+      "destination": "Verification/asap7_route_preserving_2347_replay/exact_replay.log",
+      "sha256": "d4acd9a966b6d1cd743ab650e7dba805a0c6bf6c50ded6e0b35e083b8a8074c2",
+      "size_bytes": 10232
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib.gz",
-      "sha256": "fe9f1c18e88ab129d63ad82adc256f3a85c7e38e47dabbe0a96749b41087dea1",
-      "size_bytes": 4181747
+      "source": "ASIC/asap7_route_preserving_2347/target.def",
+      "destination": "Verification/asap7_route_preserving_2347_replay/target.def",
+      "sha256": "50ac3d85f83339693de0276c0155a3485fa37e8312dd6c3eace5ca1c8bafebbe",
+      "size_bytes": 8552964
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib",
-      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib",
-      "sha256": "57a0b403485b99ebd676942af4673ac086b86c7c75fbdc3e5c0038501dd22ba3",
-      "size_bytes": 1512690
+      "source": "ASIC/asap7_route_preserving_2347/target.odb",
+      "destination": "Verification/asap7_route_preserving_2347_replay/target.odb",
+      "sha256": "a751dfee1cd3e754949f1e5953c2093dbe6077fff9a4b9af29e29b57767f824c",
+      "size_bytes": 14386466
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1830/ASAP7_pilot/platform/lib/NLDM/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib.gz",
-      "sha256": "bbe6d904d58c7367de1ed7639e4eae386c65fa0a5af26ae62dc5e4e2ec52b08b",
-      "size_bytes": 3765433
+      "source": "ASIC/asap7_route_preserving_2347/target.v",
+      "destination": "Verification/asap7_route_preserving_2347_replay/target.v",
+      "sha256": "ae652957ea55e059330eb27aa6e8caf893d7cac914f1c6c39739251c239f26ef",
+      "size_bytes": 963674
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SEQ_SLVT_TT_nldm_220123.lib",
-      "sha256": "7bdb83a79a49ccf90466c1ca32996424778b95da3392bdb27ad56c2fbf572ba8",
-      "size_bytes": 1506211
+      "source": "ASIC/nangate45_filled_2011/carry1000.odb",
+      "destination": "Verification/nangate45_filled_2011_replay/carry1000.odb",
+      "sha256": "0d75fabf7e732bf331689cfd501760ee375476625ea589e6810b8b640d28fa57",
+      "size_bytes": 15675878
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_SEQ_LVT_TT_nldm_220123.lib",
-      "sha256": "26a5c376ff4393059bcf0f34dc0ad0b55ba3f1ded4b960e83063aa7e8e4ae8d2",
-      "size_bytes": 1510902
+      "source": "ASIC/nangate45_filled_2011/carry1000.spef",
+      "destination": "Verification/nangate45_filled_2011_replay/carry1000.spef",
+      "sha256": "ef3b587959d5d498f14f5b3cfc6df8396d5ad0f44b9bae498ffefe10d1fc7c94",
+      "size_bytes": 12115026
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_OA_SLVT_TT_nldm_211120.lib.gz",
-      "sha256": "2fc864b899e44868f3c85ee4273defaa9c72cad751e676c089043390c58c9d76",
-      "size_bytes": 3924913
+      "source": "ASIC/native/carry1000.unloaded.txt",
+      "destination": "Verification/nangate45_filled_2011_replay/carry1000.unloaded.txt",
+      "sha256": "5bcf46df667d227e3d85ce0126532c2b7efd7fb11c0928efa143bca3da3f0d13",
+      "size_bytes": 27945
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_OA_LVT_TT_nldm_211120.lib.gz",
-      "sha256": "fc057a5767eecb9bcf6ad9b2aff8caf3f8653e757a5e3babea38cbff509caee9",
-      "size_bytes": 3844312
+      "source": "ASIC/nangate45_filled_2011/carry1000.v",
+      "destination": "Verification/nangate45_filled_2011_replay/carry1000.v",
+      "sha256": "73a9540f6a86c2469eb4cc502bb00e3d4aa3a3fb14909c375f293fa20e8641ec",
+      "size_bytes": 1438785
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_AO_SLVT_TT_nldm_211120.lib.gz",
-      "sha256": "e3e63dd3aae4a96ce0109a8ea2ff19a15cb211c55b9f5d20b1370971e98d6b6a",
-      "size_bytes": 4352757
+      "source": "ASIC/nangate45_filled_2067/carry1000.odb",
+      "destination": "Verification/nangate45_filled_2067_replay/carry1000.odb",
+      "sha256": "92f82984eb964d4d8c03b53fafe6908a9292d8f3b8174bd66e14c5609585e258",
+      "size_bytes": 15681232
     },
     {
-      "source": "Research_history/20261223_2030/ASAP7_multiVT_platform/lib/NLDM/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib.gz",
-      "destination": "Research_history/20261223_1930/ASAP7_multiVT/platform/lib/NLDM/asap7sc7p5t_AO_LVT_TT_nldm_211120.lib.gz",
-      "sha256": "d71c2cbd8778e331c6dc12538648f37a9064781e8d5b339ac2a29e612dcc3a6a",
-      "size_bytes": 4274330
+      "source": "ASIC/nangate45_filled_2067/carry1000.spef",
+      "destination": "Verification/nangate45_filled_2067_replay/carry1000.spef",
+      "sha256": "f6f9cd6d44a8bca0ba36585ea8e7fa279bc99883974f0fe15f7162856e6c6481",
+      "size_bytes": 12116152
     },
     {
-      "source": "FPGA/grade3/native248/routed.sdf",
-      "destination": "FPGA/grade3/replay248/routed.sdf",
-      "sha256": "55fa3310c5190b64d1eb50d693371acf090c33ef93e082d681c761ff06103dc2",
-      "size_bytes": 5367136
+      "source": "ASIC/native/carry1000.unloaded.txt",
+      "destination": "Verification/nangate45_filled_2067_replay/carry1000.unloaded.txt",
+      "sha256": "5bcf46df667d227e3d85ce0126532c2b7efd7fb11c0928efa143bca3da3f0d13",
+      "size_bytes": 27945
     },
     {
-      "source": "FPGA/grade3/native248/routed.fasm",
-      "destination": "FPGA/grade3/replay248/routed.fasm",
-      "sha256": "15bbcf18996800032ba6a9926c824e3f6ceeae10d5ea2ab5c4f9cdb235519c20",
-      "size_bytes": 3134936
+      "source": "ASIC/filled_gds_audit/filled.v",
+      "destination": "Verification/nangate45_filled_2067_replay/carry1000.v",
+      "sha256": "0dfbfd522ac172ec436318fdcdb8d06c28d984da2595ae6a34124cc0120ca728",
+      "size_bytes": 1438984
     },
     {
-      "source": "FPGA/grade3/native245/routed.sdf",
-      "destination": "FPGA/grade3/replay245/routed.sdf",
-      "sha256": "a15a74eea3d3c2a2c7c75cfcf731cbeafd64b2ec3bcf1e9351756f64f583d181",
-      "size_bytes": 5367100
-    },
-    {
-      "source": "FPGA/grade3/native245/routed.fasm",
-      "destination": "FPGA/grade3/replay245/routed.fasm",
-      "sha256": "4a6dc7b418289151ee041b7ebc6450673b734f6e804978a9a35576cd877b6470",
-      "size_bytes": 3135030
-    },
-    {
-      "source": "FPGA/strict190/router_cong_target190/routed.json",
-      "destination": "FPGA/strict190/replay/routed.json",
-      "sha256": "601e54d729c5c150e367a68390426e84c11de958082cc16c8cc45c78842940f2",
-      "size_bytes": 12458906
-    },
-    {
-      "source": "FPGA/strict190/router_cong_target190/routed.fasm",
-      "destination": "FPGA/strict190/replay/routed.fasm",
-      "sha256": "dfb5942453314e6e2c737e460455e50c2e9646838db1ff8afd0f1de2fec11b45",
-      "size_bytes": 3167503
-    },
-    {
-      "source": "FPGA/native/router_tmg_target185/routed.fasm",
-      "destination": "FPGA/replay/router_replay_target180/routed.fasm",
-      "sha256": "d271cc7559b6ff670f6a5aa929a0e599c5d910449373bab6f921b3876065908f",
-      "size_bytes": 3166473
+      "source": "ASIC/native/carry1000.v",
+      "destination": "Verification/nangate45_filled_2067_replay/logic.v",
+      "sha256": "f7c699e7bbd30d845f00678f4a67f85aa420aa61a8a60d6d17e73afb7513de86",
+      "size_bytes": 904588
     }
   ]
 }
