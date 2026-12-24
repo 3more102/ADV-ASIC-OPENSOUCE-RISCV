@@ -1,0 +1,1259 @@
+[
+  {
+    "name": "out_clock_local_0",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_3__f_clk",
+    "x": 17010,
+    "y": 55080,
+    "sinks": [
+      {
+        "port": "pc[23]",
+        "instance": "pc_output_clone_23",
+        "x": 15444,
+        "y": 59940,
+        "leaf": "clkbuf_leaf_36_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 52.922916,
+        "hold": 42.630665
+      },
+      {
+        "port": "pc[20]",
+        "instance": "pc_output_clone_20",
+        "x": 16362,
+        "y": 57240,
+        "leaf": "clkbuf_leaf_36_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 54.165478,
+        "hold": 41.604927
+      },
+      {
+        "port": "pc[18]",
+        "instance": "pc_output_clone_18",
+        "x": 16848,
+        "y": 49680,
+        "leaf": "clkbuf_leaf_34_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 34.161812,
+        "hold": 42.441883
+      },
+      {
+        "port": "pc[21]",
+        "instance": "pc_output_clone_21",
+        "x": 17172,
+        "y": 55890,
+        "leaf": "clkbuf_leaf_36_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 47.709114,
+        "hold": 42.241001
+      },
+      {
+        "port": "pc[17]",
+        "instance": "pc_output_clone_17",
+        "x": 17280,
+        "y": 54000,
+        "leaf": "clkbuf_leaf_35_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 43.451271,
+        "hold": 42.105362
+      },
+      {
+        "port": "pc[16]",
+        "instance": "pc_output_clone_16",
+        "x": 18144,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_42_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 31.662062,
+        "hold": 41.65987
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_1",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_3__f_clk",
+    "x": 20466,
+    "y": 61830,
+    "sinks": [
+      {
+        "port": "pc[22]",
+        "instance": "pc_output_clone_22",
+        "x": 18414,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_36_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 58.641174,
+        "hold": 42.738117
+      },
+      {
+        "port": "pc[19]",
+        "instance": "pc_output_clone_19",
+        "x": 19440,
+        "y": 47520,
+        "leaf": "clkbuf_leaf_43_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 27.306213,
+        "hold": 43.101604
+      },
+      {
+        "port": "pc[24]",
+        "instance": "pc_output_clone_24",
+        "x": 20466,
+        "y": 62370,
+        "leaf": "clkbuf_leaf_37_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 58.7215,
+        "hold": 42.056885
+      },
+      {
+        "port": "pc[25]",
+        "instance": "pc_output_clone_25",
+        "x": 20628,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_37_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 56.581741,
+        "hold": 42.662651
+      },
+      {
+        "port": "pc[26]",
+        "instance": "pc_output_clone_26",
+        "x": 22086,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_37_clk",
+        "parent": "clkbuf_3_3__f_clk",
+        "upstream": "clknet_2_1_0_clk",
+        "setup": 52.150452,
+        "hold": 42.561787
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_2",
+    "master": "BUFx4_ASAP7_75t_SL",
+    "parent": "clkbuf_3_5__f_clk",
+    "x": 43740,
+    "y": 46980,
+    "sinks": [
+      {
+        "port": "mem_wdata[26]",
+        "instance": "_12121_",
+        "x": 43254,
+        "y": 46980,
+        "leaf": "clkbuf_leaf_72_clk",
+        "parent": "clkbuf_3_5__f_clk",
+        "upstream": "clknet_2_2_0_clk",
+        "setup": 61.769478,
+        "hold": 16.744522
+      },
+      {
+        "port": "mem_wdata[11]",
+        "instance": "_12106_",
+        "x": 43578,
+        "y": 45900,
+        "leaf": "clkbuf_leaf_72_clk",
+        "parent": "clkbuf_3_5__f_clk",
+        "upstream": "clknet_2_2_0_clk",
+        "setup": 61.241817,
+        "hold": 16.661657
+      },
+      {
+        "port": "mem_wdata[9]",
+        "instance": "_12104_",
+        "x": 43848,
+        "y": 47790,
+        "leaf": "clkbuf_leaf_72_clk",
+        "parent": "clkbuf_3_5__f_clk",
+        "upstream": "clknet_2_2_0_clk",
+        "setup": 61.900955,
+        "hold": 16.820351
+      },
+      {
+        "port": "mem_wdata[4]",
+        "instance": "_12099_",
+        "x": 44712,
+        "y": 46980,
+        "leaf": "clkbuf_leaf_72_clk",
+        "parent": "clkbuf_3_5__f_clk",
+        "upstream": "clknet_2_2_0_clk",
+        "setup": 61.94051,
+        "hold": 17.358879
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_3",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_6__f_clk",
+    "x": 29700,
+    "y": 58320,
+    "sinks": [
+      {
+        "port": "pc[15]",
+        "instance": "pc_output_clone_15",
+        "x": 28242,
+        "y": 48330,
+        "leaf": "clkbuf_leaf_40_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 76.46772,
+        "hold": 41.848873
+      },
+      {
+        "port": "fault",
+        "instance": "_12435_",
+        "x": 28728,
+        "y": 58320,
+        "leaf": "clkbuf_leaf_39_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 24.198061,
+        "hold": 25.757286
+      },
+      {
+        "port": "pc[12]",
+        "instance": "pc_output_clone_12",
+        "x": 29214,
+        "y": 49680,
+        "leaf": "clkbuf_leaf_40_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 76.435577,
+        "hold": 41.105507
+      },
+      {
+        "port": "pc[27]",
+        "instance": "pc_output_clone_27",
+        "x": 29700,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 58.517193,
+        "hold": 32.254742
+      },
+      {
+        "port": "retired",
+        "instance": "_11939_",
+        "x": 29808,
+        "y": 58590,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 128.093536,
+        "hold": 11.753113
+      },
+      {
+        "port": "pc[14]",
+        "instance": "pc_output_clone_14",
+        "x": 30240,
+        "y": 48330,
+        "leaf": "clkbuf_leaf_52_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 79.384445,
+        "hold": 43.088451
+      },
+      {
+        "port": "instr_ready",
+        "instance": "READY_OUT_CLONE",
+        "x": 30618,
+        "y": 59130,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 70.375343,
+        "hold": 17.067404
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_4",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_6__f_clk",
+    "x": 32778,
+    "y": 61830,
+    "sinks": [
+      {
+        "port": "mem_addr[23]",
+        "instance": "_13402_",
+        "x": 31374,
+        "y": 62370,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 85.520676,
+        "hold": 16.91737
+      },
+      {
+        "port": "mem_addr[21]",
+        "instance": "_13400_",
+        "x": 31914,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 84.377563,
+        "hold": 17.252769
+      },
+      {
+        "port": "mem_valid",
+        "instance": "_12142_",
+        "x": 32292,
+        "y": 58050,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 29.01096,
+        "hold": 36.943684
+      },
+      {
+        "port": "mem_addr[20]",
+        "instance": "_13399_",
+        "x": 32778,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 82.902077,
+        "hold": 17.286409
+      },
+      {
+        "port": "mem_addr[17]",
+        "instance": "_13396_",
+        "x": 33372,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 82.377716,
+        "hold": 17.033333
+      },
+      {
+        "port": "mem_addr[15]",
+        "instance": "_13394_",
+        "x": 33426,
+        "y": 60750,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 81.173485,
+        "hold": 17.528868
+      },
+      {
+        "port": "mem_addr[18]",
+        "instance": "_13397_",
+        "x": 33480,
+        "y": 57240,
+        "leaf": "clkbuf_leaf_54_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 85.230659,
+        "hold": 17.2668
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_5",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_6__f_clk",
+    "x": 34452,
+    "y": 58590,
+    "sinks": [
+      {
+        "port": "mem_addr[14]",
+        "instance": "_13393_",
+        "x": 33804,
+        "y": 49680,
+        "leaf": "clkbuf_leaf_49_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 71.74575,
+        "hold": 18.918367
+      },
+      {
+        "port": "mem_addr[27]",
+        "instance": "_13406_",
+        "x": 33966,
+        "y": 59940,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 80.639328,
+        "hold": 17.133503
+      },
+      {
+        "port": "mem_addr[16]",
+        "instance": "_13395_",
+        "x": 34236,
+        "y": 46170,
+        "leaf": "clkbuf_leaf_49_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 73.619942,
+        "hold": 16.213974
+      },
+      {
+        "port": "mem_wstrb[1]",
+        "instance": "_12092_",
+        "x": 34452,
+        "y": 58590,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 80.874779,
+        "hold": 17.071983
+      },
+      {
+        "port": "pc[13]",
+        "instance": "pc_output_clone_13",
+        "x": 34722,
+        "y": 46710,
+        "leaf": "clkbuf_leaf_49_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 75.073669,
+        "hold": 43.39082
+      },
+      {
+        "port": "mem_addr[24]",
+        "instance": "_13403_",
+        "x": 34830,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 79.608261,
+        "hold": 17.018776
+      },
+      {
+        "port": "mem_addr[22]",
+        "instance": "_13401_",
+        "x": 35100,
+        "y": 61560,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 78.293983,
+        "hold": 17.22629
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_6",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_6__f_clk",
+    "x": 36234,
+    "y": 57780,
+    "sinks": [
+      {
+        "port": "mem_addr[26]",
+        "instance": "_13405_",
+        "x": 35262,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 77.74498,
+        "hold": 17.550961
+      },
+      {
+        "port": "mem_addr[13]",
+        "instance": "_13392_",
+        "x": 35370,
+        "y": 49410,
+        "leaf": "clkbuf_leaf_52_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 76.659454,
+        "hold": 17.335995
+      },
+      {
+        "port": "mem_wdata[21]",
+        "instance": "_12116_",
+        "x": 35856,
+        "y": 57510,
+        "leaf": "clkbuf_leaf_56_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 83.780289,
+        "hold": 17.446169
+      },
+      {
+        "port": "mem_wdata[23]",
+        "instance": "_12118_",
+        "x": 36234,
+        "y": 57780,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 81.516434,
+        "hold": 16.929138
+      },
+      {
+        "port": "mem_addr[12]",
+        "instance": "_13391_",
+        "x": 36504,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_52_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 75.940727,
+        "hold": 17.569294
+      },
+      {
+        "port": "mem_addr[25]",
+        "instance": "_13404_",
+        "x": 36558,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_55_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 75.258911,
+        "hold": 16.937466
+      },
+      {
+        "port": "mem_addr[19]",
+        "instance": "_13398_",
+        "x": 36882,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_56_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 77.130829,
+        "hold": 17.4597
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_7",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_6__f_clk",
+    "x": 38016,
+    "y": 61830,
+    "sinks": [
+      {
+        "port": "mem_wdata[15]",
+        "instance": "_12110_",
+        "x": 37152,
+        "y": 50760,
+        "leaf": "clkbuf_leaf_51_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 77.394814,
+        "hold": 16.846302
+      },
+      {
+        "port": "mem_wdata[17]",
+        "instance": "_12112_",
+        "x": 37260,
+        "y": 48600,
+        "leaf": "clkbuf_leaf_51_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 70.228127,
+        "hold": 16.619776
+      },
+      {
+        "port": "mem_wstrb[2]",
+        "instance": "_12093_",
+        "x": 38016,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_56_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 74.182076,
+        "hold": 17.385649
+      },
+      {
+        "port": "mem_wdata[25]",
+        "instance": "_12120_",
+        "x": 38718,
+        "y": 61830,
+        "leaf": "clkbuf_leaf_56_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 72.750198,
+        "hold": 17.233507
+      },
+      {
+        "port": "mem_wdata[3]",
+        "instance": "_12098_",
+        "x": 40176,
+        "y": 62100,
+        "leaf": "clkbuf_leaf_56_clk",
+        "parent": "clkbuf_3_6__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 71.296249,
+        "hold": 17.028934
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_8",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 38664,
+    "y": 47520,
+    "sinks": [
+      {
+        "port": "mem_wdata[13]",
+        "instance": "_12108_",
+        "x": 37746,
+        "y": 47250,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 68.285324,
+        "hold": 16.174492
+      },
+      {
+        "port": "mem_wdata[30]",
+        "instance": "_12125_",
+        "x": 37854,
+        "y": 54270,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 79.611427,
+        "hold": 17.490107
+      },
+      {
+        "port": "mem_wdata[29]",
+        "instance": "_12124_",
+        "x": 38232,
+        "y": 45090,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 67.530426,
+        "hold": 16.773361
+      },
+      {
+        "port": "mem_wdata[28]",
+        "instance": "_12123_",
+        "x": 38448,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 64.695663,
+        "hold": 19.657665
+      },
+      {
+        "port": "mem_wdata[6]",
+        "instance": "_12101_",
+        "x": 38826,
+        "y": 46440,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 66.900238,
+        "hold": 16.089727
+      },
+      {
+        "port": "mem_wdata[22]",
+        "instance": "_12117_",
+        "x": 38880,
+        "y": 47520,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 68.288101,
+        "hold": 16.63858
+      },
+      {
+        "port": "mem_wdata[14]",
+        "instance": "_12109_",
+        "x": 39366,
+        "y": 47790,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.340652,
+        "hold": 16.491489
+      },
+      {
+        "port": "mem_wdata[12]",
+        "instance": "_12107_",
+        "x": 39636,
+        "y": 57510,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 78.891281,
+        "hold": 16.702154
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_9",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 41148,
+    "y": 51840,
+    "sinks": [
+      {
+        "port": "mem_wstrb[3]",
+        "instance": "_12094_",
+        "x": 39852,
+        "y": 55080,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 75.973923,
+        "hold": 17.083168
+      },
+      {
+        "port": "mem_wstrb[0]",
+        "instance": "_12091_",
+        "x": 40068,
+        "y": 56430,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 77.21579,
+        "hold": 17.476063
+      },
+      {
+        "port": "mem_wdata[16]",
+        "instance": "_12111_",
+        "x": 40338,
+        "y": 56700,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 76.678688,
+        "hold": 17.576675
+      },
+      {
+        "port": "mem_wdata[27]",
+        "instance": "_12122_",
+        "x": 40716,
+        "y": 45630,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 64.232315,
+        "hold": 16.164959
+      },
+      {
+        "port": "mem_wdata[24]",
+        "instance": "_12119_",
+        "x": 41580,
+        "y": 46170,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 64.049408,
+        "hold": 16.381618
+      },
+      {
+        "port": "mem_wdata[20]",
+        "instance": "_12115_",
+        "x": 41634,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_50_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 62.903267,
+        "hold": 16.186302
+      },
+      {
+        "port": "mem_wdata[18]",
+        "instance": "_12113_",
+        "x": 41850,
+        "y": 50220,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 66.013557,
+        "hold": 16.284668
+      },
+      {
+        "port": "mem_wdata[8]",
+        "instance": "_12103_",
+        "x": 42282,
+        "y": 53730,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.392387,
+        "hold": 16.698088
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_10",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 43578,
+    "y": 49680,
+    "sinks": [
+      {
+        "port": "mem_wdata[2]",
+        "instance": "_12097_",
+        "x": 43092,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.264603,
+        "hold": 16.851297
+      },
+      {
+        "port": "mem_wdata[7]",
+        "instance": "_12102_",
+        "x": 43092,
+        "y": 49950,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.320358,
+        "hold": 16.657814
+      },
+      {
+        "port": "mem_wdata[10]",
+        "instance": "_12105_",
+        "x": 43470,
+        "y": 48600,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.013802,
+        "hold": 16.384907
+      },
+      {
+        "port": "mem_wdata[19]",
+        "instance": "_12114_",
+        "x": 43524,
+        "y": 48330,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 66.025383,
+        "hold": 16.140228
+      },
+      {
+        "port": "mem_wdata[31]",
+        "instance": "_12126_",
+        "x": 43632,
+        "y": 52650,
+        "leaf": "clkbuf_leaf_58_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 65.577713,
+        "hold": 16.839529
+      },
+      {
+        "port": "pc[29]",
+        "instance": "pc_output_clone_29",
+        "x": 44118,
+        "y": 59670,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 59.231674,
+        "hold": 42.341702
+      },
+      {
+        "port": "pc[28]",
+        "instance": "pc_output_clone_28",
+        "x": 44442,
+        "y": 58050,
+        "leaf": "clkbuf_leaf_60_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 59.026367,
+        "hold": 39.024033
+      },
+      {
+        "port": "mem_wdata[0]",
+        "instance": "_12095_",
+        "x": 44550,
+        "y": 49680,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 64.434235,
+        "hold": 16.782852
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_11",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 46062,
+    "y": 59400,
+    "sinks": [
+      {
+        "port": "pc[1]",
+        "instance": "pc_output_clone_1",
+        "x": 44928,
+        "y": 54540,
+        "leaf": "clkbuf_leaf_59_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 62.649109,
+        "hold": 40.081898
+      },
+      {
+        "port": "mem_addr[29]",
+        "instance": "_13408_",
+        "x": 45630,
+        "y": 62370,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 63.451466,
+        "hold": 17.05941
+      },
+      {
+        "port": "pc[0]",
+        "instance": "pc_output_clone_0",
+        "x": 45846,
+        "y": 58590,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 57.560402,
+        "hold": 37.914421
+      },
+      {
+        "port": "pc[31]",
+        "instance": "pc_output_clone_31",
+        "x": 45846,
+        "y": 61560,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 57.007233,
+        "hold": 40.991974
+      },
+      {
+        "port": "mem_wdata[1]",
+        "instance": "_12096_",
+        "x": 46278,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_66_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 66.259468,
+        "hold": 16.279991
+      },
+      {
+        "port": "pc[30]",
+        "instance": "pc_output_clone_30",
+        "x": 46440,
+        "y": 61020,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 57.07687,
+        "hold": 42.375408
+      },
+      {
+        "port": "mem_wdata[5]",
+        "instance": "_12100_",
+        "x": 46602,
+        "y": 48600,
+        "leaf": "clkbuf_leaf_66_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 66.073616,
+        "hold": 16.397495
+      },
+      {
+        "port": "mem_addr[28]",
+        "instance": "_13407_",
+        "x": 47196,
+        "y": 60210,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 62.261864,
+        "hold": 17.361113
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_12",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 49788,
+    "y": 59940,
+    "sinks": [
+      {
+        "port": "mem_addr[2]",
+        "instance": "_13381_",
+        "x": 48654,
+        "y": 60210,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 59.424438,
+        "hold": 17.33498
+      },
+      {
+        "port": "pc[2]",
+        "instance": "pc_output_clone_2",
+        "x": 48708,
+        "y": 58050,
+        "leaf": "clkbuf_leaf_62_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 55.627254,
+        "hold": 44.782192
+      },
+      {
+        "port": "mem_addr[30]",
+        "instance": "_13409_",
+        "x": 48762,
+        "y": 60750,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 59.619198,
+        "hold": 17.059313
+      },
+      {
+        "port": "pc[3]",
+        "instance": "pc_output_clone_3",
+        "x": 49626,
+        "y": 58590,
+        "leaf": "clkbuf_leaf_62_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 51.364662,
+        "hold": 41.125088
+      },
+      {
+        "port": "mem_addr[3]",
+        "instance": "_13382_",
+        "x": 49950,
+        "y": 60480,
+        "leaf": "clkbuf_leaf_61_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 58.561432,
+        "hold": 17.0748
+      },
+      {
+        "port": "pc[5]",
+        "instance": "pc_output_clone_5",
+        "x": 51678,
+        "y": 59940,
+        "leaf": "clkbuf_leaf_62_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 47.581715,
+        "hold": 42.669464
+      },
+      {
+        "port": "mem_addr[31]",
+        "instance": "_13410_",
+        "x": 53082,
+        "y": 61020,
+        "leaf": "clkbuf_leaf_62_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 56.201736,
+        "hold": 17.238016
+      },
+      {
+        "port": "mem_addr[5]",
+        "instance": "_13384_",
+        "x": 54756,
+        "y": 57240,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 54.757614,
+        "hold": 16.766991
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_13",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 55836,
+    "y": 53460,
+    "sinks": [
+      {
+        "port": "pc[4]",
+        "instance": "pc_output_clone_4",
+        "x": 55080,
+        "y": 58050,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 45.931007,
+        "hold": 43.141354
+      },
+      {
+        "port": "pc[7]",
+        "instance": "pc_output_clone_7",
+        "x": 55674,
+        "y": 54810,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 43.945515,
+        "hold": 43.143196
+      },
+      {
+        "port": "pc[6]",
+        "instance": "pc_output_clone_6",
+        "x": 55728,
+        "y": 56970,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 44.460075,
+        "hold": 43.669014
+      },
+      {
+        "port": "pc[11]",
+        "instance": "pc_output_clone_11",
+        "x": 55836,
+        "y": 48870,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 43.122784,
+        "hold": 43.425541
+      },
+      {
+        "port": "pc[10]",
+        "instance": "pc_output_clone_10",
+        "x": 55890,
+        "y": 49950,
+        "leaf": "clkbuf_leaf_65_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 40.716599,
+        "hold": 43.313992
+      },
+      {
+        "port": "mem_addr[4]",
+        "instance": "_13383_",
+        "x": 55890,
+        "y": 58590,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 54.868443,
+        "hold": 17.251673
+      },
+      {
+        "port": "pc[8]",
+        "instance": "pc_output_clone_8",
+        "x": 56052,
+        "y": 52110,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 42.812504,
+        "hold": 42.708714
+      },
+      {
+        "port": "mem_addr[9]",
+        "instance": "_13388_",
+        "x": 56106,
+        "y": 51840,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 53.293427,
+        "hold": 16.51683
+      }
+    ]
+  },
+  {
+    "name": "out_clock_local_14",
+    "master": "BUFx8_ASAP7_75t_SL",
+    "parent": "clkbuf_3_7__f_clk",
+    "x": 56700,
+    "y": 54540,
+    "sinks": [
+      {
+        "port": "mem_addr[11]",
+        "instance": "_13390_",
+        "x": 56430,
+        "y": 53190,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 53.816452,
+        "hold": 16.893862
+      },
+      {
+        "port": "mem_addr[10]",
+        "instance": "_13389_",
+        "x": 56430,
+        "y": 54270,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 53.348907,
+        "hold": 17.547907
+      },
+      {
+        "port": "pc[9]",
+        "instance": "pc_output_clone_9",
+        "x": 56700,
+        "y": 51300,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 42.724602,
+        "hold": 43.319931
+      },
+      {
+        "port": "mem_addr[6]",
+        "instance": "_13385_",
+        "x": 56700,
+        "y": 57240,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 54.941273,
+        "hold": 16.867716
+      },
+      {
+        "port": "mem_addr[8]",
+        "instance": "_13387_",
+        "x": 56970,
+        "y": 56700,
+        "leaf": "clkbuf_leaf_63_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 54.434902,
+        "hold": 17.086763
+      },
+      {
+        "port": "mem_addr[7]",
+        "instance": "_13386_",
+        "x": 57132,
+        "y": 54810,
+        "leaf": "clkbuf_leaf_64_clk",
+        "parent": "clkbuf_3_7__f_clk",
+        "upstream": "clknet_2_3_0_clk",
+        "setup": 54.147633,
+        "hold": 16.497511
+      }
+    ]
+  }
+]

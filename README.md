@@ -23,7 +23,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 2,330 of 3,156 logical archive paths, plus this README and public manifest. 826 omissions are documented; all raw data kept in complete private archive.
+Published: 2,442 of 3,352 logical archive paths, plus this README and public manifest. 910 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -48,5 +48,5 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
 ## Current full data archive (2532 MHz, unchanged)
-500,730,992 bytes, SHA-256 `3f3104afc40d0dc71ffd0e4841ae36732171bdcb3f16b59aed35d706794195c7`; 3,155 logical SHA-256 entries. New archive uses exact source-hash-pinned Zstandard reference-dictionary patches (48), in addition to byte-exact duplicate copies and SPEF DATE-only reconstructions. Install `zstd` CLI or Python `zstandard`, run `python Scripts/restore_duplicate_evidence.py`, then `sha256sum -c SHA256SUMS`. Four ASIC and five FPGA PnR experiments are explicitly rejected/stopped; two FPGA RTL variants passed focused tests but failed timing. Accepted maximum and five-page PDF unchanged. See [trial notes](Research_history/20261224_0630/TRIALS.md) and [restore tests](Scripts/test_reference_delta_restore.py).
+497,614,938 bytes, SHA-256 `bfcd0ac8355bae3552ab1a85be5a650638e1df72154272a790671e5836138705`; 3,351 logical SHA-256 entries, 84 reference-dictionary deltas, 445 exact duplicate paths and three exact historical gzip archive reconstructions. New early payload-fire ASIC and FPGA lane/shift architecture trials passed focused function tests but failed timing; dedicated output-only clock clusters passed structural and zero-delay tests but extracted setup/hold failed. All are explicitly rejected/stopped, preserving the accepted result and five-page PDF. [Exact trial notes](Research_history/20261224_0700/TRIALS.md). Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`. The three original gzip files were independently reconstructed byte-for-byte; a different compressor result is rejected.
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Restore exact evidence copies and hash-pinned reference-dictionary deltas."""
-import hashlib,json,shutil,tarfile,subprocess
+import hashlib,json,shutil,tarfile,subprocess,gzip,tempfile
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
 def digest(p):
@@ -94,6 +94,47 @@ def restore():
             tmp.replace(dest)
         finally:
             if tmp.exists():tmp.unlink()
+    # Preserve original gzip archive bytes via a hash-pinned delta of its
+    # decompressed tar plus the exact original deterministic GNU gzip recipe.
+    # A compressor/version that produces differing bytes is rejected.
+    gzip_deltas=doc.get('gzip_archive_restorations',[])
+    if gzip_deltas:
+        if not shutil.which('gzip'):
+            raise RuntimeError('Install GNU gzip (original recipe gzip 1.13 -n -6) for exact archive restoration')
+        with tempfile.TemporaryDirectory(prefix='riscv_gzip_restore_') as cache:
+            cache=Path(cache);bases={}
+            for row in gzip_deltas:
+                src=path(row['source']);patch=path(row['patch']);dest=path(row['destination'])
+                if not src.is_file() or digest(src)!=row['source_sha256']:raise ValueError('Invalid gzip delta source')
+                if not patch.is_file() or digest(patch)!=row['patch_sha256']:raise ValueError('Invalid gzip delta patch')
+                if dest.exists():
+                    if dest.stat().st_size!=row['size_bytes'] or digest(dest)!=row['sha256']:raise ValueError('Conflicting gzip archive')
+                    continue
+                if src not in bases:
+                    base=cache/(row['source_sha256']+'.tar')
+                    with gzip.open(src,'rb') as f,base.open('wb') as g:shutil.copyfileobj(f,g)
+                    if digest(base)!=row['base_tar_sha256']:raise ValueError('Invalid reference tar')
+                    bases[src]=base
+                base=bases[src];raw=cache/'target.tar'
+                if shutil.which('zstd'):
+                    with raw.open('wb') as f:subprocess.run(['zstd','-q','-d','--stdout','--patch-from='+str(base),str(patch)],stdout=f,check=True)
+                else:
+                    try:import zstandard as zstd
+                    except ImportError as e:raise RuntimeError('Install zstd CLI or Python zstandard') from e
+                    dictionary=zstd.ZstdCompressionDict(base.read_bytes(),dict_type=zstd.DICT_TYPE_RAWCONTENT)
+                    with patch.open('rb') as f,raw.open('wb') as g:
+                        with zstd.ZstdDecompressor(dict_data=dictionary).stream_reader(f) as stream:shutil.copyfileobj(stream,g)
+                if raw.stat().st_size!=row['target_tar_size'] or digest(raw)!=row['target_tar_sha256']:raise ValueError('Invalid reconstructed tar')
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                tmp=dest.with_name(dest.name+'.restore_tmp')
+                try:
+                    with tmp.open('wb') as f:subprocess.run(['gzip','-n','-6','-c',str(raw)],stdout=f,check=True)
+                    if tmp.stat().st_size!=row['size_bytes'] or digest(tmp)!=row['sha256']:raise ValueError('GNU gzip recipe does not reproduce exact original bytes')
+                    tmp.replace(dest)
+                finally:
+                    if tmp.exists():tmp.unlink()
+                    if raw.exists():raw.unlink()
+    print(f'PASS {len(gzip_deltas)} exact gzip archive reconstruction(s).')
     print(f'PASS {len(deltas)} reference-dictionary delta restoration(s).')
     print(f'PASS {len(rows)} duplicate evidence paths restored/verified (identical SHA-256).')
     print(f"PASS {len(doc.get('spef_date_replacements',[]))} exact SPEF DATE reconstruction(s).")
