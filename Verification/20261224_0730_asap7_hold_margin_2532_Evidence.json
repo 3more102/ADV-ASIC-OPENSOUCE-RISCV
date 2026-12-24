@@ -1,0 +1,89 @@
+{
+  "accepted": true,
+  "technology": "ASAP7 predictive mixed VT TT, same-route 4 internal VT hold-margin ECO; exact independent reconstruction and RCX; prior DRT0 on unchanged routing; direct supplemental checks native/replay; no fabricated silicon or new detailed route",
+  "peak_mhz": 2532,
+  "setup_ps": 0.118239,
+  "hold_ps": 2.969527,
+  "prior_hold_ps": 0.202088,
+  "hold_margin_multiplier": 14.694227267329085,
+  "tns_ps": 0,
+  "next_fail_mhz": 2533,
+  "next_fail_setup_ps": -0.037692,
+  "prior_native_drt": 0,
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unannotated_unloaded": 97,
+  "partially_unannotated": 0,
+  "constant_outputs": [
+    "mem_addr[0]",
+    "mem_addr[1]"
+  ],
+  "fixed_constraints": {
+    "io_max_ps": 200,
+    "io_min_ps": 80,
+    "clock_uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "placement": {
+    "exact_def_net_pin_location_geometry_except_4_VT": true,
+    "pins": 172,
+    "instances": 8800,
+    "master_changes": {
+      "_08440_": [
+        "XOR2x1_ASAP7_75t_L",
+        "XOR2x1_ASAP7_75t_R"
+      ],
+      "_12461_": [
+        "DFFHQx4_ASAP7_75t_SL",
+        "DFFHQx4_ASAP7_75t_L"
+      ],
+      "_12445_": [
+        "DFFHQx4_ASAP7_75t_SL",
+        "DFFHQx4_ASAP7_75t_L"
+      ],
+      "_12466_": [
+        "DFFHQx4_ASAP7_75t_SL",
+        "DFFHQx4_ASAP7_75t_L"
+      ]
+    }
+  },
+  "native_sha256": {
+    "routed.odb": "c0cb85a976c7fb56b19648c29c226f7454e11972048081f399ccd7903a995959",
+    "routed.def": "36e54ecbb71146a40c94a1439290583678e03ed8e6d3ad3d4550a343a9db78e2",
+    "routed.v": "5486af60c5eb6845f1681e7cdb56b6141bb5148d56475e75686d6671615597b9",
+    "routed.spef": "e77580c753026c488cc3b46904692e53f3104e0d2bf1991a80211ec287cbabea"
+  },
+  "replay_sha256": {
+    "routed.odb": "c0cb85a976c7fb56b19648c29c226f7454e11972048081f399ccd7903a995959",
+    "routed.def": "36e54ecbb71146a40c94a1439290583678e03ed8e6d3ad3d4550a343a9db78e2",
+    "routed.v": "5486af60c5eb6845f1681e7cdb56b6141bb5148d56475e75686d6671615597b9",
+    "routed.spef": "d1eb2571b724ed57bc2bab522e58a4a0ccbcd21d03b12734f7537ae8ab8fb402"
+  },
+  "mapped_values": 50016,
+  "mapped_retirements": 1563,
+  "mapped_cycles": 17628,
+  "replay_mapped_values": 50016,
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "4fb3c1752da06ffe176a10e27a02de1fe36e75e2ecf727eff82e1907489d894a",
+    "lvt_area_um2": 48.5514,
+    "slvt_area_um2": 172.88963999999999,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "critical_max": {
+    "from": "_12435_",
+    "to": "fault",
+    "arrival_ps": 144.826477
+  },
+  "critical_min": {
+    "from": "_12156_",
+    "to": "_12059_"
+  },
+  "base_checkpoint": "ASIC/asap7_leaf_rebalance_2532/routed.odb",
+  "base_sha256": "54b2bae00e11c564fff8ae7e4601b6fd0fc8bc41a169941f96b1606dc1f922d1",
+  "native_dir": "ASIC/asap7_hold_margin_2532",
+  "replay_dir": "Verification/asap7_hold_margin_2532_replay"
+}
