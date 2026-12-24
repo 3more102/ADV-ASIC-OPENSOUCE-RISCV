@@ -1,0 +1,302 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_LVT_FF_nldm_211120.lib.gz line 14814, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9184, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9217, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9250, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9283, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9316, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9349, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 9382, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 10518, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 10551, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 10584, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/models/FF/asap7sc7p5t_SIMPLE_SLVT_FF_nldm_211120.lib.gz line 14814, timing group from output port.
+report_tns [-digits digits] 
+report_checks [-from from_list|-rise_from from_list|-fall_from from_list]
+   [-through through_list|-rise_through through_list|-fall_through through_list]
+   [-to to_list|-rise_to to_list|-fall_to to_list] [-unconstrained]
+   [-path_delay min|min_rise|min_fall|max|max_rise|max_fall|min_max]
+   [-corner corner] [-group_count path_count] [-endpoint_count path_count]
+   [-unique_paths_to_endpoint] [-slack_max slack_max] [-slack_min slack_min]
+   [-sort_by_slack] [-path_group group_name]
+   [-format full|full_clock|full_clock_expanded|short|end|slack_only|summary|json]
+   [-fields capacitance|slew|input_pin|net|src_attr] [-digits digits]
+   [-no_line_splits] [> filename] [>> filename] 
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12156_/Q (DFFHQx4_ASAP7_75t_R)      _12059_/D (DFFHQx4_ASAP7_75t_R)        -9.026627
+_12160_/Q (DFFHQx4_ASAP7_75t_R)      _12055_/D (DFFHQx4_ASAP7_75t_R)        -9.020437
+_11355_/Q (DFFHQx4_ASAP7_75t_R)      _11062_/D (DFFHQx4_ASAP7_75t_R)        -8.514800
+_12157_/Q (DFFHQx4_ASAP7_75t_R)      _12060_/D (DFFHQx4_ASAP7_75t_R)        -8.463813
+_11317_/Q (DFFHQx4_ASAP7_75t_R)      _10999_/D (DFFHQx4_ASAP7_75t_R)        -8.357731
+_12148_/Q (DFFHQx4_ASAP7_75t_R)      _12067_/D (DFFHQx4_ASAP7_75t_R)        -8.300402
+_12122_/Q (DFFHQx4_ASAP7_75t_SL)     _12122_/D (DFFHQx4_ASAP7_75t_SL)       -8.289785
+_12151_/Q (DFFHQx4_ASAP7_75t_R)      _12062_/D (DFFHQx4_ASAP7_75t_R)        -8.229029
+_12105_/Q (DFFHQx4_ASAP7_75t_SL)     _12105_/D (DFFHQx4_ASAP7_75t_SL)       -8.221423
+_12115_/Q (DFFHQx4_ASAP7_75t_SL)     _12115_/D (DFFHQx4_ASAP7_75t_SL)       -8.203715
+_12170_/Q (DFFHQx4_ASAP7_75t_R)      _12049_/D (DFFHQx4_ASAP7_75t_R)        -8.194404
+_12166_/Q (DFFHQx4_ASAP7_75t_R)      _12053_/D (DFFHQx4_ASAP7_75t_R)        -8.170992
+_12150_/Q (DFFHQx4_ASAP7_75t_R)      _12069_/D (DFFHQx4_ASAP7_75t_R)        -8.167578
+_12109_/Q (DFFHQx4_ASAP7_75t_SL)     _12109_/D (DFFHQx4_ASAP7_75t_SL)       -8.158335
+_12153_/Q (DFFHQx4_ASAP7_75t_R)      _12064_/D (DFFHQx4_ASAP7_75t_R)        -8.150910
+_12154_/Q (DFFHQx4_ASAP7_75t_R)      _12065_/D (DFFHQx4_ASAP7_75t_R)        -8.145346
+_12106_/Q (DFFHQx4_ASAP7_75t_SL)     _12106_/D (DFFHQx4_ASAP7_75t_SL)       -8.068504
+_12119_/Q (DFFHQx4_ASAP7_75t_SL)     _12119_/D (DFFHQx4_ASAP7_75t_SL)       -7.993217
+_12104_/Q (DFFHQx4_ASAP7_75t_SL)     _12104_/D (DFFHQx4_ASAP7_75t_SL)       -7.979131
+_11316_/Q (DFFHQx4_ASAP7_75t_R)      _10998_/D (DFFHQx4_ASAP7_75t_R)        -7.935458
+_12102_/Q (DFFHQx4_ASAP7_75t_SL)     _12102_/D (DFFHQx4_ASAP7_75t_SL)       -7.864293
+_12121_/Q (DFFHQx4_ASAP7_75t_SL)     _12121_/D (DFFHQx4_ASAP7_75t_SL)       -7.836551
+_12097_/Q (DFFHQx4_ASAP7_75t_SL)     _12097_/D (DFFHQx4_ASAP7_75t_SL)       -7.828849
+_12165_/Q (DFFHQx4_ASAP7_75t_R)      _12052_/D (DFFHQx4_ASAP7_75t_R)        -7.775253
+_12095_/Q (DFFHQx4_ASAP7_75t_SL)     _12095_/D (DFFHQx4_ASAP7_75t_SL)       -7.675402
+_11389_/Q (DFFHQx4_ASAP7_75t_R)      _11086_/D (DFFHQx4_ASAP7_75t_R)        -7.674778
+_12126_/Q (DFFHQx4_ASAP7_75t_SL)     _12126_/D (DFFHQx4_ASAP7_75t_SL)       -7.663994
+_12149_/Q (DFFHQx4_ASAP7_75t_R)      _12068_/D (DFFHQx4_ASAP7_75t_R)        -7.444253
+_12152_/Q (DFFHQx4_ASAP7_75t_R)      _12063_/D (DFFHQx4_ASAP7_75t_R)        -7.418552
+_12075_/Q (DFFHQx4_ASAP7_75t_R)      _11031_/D (DFFHQx4_ASAP7_75t_R)        -7.414333
+_12099_/Q (DFFHQx4_ASAP7_75t_SL)     _12099_/D (DFFHQx4_ASAP7_75t_SL)       -7.316203
+_11404_/Q (DFFHQx4_ASAP7_75t_R)      _11098_/D (DFFHQx4_ASAP7_75t_R)        -7.289613
+_12052_/Q (DFFHQx4_ASAP7_75t_R)      _11029_/D (DFFHQx4_ASAP7_75t_R)        -7.255488
+_11299_/Q (DFFHQx4_ASAP7_75t_R)      _10984_/D (DFFHQx4_ASAP7_75t_R)        -7.171485
+_11354_/Q (DFFHQx4_ASAP7_75t_R)      _11061_/D (DFFHQx4_ASAP7_75t_R)        -6.916842
+_12058_/Q (DFFHQx4_ASAP7_75t_R)      _11019_/D (DFFHQx4_ASAP7_75t_R)        -6.879886
+_11360_/Q (DFFHQx4_ASAP7_75t_R)      _11066_/D (DFFHQx4_ASAP7_75t_R)        -6.819267
+_12045_/Q (DFFHQx4_ASAP7_75t_R)      _11038_/D (DFFHQx4_ASAP7_75t_R)        -6.682224
+_11614_/Q (DFFHQx4_ASAP7_75t_R)      _11386_/D (DFFHQx4_ASAP7_75t_R)        -6.679476
+_12566_/Q (DFFHQx4_ASAP7_75t_R)      _11294_/D (DFFHQx4_ASAP7_75t_R)        -6.573409
+_11626_/Q (DFFHQx4_ASAP7_75t_R)      _11401_/D (DFFHQx4_ASAP7_75t_R)        -6.563292
+_11304_/Q (DFFHQx4_ASAP7_75t_R)      _10988_/D (DFFHQx4_ASAP7_75t_R)        -6.445344
+_12049_/Q (DFFHQx4_ASAP7_75t_R)      _11034_/D (DFFHQx4_ASAP7_75t_R)        -6.347880
+_12158_/Q (DFFHQx4_ASAP7_75t_R)      _12061_/D (DFFHQx4_ASAP7_75t_R)        -6.216375
+_11297_/Q (DFFHQx4_ASAP7_75t_R)      _10983_/D (DFFHQx4_ASAP7_75t_R)        -6.131956
+_12123_/Q (DFFHQx4_ASAP7_75t_SL)     _12123_/D (DFFHQx4_ASAP7_75t_SL)       -6.114942
+_11374_/Q (DFFHQx4_ASAP7_75t_R)      _11074_/D (DFFHQx4_ASAP7_75t_R)        -6.039780
+_11334_/Q (DFFHQx4_ASAP7_75t_R)      _11045_/D (DFFHQx4_ASAP7_75t_R)        -6.015771
+_11394_/Q (DFFHQx4_ASAP7_75t_R)      _11090_/D (DFFHQx4_ASAP7_75t_R)        -5.978079
+_11372_/Q (DFFHQx4_ASAP7_75t_R)      _11072_/D (DFFHQx4_ASAP7_75t_R)        -5.930062
+_11384_/Q (DFFHQx4_ASAP7_75t_R)      _11082_/D (DFFHQx4_ASAP7_75t_R)        -5.922693
+_11345_/Q (DFFHQx4_ASAP7_75t_R)      _11054_/D (DFFHQx4_ASAP7_75t_R)        -5.921347
+_11403_/Q (DFFHQx4_ASAP7_75t_R)      _11097_/D (DFFHQx4_ASAP7_75t_R)        -5.879672
+_11630_/Q (DFFHQx4_ASAP7_75t_R)      _11406_/D (DFFHQx4_ASAP7_75t_R)        -5.869694
+_12171_/Q (DFFHQx4_ASAP7_75t_R)      _11362_/D (DFFHQx4_ASAP7_75t_R)        -5.839162
+_11356_/Q (DFFHQx4_ASAP7_75t_R)      _12082_/D (DFFHQx4_ASAP7_75t_R)        -5.796044
+_11365_/Q (DFFHQx4_ASAP7_75t_R)      _11070_/D (DFFHQx4_ASAP7_75t_R)        -5.750359
+_12144_/Q (DFFHQx4_ASAP7_75t_R)      _11328_/D (DFFHQx4_ASAP7_75t_R)        -5.688005
+_12065_/Q (DFFHQx4_ASAP7_75t_R)      _11018_/D (DFFHQx4_ASAP7_75t_R)        -5.609735
+_11302_/Q (DFFHQx4_ASAP7_75t_R)      _10987_/D (DFFHQx4_ASAP7_75t_R)        -5.597078
+_11340_/Q (DFFHQx4_ASAP7_75t_R)      _11050_/D (DFFHQx4_ASAP7_75t_R)        -5.305339
+_11399_/Q (DFFHQx4_ASAP7_75t_R)      _11094_/D (DFFHQx4_ASAP7_75t_R)        -5.244804
+_11339_/Q (DFFHQx4_ASAP7_75t_R)      _11049_/D (DFFHQx4_ASAP7_75t_R)        -5.082421
+_12057_/Q (DFFHQx4_ASAP7_75t_R)      _11026_/D (DFFHQx4_ASAP7_75t_R)        -4.994894
+_12048_/Q (DFFHQx4_ASAP7_75t_R)      _11033_/D (DFFHQx4_ASAP7_75t_R)        -4.685030
+_11373_/Q (DFFHQx4_ASAP7_75t_R)      _11073_/D (DFFHQx4_ASAP7_75t_R)        -4.637166
+_11409_/Q (DFFHQx4_ASAP7_75t_R)      _11102_/D (DFFHQx4_ASAP7_75t_R)        -4.603456
+_10976_/Q (DFFHQx4_ASAP7_75t_R)      _11474_/D (DFFHQx4_ASAP7_75t_R)        -4.574258
+_11243_/Q (DFFHQx4_ASAP7_75t_R)      _12075_/D (DFFHQx4_ASAP7_75t_R)        -4.501926
+_11296_/Q (DFFHQx4_ASAP7_75t_R)      _10982_/D (DFFHQx4_ASAP7_75t_R)        -4.501816
+_11379_/Q (DFFHQx4_ASAP7_75t_R)      _11078_/D (DFFHQx4_ASAP7_75t_R)        -4.453410
+_12068_/Q (DFFHQx4_ASAP7_75t_R)      _11013_/D (DFFHQx4_ASAP7_75t_R)        -4.429651
+_11393_/Q (DFFHQx4_ASAP7_75t_R)      _11089_/D (DFFHQx4_ASAP7_75t_R)        -4.395817
+_11244_/Q (DFFHQx4_ASAP7_75t_R)      _12076_/D (DFFHQx4_ASAP7_75t_R)        -4.387893
+_12064_/Q (DFFHQx4_ASAP7_75t_R)      _11017_/D (DFFHQx4_ASAP7_75t_R)        -4.336850
+_12082_/Q (DFFHQx4_ASAP7_75t_R)      _11063_/D (DFFHQx4_ASAP7_75t_R)        -4.305833
+_11174_/Q (DFFHQx4_ASAP7_75t_R)      _11079_/D (DFFHQx4_ASAP7_75t_R)        -4.236250
+_12044_/Q (DFFHQx4_ASAP7_75t_R)      _11037_/D (DFFHQx4_ASAP7_75t_R)        -4.187650
+_12073_/Q (DFFHQx4_ASAP7_75t_R)      _11023_/D (DFFHQx4_ASAP7_75t_R)        -4.160519
+_12087_/Q (DFFHQx4_ASAP7_75t_R)      _10992_/D (DFFHQx4_ASAP7_75t_R)        -4.157536
+_11056_/Q (DFFHQx4_ASAP7_75t_R)      _11459_/D (DFFHQx4_ASAP7_75t_R)        -4.110518
+_11408_/Q (DFFHQx4_ASAP7_75t_R)      _11101_/D (DFFHQx4_ASAP7_75t_R)        -4.085662
+_12137_/Q (DFFHQx4_ASAP7_75t_R)      _12139_/D (DFFHQx4_ASAP7_75t_R)        -4.066816
+_11344_/Q (DFFHQx4_ASAP7_75t_R)      _11053_/D (DFFHQx4_ASAP7_75t_R)        -4.042197
+_10987_/Q (DFFHQx4_ASAP7_75t_R)      _11484_/D (DFFHQx4_ASAP7_75t_R)        -3.974335
+_11398_/Q (DFFHQx4_ASAP7_75t_R)      _11093_/D (DFFHQx4_ASAP7_75t_R)        -3.965550
+_11179_/Q (DFFHQx4_ASAP7_75t_R)      _11099_/D (DFFHQx4_ASAP7_75t_R)        -3.961248
+_10998_/Q (DFFHQx4_ASAP7_75t_R)      _11495_/D (DFFHQx4_ASAP7_75t_R)        -3.951631
+_11401_/Q (DFFHQx4_ASAP7_75t_R)      _11095_/D (DFFHQx4_ASAP7_75t_R)        -3.897535
+_11301_/Q (DFFHQx4_ASAP7_75t_R)      _10986_/D (DFFHQx4_ASAP7_75t_R)        -3.842718
+_11383_/Q (DFFHQx4_ASAP7_75t_R)      _11081_/D (DFFHQx4_ASAP7_75t_R)        -3.795089
+_10979_/Q (DFFHQx4_ASAP7_75t_R)      _11476_/D (DFFHQx4_ASAP7_75t_R)        -3.760686
+reset (input)                        _11939_/D (DFFHQx4_ASAP7_75t_SL)       -3.730946
+_11350_/Q (DFFHQx4_ASAP7_75t_R)      _11058_/D (DFFHQx4_ASAP7_75t_R)        -3.694350
+_11172_/Q (DFFHQx4_ASAP7_75t_R)      _11071_/D (DFFHQx4_ASAP7_75t_R)        -3.685496
+_12060_/Q (DFFHQx4_ASAP7_75t_R)      _11021_/D (DFFHQx4_ASAP7_75t_R)        -3.679515
+_11307_/Q (DFFHQx4_ASAP7_75t_R)      _10991_/D (DFFHQx4_ASAP7_75t_R)        -3.670050
+_11267_/Q (DFFHQx4_ASAP7_75t_R)      _11171_/D (DFFHQx4_ASAP7_75t_R)        -3.669842
+_12084_/Q (DFFHQx4_ASAP7_75t_R)      _10980_/D (DFFHQx4_ASAP7_75t_R)        -3.648568
+_11311_/Q (DFFHQx4_ASAP7_75t_R)      _10994_/D (DFFHQx4_ASAP7_75t_R)        -3.644432
+_11618_/Q (DFFHQx4_ASAP7_75t_R)      _11391_/D (DFFHQx4_ASAP7_75t_R)        -3.602521
+_11364_/Q (DFFHQx4_ASAP7_75t_R)      _11069_/D (DFFHQx4_ASAP7_75t_R)        -3.585160
+_11369_/Q (DFFHQx4_ASAP7_75t_R)      _11010_/D (DFFHQx4_ASAP7_75t_R)        -3.461245
+_12079_/Q (DFFHQx4_ASAP7_75t_R)      _11051_/D (DFFHQx4_ASAP7_75t_R)        -3.456957
+_11349_/Q (DFFHQx4_ASAP7_75t_R)      _11057_/D (DFFHQx4_ASAP7_75t_R)        -3.438056
+_12078_/Q (DFFHQx4_ASAP7_75t_R)      _11047_/D (DFFHQx4_ASAP7_75t_R)        -3.430131
+_10986_/Q (DFFHQx4_ASAP7_75t_R)      _11483_/D (DFFHQx4_ASAP7_75t_R)        -3.377964
+_11391_/Q (DFFHQx4_ASAP7_75t_R)      _11087_/D (DFFHQx4_ASAP7_75t_R)        -3.369832
+_12056_/Q (DFFHQx4_ASAP7_75t_R)      _11025_/D (DFFHQx4_ASAP7_75t_R)        -3.368847
+_12062_/Q (DFFHQx4_ASAP7_75t_R)      _11015_/D (DFFHQx4_ASAP7_75t_R)        -3.352457
+_11306_/Q (DFFHQx4_ASAP7_75t_R)      _10990_/D (DFFHQx4_ASAP7_75t_R)        -3.339884
+_12070_/Q (DFFHQx4_ASAP7_75t_R)      _11011_/D (DFFHQx4_ASAP7_75t_R)        -3.319595
+_12088_/Q (DFFHQx4_ASAP7_75t_R)      _10996_/D (DFFHQx4_ASAP7_75t_R)        -3.299708
+_12042_/Q (DFFHQx4_ASAP7_75t_R)      _11035_/D (DFFHQx4_ASAP7_75t_R)        -3.267914
+_11177_/Q (DFFHQx4_ASAP7_75t_R)      _11091_/D (DFFHQx4_ASAP7_75t_R)        -3.261849
+_11321_/Q (DFFHQx4_ASAP7_75t_R)      _11002_/D (DFFHQx4_ASAP7_75t_R)        -3.252246
+_11359_/Q (DFFHQx4_ASAP7_75t_R)      _11065_/D (DFFHQx4_ASAP7_75t_R)        -3.238770
+_11388_/Q (DFFHQx4_ASAP7_75t_R)      _11085_/D (DFFHQx4_ASAP7_75t_R)        -3.227751
+_11145_/Q (DFFHQx4_ASAP7_75t_R)      _11113_/D (DFFHQx4_ASAP7_75t_R)        -3.117923
+_11622_/Q (DFFHQx4_ASAP7_75t_R)      _11396_/D (DFFHQx4_ASAP7_75t_R)        -3.102643
+_11378_/Q (DFFHQx4_ASAP7_75t_R)      _11077_/D (DFFHQx4_ASAP7_75t_R)        -3.057263
+_11362_/Q (DFFHQx4_ASAP7_75t_R)      _11067_/D (DFFHQx4_ASAP7_75t_R)        -3.028952
+_11156_/Q (DFFHQx4_ASAP7_75t_R)      _11108_/D (DFFHQx4_ASAP7_75t_R)        -2.965364
+_12077_/Q (DFFHQx4_ASAP7_75t_R)      _11043_/D (DFFHQx4_ASAP7_75t_R)        -2.942299
+_12090_/Q (DFFHQx4_ASAP7_75t_R)      _11004_/D (DFFHQx4_ASAP7_75t_R)        -2.842629
+_11162_/Q (DFFHQx4_ASAP7_75t_R)      _11114_/D (DFFHQx4_ASAP7_75t_R)        -2.812264
+_11153_/Q (DFFHQx4_ASAP7_75t_R)      _11105_/D (DFFHQx4_ASAP7_75t_R)        -2.738018
+_11247_/Q (DFFHQx4_ASAP7_75t_R)      _11174_/D (DFFHQx4_ASAP7_75t_R)        -2.680273
+_11173_/Q (DFFHQx4_ASAP7_75t_R)      _11075_/D (DFFHQx4_ASAP7_75t_R)        -2.680231
+_11022_/Q (DFFHQx4_ASAP7_75t_R)      _11457_/D (DFFHQx4_ASAP7_75t_R)        -2.592399
+_11610_/Q (DFFHQx4_ASAP7_75t_R)      _11381_/D (DFFHQx4_ASAP7_75t_R)        -2.552653
+_12159_/Q (DFFHQx4_ASAP7_75t_R)      _11347_/D (DFFHQx4_ASAP7_75t_R)        -2.506120
+_12570_/Q (DFFHQx4_ASAP7_75t_R)      _11299_/D (DFFHQx4_ASAP7_75t_R)        -2.498654
+_11243_/Q (DFFHQx4_ASAP7_75t_R)      _12074_/D (DFFHQx4_ASAP7_75t_R)        -2.494560
+_12081_/Q (DFFHQx4_ASAP7_75t_R)      _11059_/D (DFFHQx4_ASAP7_75t_R)        -2.475214
+_12050_/Q (DFFHQx4_ASAP7_75t_R)      _11027_/D (DFFHQx4_ASAP7_75t_R)        -2.431194
+_12101_/Q (DFFHQx4_ASAP7_75t_SL)     _12101_/D (DFFHQx4_ASAP7_75t_SL)       -2.417996
+_13395_/Q (DFFHQx4_ASAP7_75t_SL)     _13395_/D (DFFHQx4_ASAP7_75t_SL)       -2.411515
+_11005_/Q (DFFHQx4_ASAP7_75t_R)      _11502_/D (DFFHQx4_ASAP7_75t_R)        -2.404174
+_12108_/Q (DFFHQx4_ASAP7_75t_SL)     _12108_/D (DFFHQx4_ASAP7_75t_SL)       -2.391837
+_11152_/Q (DFFHQx4_ASAP7_75t_R)      _11104_/D (DFFHQx4_ASAP7_75t_R)        -2.344388
+_11004_/Q (DFFHQx4_ASAP7_75t_R)      _11501_/D (DFFHQx4_ASAP7_75t_R)        -2.342002
+_12113_/Q (DFFHQx4_ASAP7_75t_SL)     _12113_/D (DFFHQx4_ASAP7_75t_SL)       -2.320130
+_12114_/Q (DFFHQx4_ASAP7_75t_SL)     _12114_/D (DFFHQx4_ASAP7_75t_SL)       -2.320130
+_11175_/Q (DFFHQx4_ASAP7_75t_R)      _11083_/D (DFFHQx4_ASAP7_75t_R)        -2.276832
+_12096_/Q (DFFHQx4_ASAP7_75t_SL)     _12096_/D (DFFHQx4_ASAP7_75t_SL)       -2.268116
+_11312_/Q (DFFHQx4_ASAP7_75t_R)      _10995_/D (DFFHQx4_ASAP7_75t_R)        -2.233519
+_11318_/Q (DFFHQx4_ASAP7_75t_R)      _12089_/D (DFFHQx4_ASAP7_75t_R)        -2.153763
+_12167_/Q (DFFHQx4_ASAP7_75t_R)      _12046_/D (DFFHQx4_ASAP7_75t_R)        -2.149891
+_10978_/Q (DFFHQx4_ASAP7_75t_R)      _11475_/D (DFFHQx4_ASAP7_75t_R)        -2.137290
+_12100_/Q (DFFHQx4_ASAP7_75t_SL)     _12100_/D (DFFHQx4_ASAP7_75t_SL)       -2.094297
+_12112_/Q (DFFHQx4_ASAP7_75t_SL)     _12112_/D (DFFHQx4_ASAP7_75t_SL)       -2.063447
+_12124_/Q (DFFHQx4_ASAP7_75t_SL)     _12124_/D (DFFHQx4_ASAP7_75t_SL)       -2.042519
+_11145_/Q (DFFHQx4_ASAP7_75t_R)      _11129_/D (DFFHQx4_ASAP7_75t_R)        -2.032430
+_13388_/Q (DFFHQx4_ASAP7_75t_SL)     _13388_/D (DFFHQx4_ASAP7_75t_SL)       -2.022119
+_11602_/Q (DFFHQx4_ASAP7_75t_R)      _11371_/D (DFFHQx4_ASAP7_75t_R)        -2.014305
+_11338_/Q (DFFHQx4_ASAP7_75t_R)      _11048_/D (DFFHQx4_ASAP7_75t_R)        -1.961972
+_11366_/Q (DFFHQx4_ASAP7_75t_R)      _11039_/D (DFFHQx4_ASAP7_75t_R)        -1.951439
+_12117_/Q (DFFHQx4_ASAP7_75t_SL)     _12117_/D (DFFHQx4_ASAP7_75t_SL)       -1.924960
+_11963_/Q (DFFHQx4_ASAP7_75t_R)      _11352_/D (DFFHQx4_ASAP7_75t_R)        -1.890876
+_13386_/Q (DFFHQx4_ASAP7_75t_SL)     _13386_/D (DFFHQx4_ASAP7_75t_SL)       -1.863357
+reset (input)                        _12128_/D (DFFHQx4_ASAP7_75t_SL)       -1.831271
+_11293_/Q (DFFHQx4_ASAP7_75t_R)      _12084_/D (DFFHQx4_ASAP7_75t_R)        -1.829203
+_12110_/Q (DFFHQx4_ASAP7_75t_SL)     _12110_/D (DFFHQx4_ASAP7_75t_SL)       -1.810302
+_12103_/Q (DFFHQx4_ASAP7_75t_SL)     _12103_/D (DFFHQx4_ASAP7_75t_SL)       -1.770764
+_12107_/Q (DFFHQx4_ASAP7_75t_SL)     _12107_/D (DFFHQx4_ASAP7_75t_SL)       -1.757969
+_11157_/Q (DFFHQx4_ASAP7_75t_R)      _11109_/D (DFFHQx4_ASAP7_75t_R)        -1.737832
+_12080_/Q (DFFHQx4_ASAP7_75t_R)      _11055_/D (DFFHQx4_ASAP7_75t_R)        -1.697614
+_13385_/Q (DFFHQx4_ASAP7_75t_SL)     _13385_/D (DFFHQx4_ASAP7_75t_SL)       -1.610101
+_13390_/Q (DFFHQx4_ASAP7_75t_SL)     _13390_/D (DFFHQx4_ASAP7_75t_SL)       -1.603662
+_13384_/Q (DFFHQx4_ASAP7_75t_SL)     _13384_/D (DFFHQx4_ASAP7_75t_SL)       -1.555936
+_12118_/Q (DFFHQx4_ASAP7_75t_SL)     _12118_/D (DFFHQx4_ASAP7_75t_SL)       -1.513775
+_11300_/Q (DFFHQx4_ASAP7_75t_R)      _10985_/D (DFFHQx4_ASAP7_75t_R)        -1.494083
+_13392_/Q (DFFHQx4_ASAP7_75t_SL)     _13392_/D (DFFHQx4_ASAP7_75t_SL)       -1.473655
+_11341_/Q (DFFHQx4_ASAP7_75t_R)      _12079_/D (DFFHQx4_ASAP7_75t_R)        -1.437836
+_12092_/Q (DFFHQx4_ASAP7_75t_SL)     _12092_/D (DFFHQx4_ASAP7_75t_SL)       -1.416339
+_13387_/Q (DFFHQx4_ASAP7_75t_SL)     _13387_/D (DFFHQx4_ASAP7_75t_SL)       -1.414271
+_13408_/Q (DFFHQx4_ASAP7_75t_SL)     _13408_/D (DFFHQx4_ASAP7_75t_SL)       -1.411968
+_12094_/Q (DFFHQx4_ASAP7_75t_SL)     _12094_/D (DFFHQx4_ASAP7_75t_SL)       -1.409733
+_12098_/Q (DFFHQx4_ASAP7_75t_SL)     _12098_/D (DFFHQx4_ASAP7_75t_SL)       -1.356915
+_11303_/Q (DFFHQx4_ASAP7_75t_R)      _12086_/D (DFFHQx4_ASAP7_75t_R)        -1.356221
+_13402_/Q (DFFHQx4_ASAP7_75t_SL)     _13402_/D (DFFHQx4_ASAP7_75t_SL)       -1.332920
+_13406_/Q (DFFHQx4_ASAP7_75t_SL)     _13406_/D (DFFHQx4_ASAP7_75t_SL)       -1.318640
+_13404_/Q (DFFHQx4_ASAP7_75t_SL)     _13404_/D (DFFHQx4_ASAP7_75t_SL)       -1.312894
+_12063_/Q (DFFHQx4_ASAP7_75t_R)      _11016_/D (DFFHQx4_ASAP7_75t_R)        -1.259687
+_13397_/Q (DFFHQx4_ASAP7_75t_SL)     _13397_/D (DFFHQx4_ASAP7_75t_SL)       -1.235567
+_13409_/Q (DFFHQx4_ASAP7_75t_SL)     _13409_/D (DFFHQx4_ASAP7_75t_SL)       -1.229364
+_11405_/Q (DFFHQx4_ASAP7_75t_R)      _11179_/D (DFFHQx4_ASAP7_75t_R)        -1.226311
+_13382_/Q (DFFHQx4_ASAP7_75t_SL)     _13382_/D (DFFHQx4_ASAP7_75t_SL)       -1.221648
+_13396_/Q (DFFHQx4_ASAP7_75t_SL)     _13396_/D (DFFHQx4_ASAP7_75t_SL)       -1.212821
+_13403_/Q (DFFHQx4_ASAP7_75t_SL)     _13403_/D (DFFHQx4_ASAP7_75t_SL)       -1.211725
+_11348_/Q (DFFHQx4_ASAP7_75t_R)      _11056_/D (DFFHQx4_ASAP7_75t_R)        -1.180694
+_11059_/Q (DFFHQx4_ASAP7_75t_R)      _11462_/D (DFFHQx4_ASAP7_75t_R)        -1.174103
+_11363_/Q (DFFHQx4_ASAP7_75t_R)      _11068_/D (DFFHQx4_ASAP7_75t_R)        -1.164041
+_12158_/Q (DFFHQx4_ASAP7_75t_R)      _11345_/D (DFFHQx4_ASAP7_75t_R)        -1.159878
+_12120_/Q (DFFHQx4_ASAP7_75t_SL)     _12120_/D (DFFHQx4_ASAP7_75t_SL)       -1.157241
+_13383_/Q (DFFHQx4_ASAP7_75t_SL)     _13383_/D (DFFHQx4_ASAP7_75t_SL)       -1.133330
+_12125_/Q (DFFHQx4_ASAP7_75t_SL)     _12125_/D (DFFHQx4_ASAP7_75t_SL)       -1.128292
+_12091_/Q (DFFHQx4_ASAP7_75t_SL)     _12091_/D (DFFHQx4_ASAP7_75t_SL)       -1.125877
+_12093_/Q (DFFHQx4_ASAP7_75t_SL)     _12093_/D (DFFHQx4_ASAP7_75t_SL)       -1.111999
+_13410_/Q (DFFHQx4_ASAP7_75t_SL)     _13410_/D (DFFHQx4_ASAP7_75t_SL)       -1.102146
+_11149_/Q (DFFHQx4_ASAP7_75t_R)      _11117_/D (DFFHQx4_ASAP7_75t_R)        -1.100703
+_13401_/Q (DFFHQx4_ASAP7_75t_SL)     _13401_/D (DFFHQx4_ASAP7_75t_SL)       -1.085465
+_11322_/Q (DFFHQx4_ASAP7_75t_R)      _11003_/D (DFFHQx4_ASAP7_75t_R)        -1.076889
+_11315_/Q (DFFHQx4_ASAP7_75t_R)      _10997_/D (DFFHQx4_ASAP7_75t_R)        -1.065481
+_13400_/Q (DFFHQx4_ASAP7_75t_SL)     _13400_/D (DFFHQx4_ASAP7_75t_SL)       -1.052727
+_12116_/Q (DFFHQx4_ASAP7_75t_SL)     _12116_/D (DFFHQx4_ASAP7_75t_SL)       -1.042014
+_13389_/Q (DFFHQx4_ASAP7_75t_SL)     _13389_/D (DFFHQx4_ASAP7_75t_SL)       -1.033090
+_12111_/Q (DFFHQx4_ASAP7_75t_SL)     _12111_/D (DFFHQx4_ASAP7_75t_SL)       -1.032702
+_11291_/Q (DFFHQx4_ASAP7_75t_R)      _10978_/D (DFFHQx4_ASAP7_75t_R)        -1.026582
+_11358_/Q (DFFHQx4_ASAP7_75t_R)      _11064_/D (DFFHQx4_ASAP7_75t_R)        -1.026276
+_13399_/Q (DFFHQx4_ASAP7_75t_SL)     _13399_/D (DFFHQx4_ASAP7_75t_SL)       -1.019435
+_13381_/Q (DFFHQx4_ASAP7_75t_SL)     _13381_/D (DFFHQx4_ASAP7_75t_SL)       -1.007111
+_11510_/Q (DFFHQx4_ASAP7_75t_R)      _11277_/D (DFFHQx4_ASAP7_75t_R)        -0.997633
+_13407_/Q (DFFHQx4_ASAP7_75t_SL)     _13407_/D (DFFHQx4_ASAP7_75t_SL)       -0.996161
+_11402_/Q (DFFHQx4_ASAP7_75t_R)      _11096_/D (DFFHQx4_ASAP7_75t_R)        -0.989514
+_11331_/Q (DFFHQx4_ASAP7_75t_R)      _12077_/D (DFFHQx4_ASAP7_75t_R)        -0.938041
+_13398_/Q (DFFHQx4_ASAP7_75t_SL)     _13398_/D (DFFHQx4_ASAP7_75t_SL)       -0.919764
+_13391_/Q (DFFHQx4_ASAP7_75t_SL)     _13391_/D (DFFHQx4_ASAP7_75t_SL)       -0.898739
+_13394_/Q (DFFHQx4_ASAP7_75t_SL)     _13394_/D (DFFHQx4_ASAP7_75t_SL)       -0.862740
+_12007_/Q (DFFHQx4_ASAP7_75t_SL)     _13373_/D (DFFHQx4_ASAP7_75t_SL)       -0.797140
+_12168_/Q (DFFHQx4_ASAP7_75t_R)      _12047_/D (DFFHQx4_ASAP7_75t_R)        -0.775019
+_11330_/Q (DFFHQx4_ASAP7_75t_R)      _11042_/D (DFFHQx4_ASAP7_75t_R)        -0.760586
+_13405_/Q (DFFHQx4_ASAP7_75t_SL)     _13405_/D (DFFHQx4_ASAP7_75t_SL)       -0.751260
+_12003_/Q (DFFHQx4_ASAP7_75t_SL)     _13369_/D (DFFHQx4_ASAP7_75t_SL)       -0.731318
+_12141_/Q (DFFHQx4_ASAP7_75t_R)      _12130_/D (DFFHQx4_ASAP7_75t_R)        -0.724129
+_12004_/Q (DFFHQx4_ASAP7_75t_SL)     _13370_/D (DFFHQx4_ASAP7_75t_SL)       -0.701300
+_10981_/Q (DFFHQx4_ASAP7_75t_R)      _11478_/D (DFFHQx4_ASAP7_75t_R)        -0.631370
+instr[19] (input)                    _12455_/D (DFFHQx4_ASAP7_75t_SL)       -0.619005
+_13393_/Q (DFFHQx4_ASAP7_75t_SL)     _13393_/D (DFFHQx4_ASAP7_75t_SL)       -0.600076
+_11395_/Q (DFFHQx4_ASAP7_75t_R)      _11177_/D (DFFHQx4_ASAP7_75t_R)        -0.597813
+_11329_/Q (DFFHQx4_ASAP7_75t_R)      _11041_/D (DFFHQx4_ASAP7_75t_R)        -0.554071
+_12006_/Q (DFFHQx4_ASAP7_75t_SL)     _13372_/D (DFFHQx4_ASAP7_75t_SL)       -0.544564
+_11988_/Q (DFFHQx4_ASAP7_75t_SL)     _13353_/D (DFFHQx4_ASAP7_75t_SL)       -0.503722
+_11368_/Q (DFFHQx4_ASAP7_75t_R)      _11009_/D (DFFHQx4_ASAP7_75t_R)        -0.472553
+_12047_/Q (DFFHQx4_ASAP7_75t_R)      _11032_/D (DFFHQx4_ASAP7_75t_R)        -0.393352
+_12145_/Q (DFFHQx4_ASAP7_75t_R)      _11369_/D (DFFHQx4_ASAP7_75t_R)        -0.367956
+_11160_/Q (DFFHQx4_ASAP7_75t_R)      _11112_/D (DFFHQx4_ASAP7_75t_R)        -0.349956
+_11328_/Q (DFFHQx4_ASAP7_75t_R)      _11040_/D (DFFHQx4_ASAP7_75t_R)        -0.345446
+_12147_/Q (DFFHQx4_ASAP7_75t_R)      _11332_/D (DFFHQx4_ASAP7_75t_R)        -0.345404
+_11951_/Q (DFFHQx4_ASAP7_75t_R)      _11337_/D (DFFHQx4_ASAP7_75t_R)        -0.338674
+_12067_/Q (DFFHQx4_ASAP7_75t_R)      _11012_/D (DFFHQx4_ASAP7_75t_R)        -0.321673
+_11407_/Q (DFFHQx4_ASAP7_75t_R)      _11100_/D (DFFHQx4_ASAP7_75t_R)        -0.225792
+_11987_/Q (DFFHQx4_ASAP7_75t_SL)     _13352_/D (DFFHQx4_ASAP7_75t_SL)       -0.178829
+_12136_/Q (DFFHQx4_ASAP7_75t_R)      _12132_/D (DFFHQx4_ASAP7_75t_R)        -0.178496
+_11382_/Q (DFFHQx4_ASAP7_75t_R)      _11080_/D (DFFHQx4_ASAP7_75t_R)        -0.167463
+_11333_/Q (DFFHQx4_ASAP7_75t_R)      _11044_/D (DFFHQx4_ASAP7_75t_R)        -0.143330
+_11377_/Q (DFFHQx4_ASAP7_75t_R)      _11076_/D (DFFHQx4_ASAP7_75t_R)        -0.131117
+_12059_/Q (DFFHQx4_ASAP7_75t_R)      _11020_/D (DFFHQx4_ASAP7_75t_R)        -0.082323
+_11392_/Q (DFFHQx4_ASAP7_75t_R)      _11088_/D (DFFHQx4_ASAP7_75t_R)        -0.062630
+_11119_/Q (DFFHQx4_ASAP7_75t_R)      _11922_/D (DFFHQx4_ASAP7_75t_R)        -0.050626
+_11893_/Q (DFFHQx4_ASAP7_75t_SL)     _11413_/D (DFFHQx4_ASAP7_75t_SL)       -0.040065
+_11367_/Q (DFFHQx4_ASAP7_75t_R)      _11008_/D (DFFHQx4_ASAP7_75t_R)        -0.037345
+

@@ -1,0 +1,289 @@
+{
+  "scope": "Fresh targeted 12-data-buffer hold companion retaining TT/SS peak; separate prior route has higher artificial stress boundary. Exact independent native replay. Not full MCMM/LVS/PDN or fabricated silicon; FF hold remains open.",
+  "native_DRT": 0,
+  "supplemental_DRC": 0,
+  "nominal_mhz": 2538,
+  "ss_mhz": 2281,
+  "artificial_stress_mhz": 2519,
+  "timing_points": {
+    "TT": {
+      "2537": [
+        0.219061,
+        4.686821,
+        0.0
+      ],
+      "2538": [
+        0.063741,
+        4.686821,
+        0.0
+      ],
+      "2539": [
+        -0.091441,
+        4.686821,
+        -0.191125
+      ]
+    },
+    "SS": {
+      "2280": [
+        0.226333,
+        11.499482,
+        0.0
+      ],
+      "2281": [
+        0.034042,
+        11.499482,
+        0.0
+      ],
+      "2282": [
+        -0.158054,
+        11.499482,
+        -0.158054
+      ]
+    },
+    "FF": {
+      "2276": [
+        67.857834,
+        -9.026627,
+        0.0
+      ],
+      "2277": [
+        67.664871,
+        -9.026627,
+        0.0
+      ],
+      "2280": [
+        67.087006,
+        -9.026627,
+        0.0
+      ],
+      "2285": [
+        66.127274,
+        -9.026627,
+        0.0
+      ],
+      "2290": [
+        65.17173,
+        -9.026627,
+        0.0
+      ],
+      "2300": [
+        63.273109,
+        -9.026627,
+        0.0
+      ]
+    },
+    "stress": {
+      "2520": [
+        -0.000833,
+        1.367795,
+        0.0
+      ],
+      "2521": [
+        -0.158262,
+        1.367795,
+        -0.413183
+      ],
+      "2522": [
+        -0.315525,
+        1.367795,
+        -1.277298
+      ]
+    },
+    "hold": {
+      "negative_endpoints": 253,
+      "worst_ps": -9.026627,
+      "sum_rounded_endpoint_slack_ps": -851.875703
+    },
+    "DRT_bytes": 0,
+    "stress_boundary": {
+      "2518": [
+        0.31436,
+        1.367795,
+        0.0
+      ],
+      "2519": [
+        0.15668,
+        1.367795,
+        0.0
+      ],
+      "2520": [
+        -0.000833,
+        1.367795,
+        0.0
+      ]
+    }
+  },
+  "ff_hold": {
+    "negative_endpoints": 253,
+    "worst_ps": -9.026627,
+    "sum_rounded_endpoint_slack_ps": -851.875703
+  },
+  "ff_hold_closed": false,
+  "structure_contract": {
+    "base_instances": 8793,
+    "new_instances": 8805,
+    "pin_section_exact": true,
+    "exact_collapsed_connectivity": true,
+    "inserted": [
+      {
+        "buffer": "hold_local_d1",
+        "endpoint": "_11007_",
+        "old_net": "_04909_[3]",
+        "new_net": "hold_local_d1_net"
+      },
+      {
+        "buffer": "hold_local_d2",
+        "endpoint": "_11499_",
+        "old_net": "address_calc[26]",
+        "new_net": "hold_local_d2_net"
+      },
+      {
+        "buffer": "hold_local_d3",
+        "endpoint": "_11342_",
+        "old_net": "_04997_[0]",
+        "new_net": "hold_local_d3_net"
+      },
+      {
+        "buffer": "hold_local_d4",
+        "endpoint": "_11492_",
+        "old_net": "address_calc[19]",
+        "new_net": "hold_local_d4_net"
+      },
+      {
+        "buffer": "hold_local_d5",
+        "endpoint": "_11498_",
+        "old_net": "address_calc[25]",
+        "new_net": "hold_local_d5_net"
+      },
+      {
+        "buffer": "hold_local_d6",
+        "endpoint": "_11357_",
+        "old_net": "_04970_[0]",
+        "new_net": "hold_local_d6_net"
+      },
+      {
+        "buffer": "hold_local_d7",
+        "endpoint": "_11046_",
+        "old_net": "_04955_[3]",
+        "new_net": "hold_local_d7_net"
+      },
+      {
+        "buffer": "hold_local_d8",
+        "endpoint": "_11376_",
+        "old_net": "_05012_[0]",
+        "new_net": "hold_local_d8_net"
+      },
+      {
+        "buffer": "hold_local_d9",
+        "endpoint": "_11014_",
+        "old_net": "_04953_[3]",
+        "new_net": "hold_local_d9_net"
+      },
+      {
+        "buffer": "hold_local_d10",
+        "endpoint": "_11006_",
+        "old_net": "_04909_[2]",
+        "new_net": "hold_local_d10_net"
+      },
+      {
+        "buffer": "hold_local_d11",
+        "endpoint": "_11030_",
+        "old_net": "_04921_[3]",
+        "new_net": "hold_local_d11_net"
+      },
+      {
+        "buffer": "hold_local_d12",
+        "endpoint": "_12057_",
+        "old_net": "pc_internal_19",
+        "new_net": "hold_local_d12_net"
+      }
+    ],
+    "moved_existing": [
+      {
+        "instance": "hold303",
+        "before": [
+          "BUFx2_ASAP7_75t_R",
+          "34020 61560",
+          "N"
+        ],
+        "after": [
+          "BUFx2_ASAP7_75t_R",
+          "33912 61560",
+          "N"
+        ]
+      }
+    ]
+  },
+  "gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "6acca6127b6c5fb438c6acef5a6ccf133005513d56a205060af32c51e5ed8d9d",
+    "lvt_area_um2": 55.389419999999994,
+    "slvt_area_um2": 164.2437,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "replay_gds": {
+    "scope": "Independent DEF-to-GDS stream comparison; exact hierarchy transforms and recursive polygon XOR on every present layer, not full foundry DRC/LVS",
+    "dbu_um": 0.00025,
+    "layer_count": 32,
+    "top_instances": 107105,
+    "all_recursive_layer_xor_empty": true,
+    "native_sha256": "6acca6127b6c5fb438c6acef5a6ccf133005513d56a205060af32c51e5ed8d9d",
+    "replay_sha256": "5fdb62248fbc7b439b4b57f4774c772d6b5b8cae941dd6cf0419ee70de40c8b6"
+  },
+  "replay_vt": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "5fdb62248fbc7b439b4b57f4774c772d6b5b8cae941dd6cf0419ee70de40c8b6",
+    "lvt_area_um2": 55.389419999999994,
+    "slvt_area_um2": 164.2437,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "native_sha256": {
+    "routed.odb": "b19a8e1196df39d905b7cc4842fed23f0ed2e64266ac2134c8c6a0d87284218f",
+    "routed.def": "e9e07117456d97ec22ea84ce1e5bab6de947603654c142a9b7c12c2126f81e1a",
+    "routed.v": "4f5f410125b159decff2e738614b3da83fa0c8f45c49d303151b4d3c447efd54",
+    "routed.spef": "f0aadd46943149004769bb6c772699c176ae7519234216c97b938f6bf54e79b8",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "audit_2537.log": "940acba29761ab9188d3f85a7cb1f80abc8373f2131b77ac46bbda2b3aa7fa52",
+    "audit_2538.log": "7700220c67db5698629818bc6519f564e74cebf388caa8f22855de083c4799b9",
+    "audit_2539.log": "4658010bf2f861c274ea229e63b1e5d041c853b729ab968bf8f6d9aa668bc47b",
+    "audit_SS_boundary.log": "99404e3c3dba48a5d361ba35df3b061f50e4b0ff7897dcd13d3ac80058e0c95e",
+    "audit_FF.log": "e488fa8775f400f1c745d5ef4a20e4b80c2c40bf90dd9f5f668e392bbc34fce8",
+    "audit_margin_extended.log": "00adbed0de226b87e5047e490ff4ab76136b04205493ec5949cbec70debe0040",
+    "audit_margin_boundary.log": "dde83663c6aded4fd0019675433d715d75da4063641a276917deca7540596222",
+    "hold_all.log": "ca48eaf41d6aecd9cdae29b316059e5cb1ae26b49cf449926ea4e8974b4f9bf4",
+    "mapped.log": "f975891ca85e6e263fbcebb314662c5699cc9c43295f7b6360fddde2411c6a31",
+    "direct.log": "2f621f913c6b82cff8d83a934d03b6557cec0cf7f829be2f3bb0cdceaf17e6bd",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "routed.unloaded.txt": "65dbbfabbedd8aada0f12c42b6826c0d18dcf057f9c5a9b7402e4b2e01b41b5c",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replay_sha256": {
+    "routed.odb": "b19a8e1196df39d905b7cc4842fed23f0ed2e64266ac2134c8c6a0d87284218f",
+    "routed.def": "e9e07117456d97ec22ea84ce1e5bab6de947603654c142a9b7c12c2126f81e1a",
+    "routed.v": "4f5f410125b159decff2e738614b3da83fa0c8f45c49d303151b4d3c447efd54",
+    "routed.spef": "d83f7cf521f1b4251a4200c91c05a670ee777c7e251c96460d7e84580c03dd12",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "audit_2537.log": "8236640146196a61a8c404820441c918c0dd391e1bbd97c5e4604a1ca71f928f",
+    "audit_2538.log": "250a7963c8b323e7b0df3ec51ac96abe41b712964620eba7f31c374df9f68973",
+    "audit_2539.log": "af906230a977ee7dfddb2758ae29a76a055aad314316952ac03fd2b884c44e91",
+    "audit_SS_boundary.log": "99404e3c3dba48a5d361ba35df3b061f50e4b0ff7897dcd13d3ac80058e0c95e",
+    "audit_FF.log": "e488fa8775f400f1c745d5ef4a20e4b80c2c40bf90dd9f5f668e392bbc34fce8",
+    "audit_margin_extended.log": "44b9be6232c728fdfbf81a9c087744269f6c5156b549c0508a42926e44cdcc1e",
+    "audit_margin_boundary.log": "74caf74006fc0b1d1786ddefcd3c985c5d7a4f1459a0b1ee1b0e93de34a53fac",
+    "hold_all.log": "ca48eaf41d6aecd9cdae29b316059e5cb1ae26b49cf449926ea4e8974b4f9bf4",
+    "mapped.log": "f975891ca85e6e263fbcebb314662c5699cc9c43295f7b6360fddde2411c6a31",
+    "direct.log": "2f621f913c6b82cff8d83a934d03b6557cec0cf7f829be2f3bb0cdceaf17e6bd",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "routed.unloaded.txt": "65dbbfabbedd8aada0f12c42b6826c0d18dcf057f9c5a9b7402e4b2e01b41b5c",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mapped_retired": 1563,
+  "register_values": 50016,
+  "cycles": 17628
+}
