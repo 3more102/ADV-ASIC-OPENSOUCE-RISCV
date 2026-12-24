@@ -1,0 +1,46 @@
+{
+  "instances": 8793,
+  "exact_unchanged_pin_connectivity": true,
+  "changed_masters": [
+    [
+      "clkbuf_leaf_49_clk",
+      "BUFx12_ASAP7_75t_SL",
+      "BUFx10_ASAP7_75t_SL"
+    ],
+    [
+      "clkbuf_leaf_65_clk",
+      "BUFx8_ASAP7_75t_SL",
+      "BUFx10_ASAP7_75t_SL"
+    ]
+  ],
+  "pin_section_exact": true,
+  "changed_placed_instances": 2,
+  "changed_placements": [
+    {
+      "inst": "clkbuf_leaf_49_clk",
+      "before": [
+        "BUFx12_ASAP7_75t_SL",
+        "35262 45090",
+        "FS"
+      ],
+      "after": [
+        "BUFx10_ASAP7_75t_SL",
+        "35262 45090",
+        "FS"
+      ]
+    },
+    {
+      "inst": "clkbuf_leaf_65_clk",
+      "before": [
+        "BUFx8_ASAP7_75t_SL",
+        "53136 51300",
+        "N"
+      ],
+      "after": [
+        "BUFx10_ASAP7_75t_SL",
+        "53136 51300",
+        "N"
+      ]
+    }
+  ]
+}
