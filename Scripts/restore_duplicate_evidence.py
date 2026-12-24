@@ -134,6 +134,9 @@ def restore():
                 finally:
                     if tmp.exists():tmp.unlink()
                     if raw.exists():raw.unlink()
+    if doc.get('png_filter_restorations'):
+        from restore_png_evidence import restore_png_records
+        restore_png_records(R,doc['png_filter_restorations'])
     print(f'PASS {len(gzip_deltas)} exact gzip archive reconstruction(s).')
     print(f'PASS {len(deltas)} reference-dictionary delta restoration(s).')
     print(f'PASS {len(rows)} duplicate evidence paths restored/verified (identical SHA-256).')
