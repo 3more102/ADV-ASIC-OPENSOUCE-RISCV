@@ -1,0 +1,260 @@
+{
+  "scope": "Fresh detailed route of seven-clock-leaf physical resize, clean DEF import, independent deterministic reroute; 9 placement/master records; not full foundry or manufactured silicon; FF and stress hold remain open.",
+  "nominal_mhz": 2537,
+  "nominal_setup_ps": 0.032849,
+  "nominal_hold_ps": 1.120118,
+  "nominal_fail_mhz": 2538,
+  "nominal_fail_setup_ps": -0.122471,
+  "ss_mhz": 2280,
+  "ss_setup_ps": 0.00111,
+  "ss_hold_ps": 11.562848,
+  "ss_fail_mhz": 2281,
+  "ss_fail_setup_ps": -0.19118,
+  "ff_at_2280_setup_ps": 66.729843,
+  "ff_hold_ps": -11.503104,
+  "ff_hold_summary": {
+    "negative_endpoints": 270,
+    "worst_ps": -11.503104,
+    "sum_rounded_endpoint_slack_ps": -976.641241
+  },
+  "ff_hold_closed": false,
+  "stress_2518_hold_ps": -1.277631,
+  "stress_2518_setup_ps": 0.124442,
+  "stress_hold_closed": false,
+  "physical_contract": {
+    "instances": 8793,
+    "exact_unchanged_pin_connectivity": true,
+    "changed_masters": [
+      [
+        "clkbuf_leaf_66_clk",
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx10_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_64_clk",
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_59_clk",
+        "BUFx12_ASAP7_75t_SL",
+        "BUFx10_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_58_clk",
+        "BUFx12_ASAP7_75t_SL",
+        "BUFx10_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_52_clk",
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_39_clk",
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx10_ASAP7_75t_SL"
+      ],
+      [
+        "clkbuf_leaf_35_clk",
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx10_ASAP7_75t_SL"
+      ]
+    ],
+    "pin_section_exact": true,
+    "changed_placed_instances": 9,
+    "changed_placements": [
+      {
+        "inst": "_05516_",
+        "before": [
+          "INVx1_ASAP7_75t_R",
+          "34452 49410",
+          "FS"
+        ],
+        "after": [
+          "INVx1_ASAP7_75t_R",
+          "34668 49410",
+          "FS"
+        ]
+      },
+      {
+        "inst": "_10088_",
+        "before": [
+          "AOI21x1_ASAP7_75t_R",
+          "58266 52110",
+          "FS"
+        ],
+        "after": [
+          "AOI21x1_ASAP7_75t_R",
+          "58374 52110",
+          "FS"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_35_clk",
+        "before": [
+          "BUFx8_ASAP7_75t_SL",
+          "19710 55080",
+          "N"
+        ],
+        "after": [
+          "BUFx10_ASAP7_75t_SL",
+          "19710 55080",
+          "N"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_39_clk",
+        "before": [
+          "BUFx8_ASAP7_75t_SL",
+          "27108 57510",
+          "FS"
+        ],
+        "after": [
+          "BUFx10_ASAP7_75t_SL",
+          "27108 57510",
+          "FS"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_52_clk",
+        "before": [
+          "BUFx8_ASAP7_75t_SL",
+          "33804 49410",
+          "FS"
+        ],
+        "after": [
+          "BUFx12_ASAP7_75t_SL",
+          "33804 49410",
+          "FS"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_58_clk",
+        "before": [
+          "BUFx12_ASAP7_75t_SL",
+          "41094 54000",
+          "N"
+        ],
+        "after": [
+          "BUFx10_ASAP7_75t_SL",
+          "41094 54000",
+          "N"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_59_clk",
+        "before": [
+          "BUFx12_ASAP7_75t_SL",
+          "45198 52110",
+          "FS"
+        ],
+        "after": [
+          "BUFx10_ASAP7_75t_SL",
+          "45198 52110",
+          "FS"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_64_clk",
+        "before": [
+          "BUFx8_ASAP7_75t_SL",
+          "57510 52110",
+          "FS"
+        ],
+        "after": [
+          "BUFx12_ASAP7_75t_SL",
+          "57510 52110",
+          "FS"
+        ]
+      },
+      {
+        "inst": "clkbuf_leaf_66_clk",
+        "before": [
+          "BUFx8_ASAP7_75t_SL",
+          "48168 49410",
+          "FS"
+        ],
+        "after": [
+          "BUFx10_ASAP7_75t_SL",
+          "48168 49410",
+          "FS"
+        ]
+      }
+    ]
+  },
+  "gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "ce5aecebe7a3daed88ca9dfa90529680febf3eb25f1032a0587dfd79f18b2d8d",
+    "lvt_area_um2": 55.389419999999994,
+    "slvt_area_um2": 164.2437,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "gds_replay": {
+    "scope": "Independent DEF-to-GDS stream comparison; exact hierarchy transforms and recursive polygon XOR on every present layer, not full foundry DRC/LVS",
+    "dbu_um": 0.00025,
+    "layer_count": 32,
+    "top_instances": 107012,
+    "all_recursive_layer_xor_empty": true,
+    "native_sha256": "ce5aecebe7a3daed88ca9dfa90529680febf3eb25f1032a0587dfd79f18b2d8d",
+    "replay_sha256": "7eb75f593ae55dfb471e398557453f0079868525139cd9ec0e60e3ad0f1dfe07"
+  },
+  "gds_replay_vt": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "7eb75f593ae55dfb471e398557453f0079868525139cd9ec0e60e3ad0f1dfe07",
+    "lvt_area_um2": 55.389419999999994,
+    "slvt_area_um2": 164.2437,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "native_sha256": {
+    "routed.odb": "2e8b8c96677845942f99cca7e9e79104b23040f789c7f10e86b3d23076bc33ae",
+    "routed.def": "c82633e99d631a90f15bbb5545ffbef54b829023ebdedf370301506aac583cfd",
+    "routed.v": "1773bfe3206b497e33641e4ecf7fb91160c024f0c4737b1724fe2bcff556bb51",
+    "routed.spef": "6089ee520656b4c122187c210b0357099386643fbbd6b2eca1f5d13954a28105",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "audit_2536.log": "58f8feca2490e6f0628c35d014052820ddd29a38b33b988b122e3d280c8da48d",
+    "audit_2537.log": "026d37535e4efe8fde04f2e2ae9b793664219f63555da0128e6c65b1b7bbd4e0",
+    "audit_2538.log": "c896ec9e8624ba4db7b8bbcc68a4d101a426eeefb18896c740ea32acf1365910",
+    "audit_SS_boundary.log": "0b003ba48673866acbf5ca401aa0adbe0f9003011010277f4a26ba5840049d77",
+    "audit_FF.log": "dd5049b49d996869b70efab4c10bfc48c43acc28494a9ae914199d8d47f72cff",
+    "audit_margin.log": "6e1e070ac0cbc8048ef4928f1fbd692bf7884e29276374eeda6a2dd01edbae1d",
+    "hold_all.log": "c4ccb6ce73b8eb1155858ffebf68d277b8d29886d0551da5e06b5f1a6126e70d",
+    "mapped.log": "b97f33ac4a3418019e85502aee9617f7e7ec9149f2013705a2d3ca601cb4f847",
+    "direct.log": "db1191622150210193c26fdbf8019b917f86f635725dacbdf8fcedf7acd615fe",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "routed.unloaded.txt": "65dbbfabbedd8aada0f12c42b6826c0d18dcf057f9c5a9b7402e4b2e01b41b5c",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replay_sha256": {
+    "routed.odb": "2e8b8c96677845942f99cca7e9e79104b23040f789c7f10e86b3d23076bc33ae",
+    "routed.def": "c82633e99d631a90f15bbb5545ffbef54b829023ebdedf370301506aac583cfd",
+    "routed.v": "1773bfe3206b497e33641e4ecf7fb91160c024f0c4737b1724fe2bcff556bb51",
+    "routed.spef": "2319bccb69be44d779c9b5a93d360366ae6e0b7f70c303310f9caaf1d6356910",
+    "routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "audit_2536.log": "c37908624478c67e0387b6454d19501082f4f4a6f3fd5eef2582c33a74b277db",
+    "audit_2537.log": "22c8e0bcef6ff0d7a5b337f294bab80692c217585189c7bbfde6143cc855e56e",
+    "audit_2538.log": "ce372125c50935a939d614dc7374ea93330335594b479586e5dae57bf72088c2",
+    "audit_SS_boundary.log": "0b003ba48673866acbf5ca401aa0adbe0f9003011010277f4a26ba5840049d77",
+    "audit_FF.log": "dd5049b49d996869b70efab4c10bfc48c43acc28494a9ae914199d8d47f72cff",
+    "audit_margin.log": "d0693be93cd1c9d4b909c0a89ac725e50dc697e17e483ca2b80568dfe85c8584",
+    "hold_all.log": "c4ccb6ce73b8eb1155858ffebf68d277b8d29886d0551da5e06b5f1a6126e70d",
+    "mapped.log": "b97f33ac4a3418019e85502aee9617f7e7ec9149f2013705a2d3ca601cb4f847",
+    "direct.log": "db1191622150210193c26fdbf8019b917f86f635725dacbdf8fcedf7acd615fe",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "routed.unloaded.txt": "65dbbfabbedd8aada0f12c42b6826c0d18dcf057f9c5a9b7402e4b2e01b41b5c",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mapped_retired": 1563,
+  "register_values": 50016,
+  "cycles": 17628,
+  "bound_types": 145,
+  "contract_types": 99,
+  "native_DRT": 0,
+  "supplemental_DRC": 0
+}
