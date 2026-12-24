@@ -1,0 +1,120 @@
+{
+  "accepted": true,
+  "technology": "ASAP7 mixed RVT/LVT/SLVT predictive TT; independent local clock-leaf ECO and detailed route replay from exact accepted 2522 MHz checkpoint; no full flow/signoff/fabrication",
+  "peak_mhz": 2532,
+  "setup_ps": 0.118239,
+  "hold_ps": 0.202088,
+  "tns_ps": 0,
+  "next_fail_mhz": 2533,
+  "next_fail_setup_ps": -0.037692,
+  "native_drt": 0,
+  "native_drt_iterations": [
+    227,
+    22,
+    5,
+    0
+  ],
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unannotated_unloaded": 97,
+  "partially_unannotated": 0,
+  "constant_outputs": [
+    "mem_addr[0]",
+    "mem_addr[1]"
+  ],
+  "fixed_constraints": {
+    "io_max_ps": 200,
+    "io_min_ps": 80,
+    "clock_uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "placement": {
+    "pin_section_exact": true,
+    "pins": 172,
+    "instances": 8800,
+    "changed_components": {
+      "_06793_": [
+        "OR4x1_ASAP7_75t_R + PLACED ( 38556 51300 ) N",
+        "OR4x1_ASAP7_75t_R + PLACED ( 38664 51300 ) N"
+      ],
+      "_07813_": [
+        "AO32x2_ASAP7_75t_R + PLACED ( 28404 52110 ) FS",
+        "AO32x2_ASAP7_75t_R + PLACED ( 28620 52110 ) FS"
+      ],
+      "_08952_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 21978 45090 ) FS",
+        "AND2x2_ASAP7_75t_R + PLACED ( 22086 45090 ) FS"
+      ],
+      "clkbuf_leaf_40_clk": [
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 27432 52110 ) FS",
+        "BUFx16f_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 27432 52110 ) FS"
+      ],
+      "clkbuf_leaf_43_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 21222 45090 ) FS",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 21222 45090 ) FS"
+      ],
+      "clkbuf_leaf_51_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 37800 51300 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 37800 51300 ) N"
+      ],
+      "clkbuf_leaf_55_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 34560 60480 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 34560 60480 ) N"
+      ]
+    },
+    "master_changes": {
+      "clkbuf_leaf_40_clk": [
+        "BUFx12_ASAP7_75t_SL",
+        "BUFx16f_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_43_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_51_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_55_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ]
+    },
+    "mapped_netlist_exact_except_4_clock_buffer_masters": true
+  },
+  "native_sha256": {
+    "routed.odb": "54b2bae00e11c564fff8ae7e4601b6fd0fc8bc41a169941f96b1606dc1f922d1",
+    "routed.def": "90a8893caf5843b4d7dc0c2abbcf5122754e4f23597ac312b4196834367ae695",
+    "routed.v": "c3e053c9df0db0704e8d02cd253bdc2d3940088b4609700e39c6e7f969cfe03f",
+    "routed.spef": "d1441d5d58ce25688edc5bacfaf7a3427432c9fa408e549b056a1437f27bd2ac"
+  },
+  "replay_sha256": {
+    "routed.odb": "54b2bae00e11c564fff8ae7e4601b6fd0fc8bc41a169941f96b1606dc1f922d1",
+    "routed.def": "90a8893caf5843b4d7dc0c2abbcf5122754e4f23597ac312b4196834367ae695",
+    "routed.v": "c3e053c9df0db0704e8d02cd253bdc2d3940088b4609700e39c6e7f969cfe03f",
+    "routed.spef": "b12dad27667dd753c8231db1d3537373d87d80104d66c76971c0839934a6a91f"
+  },
+  "mapped_values": 50016,
+  "mapped_retirements": 1563,
+  "mapped_cycles": 17628,
+  "replay_mapped_values": 50016,
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "37c369b5dc8160ec637b71e9cfae926e3e35e359451c3abb472375f826fc8647",
+    "lvt_area_um2": 47.63286,
+    "slvt_area_um2": 173.98314,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "critical_path": {
+    "from": "_12435_",
+    "to": "fault",
+    "arrival_ps": 144.826477
+  },
+  "base_checkpoint": "ASIC/asap7_eol_closed_2522/routed.odb",
+  "base_sha256": "edeaee30180b076abbce1efd4cdf84a7f3c25866e18f05b50cbf6b7a18f2a980",
+  "native_dir": "ASIC/asap7_leaf_rebalance_2532",
+  "replay_dir": "Verification/asap7_leaf_rebalance_2532_replay"
+}

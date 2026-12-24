@@ -1,0 +1,730 @@
+Info: Using uarch 'xilinx' for device 'xc7z020clg400-1'
+Info: constraining clock net 'clk' to 197.00 MHz
+
+Info: Parsing XDC file...
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'dout[14]' driven by OBUF '$iopadmap$top.dout_14'
+Info:     IO port 'dout[13]' driven by OBUF '$iopadmap$top.dout_13'
+Info:     IO port 'dout[12]' driven by OBUF '$iopadmap$top.dout_12'
+Info:     IO port 'dout[11]' driven by OBUF '$iopadmap$top.dout_11'
+Info:     IO port 'dout[10]' driven by OBUF '$iopadmap$top.dout_10'
+Info:     IO port 'dout[9]' driven by OBUF '$iopadmap$top.dout_9'
+Info:     IO port 'dout[8]' driven by OBUF '$iopadmap$top.dout_8'
+Info:     IO port 'dout[7]' driven by OBUF '$iopadmap$top.dout_7'
+Info:     IO port 'dout[6]' driven by OBUF '$iopadmap$top.dout_6'
+Info:     IO port 'dout[5]' driven by OBUF '$iopadmap$top.dout_5'
+Info:     IO port 'dout[4]' driven by OBUF '$iopadmap$top.dout_4'
+Info:     IO port 'dout[3]' driven by OBUF '$iopadmap$top.dout_3'
+Info:     IO port 'dout[2]' driven by OBUF '$iopadmap$top.dout_2'
+Info:     IO port 'dout[1]' driven by OBUF '$iopadmap$top.dout_1'
+Info:     IO port 'dout[0]' driven by OBUF '$iopadmap$top.dout'
+Info:     IO port 'din[31]' driven by IBUF '$iopadmap$top.din_31'
+Info:     IO port 'din[30]' driven by IBUF '$iopadmap$top.din_30'
+Info:     IO port 'din[29]' driven by IBUF '$iopadmap$top.din_29'
+Info:     IO port 'din[28]' driven by IBUF '$iopadmap$top.din_28'
+Info:     IO port 'din[27]' driven by IBUF '$iopadmap$top.din_27'
+Info:     IO port 'din[26]' driven by IBUF '$iopadmap$top.din_26'
+Info:     IO port 'din[25]' driven by IBUF '$iopadmap$top.din_25'
+Info:     IO port 'din[24]' driven by IBUF '$iopadmap$top.din_24'
+Info:     IO port 'din[23]' driven by IBUF '$iopadmap$top.din_23'
+Info:     IO port 'din[22]' driven by IBUF '$iopadmap$top.din_22'
+Info:     IO port 'din[21]' driven by IBUF '$iopadmap$top.din_21'
+Info:     IO port 'din[20]' driven by IBUF '$iopadmap$top.din_20'
+Info:     IO port 'din[19]' driven by IBUF '$iopadmap$top.din_19'
+Info:     IO port 'din[18]' driven by IBUF '$iopadmap$top.din_18'
+Info:     IO port 'din[17]' driven by IBUF '$iopadmap$top.din_17'
+Info:     IO port 'din[16]' driven by IBUF '$iopadmap$top.din_16'
+Info:     IO port 'din[15]' driven by IBUF '$iopadmap$top.din_15'
+Info:     IO port 'din[14]' driven by IBUF '$iopadmap$top.din_14'
+Info:     IO port 'din[13]' driven by IBUF '$iopadmap$top.din_13'
+Info:     IO port 'din[12]' driven by IBUF '$iopadmap$top.din_12'
+Info:     IO port 'din[11]' driven by IBUF '$iopadmap$top.din_11'
+Info:     IO port 'din[10]' driven by IBUF '$iopadmap$top.din_10'
+Info:     IO port 'din[9]' driven by IBUF '$iopadmap$top.din_9'
+Info:     IO port 'din[8]' driven by IBUF '$iopadmap$top.din_8'
+Info:     IO port 'din[7]' driven by IBUF '$iopadmap$top.din_7'
+Info:     IO port 'din[6]' driven by IBUF '$iopadmap$top.din_6'
+Info:     IO port 'din[5]' driven by IBUF '$iopadmap$top.din_5'
+Info:     IO port 'din[4]' driven by IBUF '$iopadmap$top.din_4'
+Info:     IO port 'din[3]' driven by IBUF '$iopadmap$top.din_3'
+Info:     IO port 'din[2]' driven by IBUF '$iopadmap$top.din_2'
+Info:     IO port 'din[1]' driven by IBUF '$iopadmap$top.din_1'
+Info:     IO port 'din[0]' driven by IBUF '$iopadmap$top.din'
+Info:     IO port 'clk' driven by IBUF '$iopadmap$top.clk'
+Info:     IO port 'select[1]' driven by IBUF '$iopadmap$top.select_1'
+Info:     IO port 'select[0]' driven by IBUF '$iopadmap$top.select'
+Info:     IO port 'retired' driven by OBUF '$iopadmap$top.retired'
+Info:     IO port 'reset' driven by IBUF '$iopadmap$top.reset'
+Info:     IO port 'mem_wstrb[3]' driven by OBUF '$iopadmap$top.mem_wstrb_3'
+Info:     IO port 'mem_wstrb[2]' driven by OBUF '$iopadmap$top.mem_wstrb_2'
+Info:     IO port 'mem_wstrb[1]' driven by OBUF '$iopadmap$top.mem_wstrb_1'
+Info:     IO port 'mem_wstrb[0]' driven by OBUF '$iopadmap$top.mem_wstrb'
+Info:     IO port 'mem_valid' driven by OBUF '$iopadmap$top.mem_valid'
+Info:     IO port 'mem_ready' driven by IBUF '$iopadmap$top.mem_ready'
+Info:     IO port 'instr_valid' driven by IBUF '$iopadmap$top.instr_valid'
+Info:     IO port 'instr_ready' driven by OBUF '$iopadmap$top.instr_ready'
+Info:     IO port 'fault' driven by OBUF '$iopadmap$top.fault'
+Info:     IO port 'dout[31]' driven by OBUF '$iopadmap$top.dout_31'
+Info:     IO port 'dout[30]' driven by OBUF '$iopadmap$top.dout_30'
+Info:     IO port 'dout[29]' driven by OBUF '$iopadmap$top.dout_29'
+Info:     IO port 'dout[28]' driven by OBUF '$iopadmap$top.dout_28'
+Info:     IO port 'dout[27]' driven by OBUF '$iopadmap$top.dout_27'
+Info:     IO port 'dout[26]' driven by OBUF '$iopadmap$top.dout_26'
+Info:     IO port 'dout[25]' driven by OBUF '$iopadmap$top.dout_25'
+Info:     IO port 'dout[24]' driven by OBUF '$iopadmap$top.dout_24'
+Info:     IO port 'dout[23]' driven by OBUF '$iopadmap$top.dout_23'
+Info:     IO port 'dout[22]' driven by OBUF '$iopadmap$top.dout_22'
+Info:     IO port 'dout[21]' driven by OBUF '$iopadmap$top.dout_21'
+Info:     IO port 'dout[20]' driven by OBUF '$iopadmap$top.dout_20'
+Info:     IO port 'dout[19]' driven by OBUF '$iopadmap$top.dout_19'
+Info:     IO port 'dout[18]' driven by OBUF '$iopadmap$top.dout_18'
+Info:     IO port 'dout[17]' driven by OBUF '$iopadmap$top.dout_17'
+Info:     IO port 'dout[16]' driven by OBUF '$iopadmap$top.dout_16'
+Info:     IO port 'dout[15]' driven by OBUF '$iopadmap$top.dout_15'
+Info:     Constraining 'dout[14]' to pad 'X186Y102/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[13]' to pad 'X186Y65/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[12]' to pad 'X186Y82/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[11]' to pad 'X186Y80/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[10]' to pad 'X186Y100/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[9]' to pad 'X186Y44/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[8]' to pad 'X186Y44/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[7]' to pad 'X186Y15/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[6]' to pad 'X186Y15/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[5]' to pad 'X186Y17/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[4]' to pad 'X186Y17/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[3]' to pad 'X186Y48/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[2]' to pad 'X186Y48/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[1]' to pad 'X186Y19/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[0]' to pad 'X186Y19/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[31]' to pad 'X186Y46/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[30]' to pad 'X186Y46/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[29]' to pad 'X186Y21/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[28]' to pad 'X186Y25/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[27]' to pad 'X186Y50/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[26]' to pad 'X186Y42/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[25]' to pad 'X186Y36/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[24]' to pad 'X186Y21/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[23]' to pad 'X186Y30/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[22]' to pad 'X186Y50/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[21]' to pad 'X186Y51/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[20]' to pad 'X186Y42/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[19]' to pad 'X186Y36/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[18]' to pad 'X186Y30/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[17]' to pad 'X186Y28/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[16]' to pad 'X186Y28/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[15]' to pad 'X186Y40/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[14]' to pad 'X186Y38/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[13]' to pad 'X186Y38/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[12]' to pad 'X186Y34/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[11]' to pad 'X186Y34/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[10]' to pad 'X186Y1/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[9]' to pad 'X186Y32/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[8]' to pad 'X186Y32/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[7]' to pad 'X186Y13/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[6]' to pad 'X186Y11/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[5]' to pad 'X186Y11/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[4]' to pad 'X186Y7/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[3]' to pad 'X186Y9/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[2]' to pad 'X186Y9/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[1]' to pad 'X186Y7/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[0]' to pad 'X186Y3/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'clk' to pad 'X186Y25/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'select[1]' to pad 'X186Y23/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'select[0]' to pad 'X186Y23/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'retired' to pad 'X186Y59/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'reset' to pad 'X186Y5/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[3]' to pad 'X186Y57/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[2]' to pad 'X0Y129/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[1]' to pad 'X0Y140/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_wstrb[0]' to pad 'X0Y140/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_valid' to pad 'X0Y127/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_ready' to pad 'X186Y3/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'instr_valid' to pad 'X186Y5/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'instr_ready' to pad 'X186Y84/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'fault' to pad 'X186Y75/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[31]' to pad 'X186Y103/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[30]' to pad 'X186Y94/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[29]' to pad 'X186Y71/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[28]' to pad 'X186Y63/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[27]' to pad 'X186Y63/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[26]' to pad 'X186Y57/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[25]' to pad 'X186Y55/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[24]' to pad 'X186Y55/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[23]' to pad 'X0Y129/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[22]' to pad 'X0Y144/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[21]' to pad 'X186Y53/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[20]' to pad 'X186Y94/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[19]' to pad 'X186Y92/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[18]' to pad 'X186Y82/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[17]' to pad 'X186Y80/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[16]' to pad 'X186Y100/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[15]' to pad 'X186Y102/IOB_X0Y0.IOB33S.PAD'
+Info: Generating output buffer for '$iopadmap$top.dout_14'
+Info: Generating output buffer for '$iopadmap$top.dout_13'
+Info: Generating output buffer for '$iopadmap$top.dout_12'
+Info: Generating output buffer for '$iopadmap$top.dout_11'
+Info: Generating output buffer for '$iopadmap$top.dout_10'
+Info: Generating output buffer for '$iopadmap$top.dout_9'
+Info: Generating output buffer for '$iopadmap$top.dout_8'
+Info: Generating output buffer for '$iopadmap$top.dout_7'
+Info: Generating output buffer for '$iopadmap$top.dout_6'
+Info: Generating output buffer for '$iopadmap$top.dout_5'
+Info: Generating output buffer for '$iopadmap$top.dout_4'
+Info: Generating output buffer for '$iopadmap$top.dout_3'
+Info: Generating output buffer for '$iopadmap$top.dout_2'
+Info: Generating output buffer for '$iopadmap$top.dout_1'
+Info: Generating output buffer for '$iopadmap$top.dout'
+Info: Generating input buffer for '$iopadmap$top.din_31'
+Info: Generating input buffer for '$iopadmap$top.din_30'
+Info: Generating input buffer for '$iopadmap$top.din_29'
+Info: Generating input buffer for '$iopadmap$top.din_28'
+Info: Generating input buffer for '$iopadmap$top.din_27'
+Info: Generating input buffer for '$iopadmap$top.din_26'
+Info: Generating input buffer for '$iopadmap$top.din_25'
+Info: Generating input buffer for '$iopadmap$top.din_24'
+Info: Generating input buffer for '$iopadmap$top.din_23'
+Info: Generating input buffer for '$iopadmap$top.din_22'
+Info: Generating input buffer for '$iopadmap$top.din_21'
+Info: Generating input buffer for '$iopadmap$top.din_20'
+Info: Generating input buffer for '$iopadmap$top.din_19'
+Info: Generating input buffer for '$iopadmap$top.din_18'
+Info: Generating input buffer for '$iopadmap$top.din_17'
+Info: Generating input buffer for '$iopadmap$top.din_16'
+Info: Generating input buffer for '$iopadmap$top.din_15'
+Info: Generating input buffer for '$iopadmap$top.din_14'
+Info: Generating input buffer for '$iopadmap$top.din_13'
+Info: Generating input buffer for '$iopadmap$top.din_12'
+Info: Generating input buffer for '$iopadmap$top.din_11'
+Info: Generating input buffer for '$iopadmap$top.din_10'
+Info: Generating input buffer for '$iopadmap$top.din_9'
+Info: Generating input buffer for '$iopadmap$top.din_8'
+Info: Generating input buffer for '$iopadmap$top.din_7'
+Info: Generating input buffer for '$iopadmap$top.din_6'
+Info: Generating input buffer for '$iopadmap$top.din_5'
+Info: Generating input buffer for '$iopadmap$top.din_4'
+Info: Generating input buffer for '$iopadmap$top.din_3'
+Info: Generating input buffer for '$iopadmap$top.din_2'
+Info: Generating input buffer for '$iopadmap$top.din_1'
+Info: Generating input buffer for '$iopadmap$top.din'
+Info: Generating input buffer for '$iopadmap$top.clk'
+Info: Generating input buffer for '$iopadmap$top.select_1'
+Info: Generating input buffer for '$iopadmap$top.select'
+Info: Generating output buffer for '$iopadmap$top.retired'
+Info: Generating input buffer for '$iopadmap$top.reset'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_3'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_2'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_1'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb'
+Info: Generating output buffer for '$iopadmap$top.mem_valid'
+Info: Generating input buffer for '$iopadmap$top.mem_ready'
+Info: Generating input buffer for '$iopadmap$top.instr_valid'
+Info: Generating output buffer for '$iopadmap$top.instr_ready'
+Info: Generating output buffer for '$iopadmap$top.fault'
+Info: Generating output buffer for '$iopadmap$top.dout_31'
+Info: Generating output buffer for '$iopadmap$top.dout_30'
+Info: Generating output buffer for '$iopadmap$top.dout_29'
+Info: Generating output buffer for '$iopadmap$top.dout_28'
+Info: Generating output buffer for '$iopadmap$top.dout_27'
+Info: Generating output buffer for '$iopadmap$top.dout_26'
+Info: Generating output buffer for '$iopadmap$top.dout_25'
+Info: Generating output buffer for '$iopadmap$top.dout_24'
+Info: Generating output buffer for '$iopadmap$top.dout_23'
+Info: Generating output buffer for '$iopadmap$top.dout_22'
+Info: Generating output buffer for '$iopadmap$top.dout_21'
+Info: Generating output buffer for '$iopadmap$top.dout_20'
+Info: Generating output buffer for '$iopadmap$top.dout_19'
+Info: Generating output buffer for '$iopadmap$top.dout_18'
+Info: Generating output buffer for '$iopadmap$top.dout_17'
+Info: Generating output buffer for '$iopadmap$top.dout_16'
+Info: Generating output buffer for '$iopadmap$top.dout_15'
+Info:     Created 78 PAD cells from:
+Info:             78x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing IOLOGIC...
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing global buffers...
+Info:     Constrained BUFGCTRL '$auto$clkbufmap.cc:268:execute$132511' to bel 'X87Y103/BUFGCTRL_X0Y0.BUFGCTRL' based on dedicated routing
+Info: Packing Gigabit Transceivers..
+Info: Generating derived timing constraints...
+Info:     Derived frequency constraint of 197.0 MHz for net $auto$clkbufmap.cc:269:execute$132512
+Info:     Derived frequency constraint of 197.0 MHz for net $abc$130125$aiger$o0
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 272 MUXCYs and 272 XORCYs into 34 chains.
+Info:    Moved 66 shared LUTs driving carry S inputs into the carry site.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 2623 SLICE_LUTX cells from:
+Info:            421x LUT1
+Info:            208x LUT2
+Info:            213x LUT3
+Info:            798x LUT4
+Info:            518x LUT5
+Info:            465x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: BRAM cascade scan: 0 BRAM(s), 0 tie(s) seen, 0 dropped
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 2243 SLICE_FFX cells from:
+Info:           2242x FDRE
+Info:              1x FDSE
+Info: Constrained 945 LUTFF pairs.
+Info: Checksum: 0xf9106445
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    2623/  53200     4%
+Info: 	           SLICE_FFX:    2243/ 106400     2%
+Info: 	              CARRY4:      68/  13300     0%
+Info: 	               HARD0:       0/    992     0%
+Info: 	             DSP48E1:       0/    220     0%
+Info: 	                 PAD:      78/    125    62%
+Info: 	       IOB33M_OUTBUF:       0/     60     0%
+Info: 	       IOB33S_OUTBUF:       0/     61     0%
+Info: 	        IOB33_OUTBUF:      40/    125    32%
+Info: 	     IOB33M_INBUF_EN:       0/     60     0%
+Info: 	     IOB33S_INBUF_EN:       0/     61     0%
+Info: 	      IOB33_INBUF_EN:      38/    125    30%
+Info: 	IOB33M_TERM_OVERRIDE:       0/     60     0%
+Info: 	IOB33S_TERM_OVERRIDE:       0/     61     0%
+Info: 	 IOB33_TERM_OVERRIDE:       0/    125     0%
+Info: 	       PULL_OR_KEEP1:       0/    246     0%
+Info: 	            IDELAYE2:       0/    200     0%
+Info: 	        OLOGICE3_TFF:       0/    125     0%
+Info: 	      OLOGICE3_OUTFF:       0/    125     0%
+Info: 	       OLOGICE3_MISR:       0/    125     0%
+Info: 	           OSERDESE2:       0/    125     0%
+Info: 	        ILOGICE3_IFF:       0/    125     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:       0/    125     0%
+Info: 	           ISERDESE2:       0/    125     0%
+Info: 	               BUFIO:       0/     16     0%
+Info: 	            BUFGCTRL:       1/     32     3%
+Info: 	                 PS7:       0/      1     0%
+Info: 	               BSCAN:       0/      4     0%
+Info: 	            DCIRESET:       0/      1     0%
+Info: 	            DNA_PORT:       0/      1     0%
+Info: 	           EFUSE_USR:       0/      1     0%
+Info: 	                BUFG:       0/     32     0%
+Info: 	              BUFHCE:       0/     72     0%
+Info: 	            FIFO18E1:       0/    140     0%
+Info: 	          IDELAYCTRL:       0/      4     0%
+Info: 	            INVERTER:       0/     61     0%
+Info: 	          MMCME2_ADV:       0/      4     0%
+Info: 	        OLOGICE2_TFF:       0/    125     0%
+Info: 	      OLOGICE2_OUTFF:       0/    125     0%
+Info: 	           PLLE2_ADV:       0/      4     0%
+Info: 	            RAMB18E1:       0/    280     0%
+Info: 	            RAMB36E1:       0/    140     0%
+Info: 	           SELMUX2_1:       0/  40400     0%
+Info: 	        RAMBFIFO36E1:       0/    140     0%
+Info: 	           FRAME_ECC:       0/      1     0%
+Info: 	                ICAP:       0/      2     0%
+Info: 	             STARTUP:       0/      1     0%
+Info: 	          USR_ACCESS:       0/      1     0%
+Info: 	        ILOGICE2_IFF:       0/    125     0%
+Info: 	       OLOGICE2_MISR:       0/    125     0%
+
+Info:     source at X92Y77 reached 768 of 2401 offsets
+Info:     source at X81Y84 reached 752 of 2401 offsets
+Info:     source at X103Y68 reached 517 of 2401 offsets
+Info: Delay matrix: 1484 of 2401 offsets measured from 3 sources in 12.50s (window 24).
+Info: Delay matrix: interpolated 917 structural holes.
+Info: Delay matrix: out-of-window rates 19.1 ps/tile (x), 25.8 ps/tile (y).
+Info: clock-tree: no clock delays measured for xc7z020, global clocks keep their routed delay
+Info: Indexed 86 control sets.
+Info: Placed 78 cells based on constraints.
+Info: Creating initial analytic placement for 3411 cells, random placement wirelen = 783399.
+Info:     at initial placer iter 0, wirelen = 8970
+Info:     at initial placer iter 1, wirelen = 6504
+Info:     at initial placer iter 2, wirelen = 5772
+Info:     at initial placer iter 3, wirelen = 5356
+Info: Running main analytical placer, max placement attempts per cell = 3242331.
+Info:     at iteration #1, type ALL: wirelen solved = 5236, spread = 59578, legal = 119377; time = 5.67s
+Info:     at iteration #2, type ALL: wirelen solved = 9475, spread = 39713, legal = 103070; time = 6.06s
+Info:     at iteration #3, type ALL: wirelen solved = 12608, spread = 36527, legal = 101066; time = 8.34s
+Info:     at iteration #4, type ALL: wirelen solved = 13148, spread = 33678, legal = 97762; time = 7.06s
+Info:     at iteration #5, type ALL: wirelen solved = 14808, spread = 35545, legal = 90404; time = 7.90s
+Info:     at iteration #6, type ALL: wirelen solved = 16245, spread = 29673, legal = 89672; time = 4.89s
+Info:     at iteration #7, type ALL: wirelen solved = 20129, spread = 35511, legal = 79133; time = 3.44s
+Info:     at iteration #8, type ALL: wirelen solved = 20147, spread = 41723, legal = 92201; time = 3.38s
+Info:     at iteration #9, type ALL: wirelen solved = 21140, spread = 35823, legal = 95302; time = 4.60s
+Info:     at iteration #10, type ALL: wirelen solved = 23930, spread = 41567, legal = 97280; time = 4.47s
+Info:     at iteration #11, type ALL: wirelen solved = 23918, spread = 38841, legal = 94354; time = 3.81s
+Info:     at iteration #12, type ALL: wirelen solved = 26268, spread = 38120, legal = 82371; time = 3.40s
+Info: HeAP Placer Time: 66.18s
+Info:   of which solving equations: 5.26s
+Info:   of which spreading cells: 0.96s
+Info:   of which strict legalisation: 57.55s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 96, wirelen = 79133
+Info:   at iteration #5: temp = 0.000000, timing cost = 166, wirelen = 69222
+Info:   at iteration #10: temp = 0.000000, timing cost = 133, wirelen = 66226
+Info:   at iteration #15: temp = 0.000000, timing cost = 124, wirelen = 65279
+Info:   at iteration #20: temp = 0.000000, timing cost = 122, wirelen = 65088
+Info:   at iteration #25: temp = 0.000000, timing cost = 121, wirelen = 65006
+Info:   at iteration #28: temp = 0.000000, timing cost = 121, wirelen = 64978 
+Info: SA placement time 33.73s
+
+Info: Max frequency for clock '$abc$130125$aiger$o0': 267.67 MHz (PASS at 197.01 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [  1340,   1497) |*****+
+Info: [  1497,   1654) |******+
+Info: [  1654,   1811) |**********+
+Info: [  1811,   1968) |************+
+Info: [  1968,   2125) |********************+
+Info: [  2125,   2282) |*************************+
+Info: [  2282,   2439) |**************************+
+Info: [  2439,   2596) |********************************+
+Info: [  2596,   2753) |****************************+
+Info: [  2753,   2910) |***************************************+
+Info: [  2910,   3067) |********************************************+
+Info: [  3067,   3224) |*********************************************+
+Info: [  3224,   3381) |************************************************************ 
+Info: [  3381,   3538) |**************************************************+
+Info: [  3538,   3695) |********************************************************+
+Info: [  3695,   3852) |********************************************************+
+Info: [  3852,   4009) |***********************************************+
+Info: [  4009,   4166) |***************************************************+
+Info: [  4166,   4323) |****************************************+
+Info: [  4323,   4480) |*************+
+Info: Checksum: 0xd3738d39
+Info: bram-place: no clock delays measured for xc7z020, block RAMs keep the heap placement (-o bram-place=force to run it)
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock '$abc$130125$aiger$o0'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=94647 overused=1355 overuse=1364 tmgfail=73 archfail=NA
+Info:     iter=2 wires=95607 overused=425 overuse=425 tmgfail=33 archfail=NA
+Info:     iter=3 wires=95830 overused=291 overuse=291 tmgfail=19 archfail=NA
+Info:     iter=4 wires=95998 overused=144 overuse=144 tmgfail=16 archfail=NA
+Info:     iter=5 wires=96022 overused=130 overuse=130 tmgfail=45 archfail=NA
+Info:     iter=6 wires=96090 overused=109 overuse=109 tmgfail=13 archfail=NA
+Info:     iter=7 wires=96087 overused=81 overuse=81 tmgfail=20 archfail=NA
+Info:     iter=8 wires=96128 overused=60 overuse=60 tmgfail=24 archfail=NA
+Info:     iter=9 wires=96130 overused=69 overuse=69 tmgfail=7 archfail=NA
+Info:     iter=10 wires=96157 overused=37 overuse=37 tmgfail=22 archfail=NA
+Info:     iter=11 wires=96165 overused=37 overuse=37 tmgfail=14 archfail=NA
+Info:     iter=12 wires=96185 overused=28 overuse=28 tmgfail=26 archfail=NA
+Info:     iter=13 wires=96194 overused=35 overuse=35 tmgfail=52 archfail=NA
+Info:     iter=14 wires=96171 overused=42 overuse=42 tmgfail=22 archfail=NA
+Info:     iter=15 wires=96177 overused=30 overuse=30 tmgfail=15 archfail=NA
+Info:     iter=16 wires=96172 overused=47 overuse=47 tmgfail=13 archfail=NA
+Info:     iter=17 wires=96194 overused=29 overuse=29 tmgfail=57 archfail=NA
+Info:     iter=18 wires=96199 overused=23 overuse=23 tmgfail=21 archfail=NA
+Info:     iter=19 wires=96199 overused=38 overuse=38 tmgfail=36 archfail=NA
+Info:     iter=20 wires=96192 overused=44 overuse=44 tmgfail=20 archfail=NA
+Info:     iter=21 wires=96204 overused=86 overuse=86 tmgfail=37 archfail=NA
+Info:     iter=22 wires=96251 overused=41 overuse=41 tmgfail=13 archfail=NA
+Info:     iter=23 wires=96231 overused=47 overuse=47 tmgfail=28 archfail=NA
+Info:     iter=24 wires=96246 overused=21 overuse=21 tmgfail=13 archfail=NA
+Info:     iter=25 wires=96253 overused=34 overuse=34 tmgfail=22 archfail=NA
+Info:     iter=26 wires=96249 overused=17 overuse=17 tmgfail=22 archfail=NA
+Info:     iter=27 wires=96255 overused=40 overuse=40 tmgfail=35 archfail=NA
+Info:     iter=28 wires=96272 overused=14 overuse=14 tmgfail=0 archfail=NA
+Info:     iter=29 wires=96273 overused=10 overuse=10 tmgfail=8 archfail=NA
+Info:     iter=30 wires=96278 overused=12 overuse=12 tmgfail=31 archfail=NA
+Info:     iter=31 wires=96263 overused=21 overuse=21 tmgfail=15 archfail=NA
+Info:     iter=32 wires=96282 overused=14 overuse=14 tmgfail=13 archfail=NA
+Info:     iter=33 wires=96279 overused=26 overuse=26 tmgfail=18 archfail=NA
+Info:     iter=34 wires=96293 overused=14 overuse=14 tmgfail=17 archfail=NA
+Info:     iter=35 wires=96286 overused=19 overuse=19 tmgfail=50 archfail=NA
+Info:     iter=36 wires=96302 overused=24 overuse=24 tmgfail=40 archfail=NA
+Info:     iter=37 wires=96327 overused=16 overuse=16 tmgfail=73 archfail=NA
+Info:     iter=38 wires=96332 overused=10 overuse=10 tmgfail=8 archfail=NA
+Info:     iter=39 wires=96328 overused=11 overuse=11 tmgfail=21 archfail=NA
+Info:     iter=40 wires=96338 overused=6 overuse=6 tmgfail=15 archfail=NA
+Info:     iter=41 wires=96340 overused=7 overuse=7 tmgfail=29 archfail=NA
+Info:     iter=42 wires=96311 overused=8 overuse=8 tmgfail=19 archfail=NA
+Info:     iter=43 wires=96313 overused=6 overuse=6 tmgfail=6 archfail=NA
+Info:     iter=44 wires=96312 overused=8 overuse=8 tmgfail=15 archfail=NA
+Info:     iter=45 wires=96316 overused=9 overuse=9 tmgfail=10 archfail=NA
+Info:     iter=46 wires=96323 overused=7 overuse=7 tmgfail=31 archfail=NA
+Info:     iter=47 wires=96317 overused=9 overuse=9 tmgfail=8 archfail=NA
+Info:     iter=48 wires=96318 overused=10 overuse=10 tmgfail=37 archfail=NA
+Info:     iter=49 wires=96345 overused=12 overuse=12 tmgfail=8 archfail=NA
+Info:     iter=50 wires=96351 overused=3 overuse=3 tmgfail=53 archfail=NA
+Info:     iter=51 wires=96341 overused=7 overuse=7 tmgfail=9 archfail=NA
+Info:     iter=52 wires=96344 overused=7 overuse=7 tmgfail=53 archfail=NA
+Info:     iter=53 wires=96356 overused=4 overuse=4 tmgfail=8 archfail=NA
+Info:     iter=54 wires=96353 overused=2 overuse=2 tmgfail=33 archfail=NA
+Info:     iter=55 wires=96344 overused=10 overuse=10 tmgfail=6 archfail=NA
+Info:     iter=56 wires=96351 overused=6 overuse=6 tmgfail=10 archfail=NA
+Info:     iter=57 wires=96349 overused=10 overuse=10 tmgfail=18 archfail=NA
+Info:     iter=58 wires=96349 overused=6 overuse=6 tmgfail=19 archfail=NA
+Info:     iter=59 wires=96361 overused=7 overuse=7 tmgfail=18 archfail=NA
+Info:     iter=60 wires=96355 overused=11 overuse=11 tmgfail=19 archfail=NA
+Info:     iter=61 wires=96355 overused=11 overuse=11 tmgfail=18 archfail=NA
+Info:     iter=62 wires=96358 overused=7 overuse=7 tmgfail=22 archfail=NA
+Info:     iter=63 wires=96354 overused=11 overuse=11 tmgfail=66 archfail=NA
+Info:     iter=64 wires=96368 overused=8 overuse=8 tmgfail=24 archfail=NA
+Info:     iter=65 wires=96381 overused=5 overuse=5 tmgfail=20 archfail=NA
+Info:     iter=66 wires=96389 overused=7 overuse=7 tmgfail=14 archfail=NA
+Info:     iter=67 wires=96387 overused=2 overuse=2 tmgfail=20 archfail=NA
+Info:     iter=68 wires=96377 overused=7 overuse=7 tmgfail=14 archfail=NA
+Info:     iter=69 wires=96383 overused=0 overuse=0 tmgfail=36 archfail=NA
+Info:     iter=70 wires=96387 overused=6 overuse=6 tmgfail=22 archfail=NA
+Info:     iter=71 wires=96392 overused=0 overuse=0 tmgfail=54 archfail=NA
+Info:     iter=72 wires=96378 overused=7 overuse=7 tmgfail=23 archfail=NA
+Info:     iter=73 wires=96385 overused=3 overuse=3 tmgfail=31 archfail=NA
+Info:     iter=74 wires=96386 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=75 wires=96392 overused=0 overuse=0 tmgfail=54 archfail=NA
+Info:     iter=76 wires=96381 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=77 wires=96384 overused=1 overuse=1 tmgfail=31 archfail=NA
+Info:     iter=78 wires=96392 overused=6 overuse=6 tmgfail=22 archfail=NA
+Info:     iter=79 wires=96396 overused=0 overuse=0 tmgfail=62 archfail=NA
+Info:     iter=80 wires=96383 overused=2 overuse=2 tmgfail=34 archfail=NA
+Info:     iter=81 wires=96389 overused=3 overuse=3 tmgfail=20 archfail=NA
+Info:     iter=82 wires=96383 overused=8 overuse=8 tmgfail=14 archfail=NA
+Info:     iter=83 wires=96383 overused=3 overuse=3 tmgfail=31 archfail=NA
+Info:     iter=84 wires=96391 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=85 wires=96392 overused=0 overuse=0 tmgfail=36 archfail=NA
+Info:     iter=86 wires=96384 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=87 wires=96387 overused=0 overuse=0 tmgfail=54 archfail=NA
+Info:     iter=88 wires=96395 overused=2 overuse=2 tmgfail=23 archfail=NA
+Info:     iter=89 wires=96391 overused=2 overuse=2 tmgfail=54 archfail=NA
+Info:     iter=90 wires=96381 overused=2 overuse=2 tmgfail=31 archfail=NA
+Info:     iter=91 wires=96377 overused=4 overuse=4 tmgfail=44 archfail=NA
+Info:     iter=92 wires=96389 overused=4 overuse=4 tmgfail=31 archfail=NA
+Info:     iter=93 wires=96393 overused=6 overuse=6 tmgfail=54 archfail=NA
+Info:     iter=94 wires=96392 overused=3 overuse=3 tmgfail=14 archfail=NA
+Info:     iter=95 wires=96390 overused=1 overuse=1 tmgfail=54 archfail=NA
+Info:     iter=96 wires=96404 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=97 wires=96401 overused=1 overuse=1 tmgfail=54 archfail=NA
+Info:     iter=98 wires=96390 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=99 wires=96388 overused=0 overuse=0 tmgfail=31 archfail=NA
+Info:     iter=100 wires=96398 overused=4 overuse=4 tmgfail=22 archfail=NA
+Info:     iter=101 wires=96400 overused=0 overuse=0 tmgfail=54 archfail=NA
+Info:     iter=102 wires=96393 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=103 wires=96393 overused=0 overuse=0 tmgfail=31 archfail=NA
+Info:     iter=104 wires=96401 overused=4 overuse=4 tmgfail=14 archfail=NA
+Info:     iter=105 wires=96403 overused=0 overuse=0 tmgfail=36 archfail=NA
+Info:     iter=106 wires=96393 overused=5 overuse=5 tmgfail=22 archfail=NA
+Info:     iter=107 wires=96398 overused=2 overuse=2 tmgfail=61 archfail=NA
+Info:     iter=108 wires=96398 overused=2 overuse=2 tmgfail=24 archfail=NA
+Info:     iter=109 wires=96403 overused=4 overuse=4 tmgfail=32 archfail=NA
+Info:     iter=110 wires=96392 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=111 wires=96390 overused=1 overuse=1 tmgfail=55 archfail=NA
+Info:     iter=112 wires=96398 overused=5 overuse=5 tmgfail=23 archfail=NA
+Info:     iter=113 wires=96398 overused=3 overuse=3 tmgfail=32 archfail=NA
+Info:     iter=114 wires=96393 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=115 wires=96394 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=116 wires=96397 overused=6 overuse=6 tmgfail=14 archfail=NA
+Info:     iter=117 wires=96403 overused=1 overuse=1 tmgfail=65 archfail=NA
+Info:     iter=118 wires=96393 overused=3 overuse=3 tmgfail=24 archfail=NA
+Info:     iter=119 wires=96389 overused=4 overuse=4 tmgfail=33 archfail=NA
+Info:     iter=120 wires=96388 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=121 wires=96389 overused=1 overuse=1 tmgfail=37 archfail=NA
+Info:     iter=122 wires=96390 overused=3 overuse=3 tmgfail=14 archfail=NA
+Info:     iter=123 wires=96387 overused=1 overuse=1 tmgfail=32 archfail=NA
+Info:     iter=124 wires=96397 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=125 wires=96396 overused=2 overuse=2 tmgfail=32 archfail=NA
+Info:     iter=126 wires=96390 overused=2 overuse=2 tmgfail=23 archfail=NA
+Info:     iter=127 wires=96390 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=128 wires=96390 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=129 wires=96390 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=130 wires=96392 overused=1 overuse=1 tmgfail=23 archfail=NA
+Info:     iter=131 wires=96390 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=132 wires=96393 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=133 wires=96393 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=134 wires=96394 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=135 wires=96392 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=136 wires=96398 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=137 wires=96397 overused=1 overuse=1 tmgfail=26 archfail=NA
+Info:     iter=138 wires=96391 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=139 wires=96392 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=140 wires=96393 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=141 wires=96393 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=142 wires=96394 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=143 wires=96390 overused=2 overuse=2 tmgfail=32 archfail=NA
+Info:     iter=144 wires=96395 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=145 wires=96393 overused=2 overuse=2 tmgfail=32 archfail=NA
+Info:     iter=146 wires=96399 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=147 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=148 wires=96397 overused=2 overuse=2 tmgfail=14 archfail=NA
+Info:     iter=149 wires=96392 overused=1 overuse=1 tmgfail=55 archfail=NA
+Info:     iter=150 wires=96396 overused=2 overuse=2 tmgfail=25 archfail=NA
+Info:     iter=151 wires=96403 overused=2 overuse=2 tmgfail=21 archfail=NA
+Info:     iter=152 wires=96382 overused=2 overuse=2 tmgfail=22 archfail=NA
+Info:     iter=153 wires=96383 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=154 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=155 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=156 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=157 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=158 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=159 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=160 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=161 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=162 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=163 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=164 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=165 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=166 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=167 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=168 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=169 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=170 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=171 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=172 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=173 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=174 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=175 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=176 wires=96384 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=177 wires=96384 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=178 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=179 wires=96397 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=180 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=181 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=182 wires=96401 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=183 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=184 wires=96385 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=185 wires=96385 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=186 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=187 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=188 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=189 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=190 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=191 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=192 wires=96385 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=193 wires=96385 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=194 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=195 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=196 wires=96386 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=197 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=198 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=199 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=200 wires=96384 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=201 wires=96384 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=202 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=203 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=204 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=205 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=206 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=207 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=208 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=209 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=210 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=211 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=212 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=213 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=214 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=215 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=216 wires=96385 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=217 wires=96385 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=218 wires=96399 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=219 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=220 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=221 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=222 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=223 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=224 wires=96384 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=225 wires=96384 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=226 wires=96399 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=227 wires=96397 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=228 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=229 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=230 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=231 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=232 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=233 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=234 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=235 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=236 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=237 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=238 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=239 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=240 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=241 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=242 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=243 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=244 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=245 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=246 wires=96401 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=247 wires=96399 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=248 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=249 wires=96386 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=250 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=251 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=252 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=253 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=254 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=255 wires=96399 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=256 wires=96384 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=257 wires=96384 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=258 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=259 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=260 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=261 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=262 wires=96401 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=263 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=264 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=265 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=266 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=267 wires=96399 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=268 wires=96385 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=269 wires=96385 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=270 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=271 wires=96397 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=272 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=273 wires=96386 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=274 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=275 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=276 wires=96385 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=277 wires=96385 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=278 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=279 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=280 wires=96387 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=281 wires=96387 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=282 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=283 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=284 wires=96385 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=285 wires=96385 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=286 wires=96399 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=287 wires=96397 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=288 wires=96386 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=289 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=290 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=291 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=292 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=293 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=294 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=295 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=296 wires=96387 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=297 wires=96387 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=298 wires=96401 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=299 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=300 wires=96386 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=301 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=302 wires=96401 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=303 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=304 wires=96384 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=305 wires=96384 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=306 wires=96399 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=307 wires=96397 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=308 wires=96386 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=309 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=310 wires=96401 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=311 wires=96399 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=312 wires=96386 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=313 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=314 wires=96400 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=315 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=316 wires=96384 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=317 wires=96384 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=318 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=319 wires=96398 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=320 wires=96386 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=321 wires=96386 overused=0 overuse=0 tmgfail=32 archfail=NA
+Info:     iter=322 wires=96400 overused=0 overuse=0 tmgfail=23 archfail=NA
+Info:     iter=323 wires=96398 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=324 wires=96385 overused=0 overuse=0 tmgfail=14 archfail=NA
+Info:     iter=325 wires=96385 overused=0 overuse=0 tmgfail=32 archfail=NA
