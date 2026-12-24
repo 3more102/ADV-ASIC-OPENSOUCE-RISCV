@@ -1,0 +1,28 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+ACCESS_POINTS_BEFORE 9409
+openroad: ./src/odb/src/db/dbTable.h:116: T* odb::dbTable<T>::getPtr(odb::dbId<T>) const [with T = odb::_dbITerm]: Assertion `p->_oid & DB_ALLOC_BIT' failed.
+Signal 6 received
+Stack trace:
+ 0# 0x000056144145DDAD in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+ 1# 0x00007F0BEA7E5D70 in /lib/x86_64-linux-gnu/libc.so.6
+ 2# 0x00007F0BEA83A51C in /lib/x86_64-linux-gnu/libc.so.6
+ 3# gsignal in /lib/x86_64-linux-gnu/libc.so.6
+ 4# abort in /lib/x86_64-linux-gnu/libc.so.6
+ 5# __assert_perror_fail in /lib/x86_64-linux-gnu/libc.so.6
+ 6# odb::dbAccessPoint::addSegment(odb::Rect const&, bool const&, bool const&) in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+ 7# 0x00005614418ED6AB in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+ 8# TclNRRunCallbacks in /lib/x86_64-linux-gnu/libtcl8.6.so
+ 9# 0x00007F0BEEF243A9 in /lib/x86_64-linux-gnu/libtcl8.6.so
+10# Tcl_EvalEx in /lib/x86_64-linux-gnu/libtcl8.6.so
+11# Tcl_Eval in /lib/x86_64-linux-gnu/libtcl8.6.so
+12# sta::sourceTclFile(char const*, bool, bool, Tcl_Interp*) in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+13# 0x000056144145E994 in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+14# Tcl_MainEx in /lib/x86_64-linux-gnu/libtcl8.6.so
+15# main in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
+16# 0x00007F0BEA7CFCA8 in /lib/x86_64-linux-gnu/libc.so.6
+17# __libc_start_main in /lib/x86_64-linux-gnu/libc.so.6
+18# _start in <WORKSPACE>/riscv-sequential-gate/physical/pkg/usr/bin/openroad
