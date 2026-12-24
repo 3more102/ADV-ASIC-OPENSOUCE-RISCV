@@ -44,5 +44,22 @@ def restore():
         shutil.copy2(src,tmp)
         if digest(tmp)!=row['sha256']:tmp.unlink();raise ValueError("Copy mismatch "+row['destination'])
         tmp.replace(dest)
+    for row in doc.get('spef_date_replacements',[]):
+        src=path(row['source']);dest=path(row['destination'])
+        if not src.is_file() or digest(src)!=row['source_sha256']:raise ValueError('Invalid SPEF source')
+        if dest.exists():
+            if digest(dest)!=row['sha256']:raise ValueError('Conflicting SPEF evidence')
+            continue
+        before=row['source_date'].encode();after=row['target_date'].encode()
+        if not before.startswith(b'*DATE ') or not after.startswith(b'*DATE ') or b'\n' in before+after:
+            raise ValueError('Unsafe SPEF date patch')
+        data=src.read_bytes()
+        if data.count(before)!=1:raise ValueError('Unexpected SPEF DATE')
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        tmp=dest.with_name(dest.name+'.restore_tmp')
+        tmp.write_bytes(data.replace(before,after,1))
+        if digest(tmp)!=row['sha256']:tmp.unlink();raise ValueError('SPEF date patch mismatch')
+        tmp.replace(dest)
     print(f'PASS {len(rows)} duplicate evidence paths restored/verified (identical SHA-256).')
+    print(f"PASS {len(doc.get('spef_date_replacements',[]))} exact SPEF DATE reconstruction(s).")
 if __name__=='__main__':restore()

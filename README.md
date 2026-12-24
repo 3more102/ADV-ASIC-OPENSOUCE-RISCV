@@ -23,7 +23,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Previous v20 manifest: 1,787 of 2,315 logical archive paths in its source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 528 larger generated/third-party or unsupported files omitted as identified in the manifest. All 38 selected original native PNG paths are present (27 unique images).
+Published: 1,869 of 2,414 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 545 larger generated/third-party or unsupported files omitted as identified in the manifest. New genuine OpenROAD PNG captures are retained. Complete private archive SHA-256 and compact restoration map are documented in the archive notes.
 
 ## Browse the project
 
