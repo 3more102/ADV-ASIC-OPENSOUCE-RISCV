@@ -1,0 +1,3 @@
+# 08:30 Cairo research trials
+- FPGA early result-enable: register the capture enable from the predecessor CALC1 or the accepted MEM/load handshake, select data with latched op_load. RTL 1563 retires/50016 values/12752 cycles, randomized 20000-cycle protocol miter, 32 reset & 10 invalid cases, mapped 50016 PASS. Native strict 200 route fails at 187.48 MHz; rejected.
+- ASIC same seven CTS dummy loads removed plus global/detailed rerouting of affected clock nets. Global 2535 MHz setup +8.467865 ps, hold -7.537929 ps, TNS 0. Detailed router was killed (exit 137) during repair iteration 1; last logged 50%, 60 violations. No final routed frequency. Rejected/incomplete. This is separate from the accepted unchanged-wire ECO.

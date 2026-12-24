@@ -1,0 +1,122 @@
+{
+  "accepted": true,
+  "peak_mhz": 2536,
+  "setup_ps": 0.020928,
+  "hold_ps": 3.084671,
+  "tns_ps": 0,
+  "next_fail_mhz": 2537,
+  "next_fail_setup_ps": -0.134504,
+  "next_fail_tns_ps": -0.293862,
+  "technology": "Predictive ASAP7 mixed-VT TT, route-preserving removal of seven output-disconnected CTS dummy load cells; not fresh DRT, no full foundry signoff / LVS / PDN / MCMM / fabrication",
+  "prior_native_drt_preserved_route": 0,
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unannotated_unloaded": 90,
+  "partially_unannotated": 0,
+  "constant_outputs": [
+    "mem_addr[0]",
+    "mem_addr[1]"
+  ],
+  "fixed_constraints": {
+    "io_max_ps": 200,
+    "io_min_ps": 80,
+    "clock_uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "removed_dummy_instances": [
+    "clkload2",
+    "clkload75",
+    "clkload80",
+    "clkload81",
+    "clkload83",
+    "clkload85",
+    "clkload87"
+  ],
+  "pins": 172,
+  "prior_instances": 8800,
+  "remaining_instances": 8793,
+  "route_geometry": "DEF token-exact except removed seven components and their input terminals; GDS top polygons XOR empty, seven placements removed, no added placements; wire stubs retained",
+  "native_sha256": {
+    "routed.odb": "2e56761b087cc6f2d129eb55611b38d910388bc0204ed184a431cb031dc8a828",
+    "routed.def": "b0ab1482d34e495951e9cadde0b19e0c4210515f5483e24619998f275fb23b69",
+    "routed.v": "17ee219cd1abc18641e01b86ddd2ecee541f6fa6ac7bd0361ec12ebdafb0d87b",
+    "routed.spef": "92a02faa14c0d9106a618f5a379da165e40338d983b3a0724ff9d2b5fd353f87"
+  },
+  "replay_sha256": {
+    "routed.odb": "2e56761b087cc6f2d129eb55611b38d910388bc0204ed184a431cb031dc8a828",
+    "routed.def": "b0ab1482d34e495951e9cadde0b19e0c4210515f5483e24619998f275fb23b69",
+    "routed.v": "17ee219cd1abc18641e01b86ddd2ecee541f6fa6ac7bd0361ec12ebdafb0d87b",
+    "routed.spef": "a31aa7d390b090cd07ba24db37f760e71c3b924630af389d868bafa215d4862a"
+  },
+  "mapped_retirements": 1563,
+  "mapped_values": 50016,
+  "mapped_cycles": 17628,
+  "replay_mapped_values": 50016,
+  "critical_max": {
+    "from": "_12435_",
+    "to": "fault",
+    "arrival_ps": 144.300842
+  },
+  "critical_min": {
+    "from": "_12156_",
+    "to": "_12059_"
+  },
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "5b3f1332307d96de2c76b9d8b269317f3e7f760939ad22a6cb6e0bc91f4d4e3d",
+    "lvt_area_um2": 47.93904,
+    "slvt_area_um2": 172.88963999999999,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "gds_geometry": {
+    "scope": "same top-level routed-layer polygons, only seven dummy cell placements removed; no full deck or LVS",
+    "top_level_shape_xor_layers": [],
+    "old_instances": 107024,
+    "new_instances": 107017,
+    "removed_master_counts": {
+      "BUFx2_ASAP7_75t_L": 6,
+      "BUFx8_ASAP7_75t_L": 1
+    },
+    "added_instances": 0,
+    "removed_placements": [
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "m0 *1 159624,241920",
+        "count": 1
+      },
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "r0 *1 128304,237600",
+        "count": 1
+      },
+      {
+        "master": "BUFx8_ASAP7_75t_L",
+        "transform": "m0 *1 129600,211680",
+        "count": 1
+      },
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "m0 *1 134352,203040",
+        "count": 1
+      },
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "r0 *1 179928,209520",
+        "count": 1
+      },
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "r0 *1 139752,181440",
+        "count": 1
+      },
+      {
+        "master": "BUFx2_ASAP7_75t_L",
+        "transform": "r0 *1 106488,226800",
+        "count": 1
+      }
+    ]
+  }
+}

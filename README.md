@@ -7,7 +7,7 @@
 | Implementation | Native tool result | Scope |
 |---|---:|---|
 | Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
-| Predictive ASAP7 ASIC | **2.532 GHz** (hold-margin companion ECO) | Fixed I/O and pins; four route-preserving master changes after clock-leaf ECO. Setup +0.118239 ps unchanged, hold +2.969527 ps (14.7×), TNS 0; 2.533 GHz fails. Independent ECO/RCX replay exact, inherited native DRT0, supplemental/electrical zero, mapped simulation PASS. Not full foundry signoff. |
+| Predictive ASAP7 ASIC | **2.536 GHz** (route-preserving CTS dummy ECO) | Fixed I/O and pins; seven output-disconnected CTS dummy cells removed; 172 ports and remaining 8793 placements unchanged, GDS top route polygon XOR empty. Setup +0.020928 ps, hold +3.084671 ps, TNS 0; 2.537 GHz fails. Independent ECO/RCX replay exact, inherited DRT0, supplemental/electrical zero, mapped simulation PASS. Not full foundry signoff. |
 | XC7Z020CLG400-1 FPGA | **196.5022583 MHz** | Strict 196.001556 MHz constraint passes, seed 2/timing weight 45; independent FASM/SDF/routed JSON/report exact; 4,435/4,435 internal timing points. No board measurement. |
 
 The earlier fresh 2.477 GHz ASAP7 design adds DECODE and isolated READY output, with 32 PC output flip-flops; the 2.500 GHz ECO preserves its routing and logic. Both final ECO mapped simulations pass 1,563 retirements, 50,016 architectural values, and 17,628 cycles. 92 Liberty/LEF/GDS signal-geometry pairs match except threshold implants; targeted VT.AUX.2 overlap zero. No full GDS rule deck or independently rebuilt full PnR claimed. The FPGA captures inputs speculatively within FETCH/MEM while preserving accepted-handshake transitions; mapped state and 20,000-cycle randomized miter pass, with native SDF critical route arcs totaling 4.239 ns and total path 5.089 ns.
@@ -19,12 +19,13 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
 - [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
 - [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
-- [Latest ASAP7 2.532 GHz hold-margin ECO](ASIC/asap7_hold_margin_2532/) and [independent replay](Verification/asap7_hold_margin_2532_replay/).
+- [Latest ASAP7 2.536 GHz CTS dummy-load ECO](ASIC/asap7_dummy_load_2536/) and [independent replay](Verification/asap7_dummy_load_2536_replay/).
+- [Prior ASAP7 2.532 GHz hold-margin ECO](ASIC/asap7_hold_margin_2532/) and [independent replay](Verification/asap7_hold_margin_2532_replay/).
 - [Prior ASAP7 2.532 GHz clock-leaf ECO](ASIC/asap7_leaf_rebalance_2532/) and [independent reroute](Verification/asap7_leaf_rebalance_2532_replay/); [FPGA 196 evidence](FPGA/spec_capture/native196/).
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 2,581 of 3,592 logical archive paths, plus this README and public manifest. 1,011 omissions are documented; all raw data kept in complete private archive.
+Published: 2,665 of 3,717 logical archive paths, plus this README and public manifest. 1,052 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -48,5 +49,5 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Current full data archive (2532 MHz, unchanged)
-490,227,514 bytes, SHA-256 `a6b7f7fab7ca8e9f96b0a0d20105de2e1bd00406a20ffb99c9af94f0a18cf1b7`; 3,591 logical SHA-256 entries, 129 reference-dictionary deltas, 540 exact duplicate paths and nine exact historical gzip reconstructions. [Three new rejected experiments](Research_history/20261224_0800/TRIALS.md) are included for reproducibility. Accepted 2.532 GHz ASIC, 196.502 MHz FPGA and five-page PDF unchanged. Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`; original data retained in the complete private archive.
+## Current full data archive (2536 MHz)
+494,129,434 bytes, SHA-256 `a88dd25c181416f41ec363d70b003d3501ffe697fe61beba0ec649dc94a421e3`; 3,716 logical SHA-256 entries, 149 reference-dictionary deltas, 598 exact duplicate paths and ten exact historical gzip reconstructions. [Rejected experiments](Research_history/20261224_0830/TRIALS.md) are retained separately. The five-page PDF includes the best accepted results. Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`, and `python Scripts/verify_2536_dummy.py`. No fabricated silicon, board measurements, full foundry signoff or full independent PnR. All raw data retained in the complete private archive.
