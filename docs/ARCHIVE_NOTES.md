@@ -2,6 +2,10 @@
 **Omar Islam | NANENG 501/439 | December 23, 2026**
 
 ## Latest accepted results (24 December 2026)
+- **2.522 GHz ASAP7** after final M4 EOL repair on exact pre-repair candidate. Independent native final repair route DRT 91→4→4→0, exact ODB/DEF/V and SPEF except DATE; supplemental DRC zero, electrical zero, 97 unloaded and zero partial, two low-aligned constant outputs. 2522 setup +0.136488 ps, hold +0.203754 ps, TNS 0; 2523 MHz fails -0.020692 ps. Both mapped 1563/50016/17628 PASS. Prior 2522 pre-repair candidate is explicitly rejected (four supplemental DRC markers); all data retained. FPGA unchanged. No full flow replay, foundry signoff or silicon. Script Scripts/replay_2522_eol.sh.
+- Full private archive 501,076,810 bytes, SHA-256 4d57aaa1a1519500a842f33ed5837ba9c056cc18609dd1b12a6f9476915b8315; 2,831 logical hashes, 562 members in seven payloads, 241 exact duplicates and eight SPEF DATE reconstructions.
+
+### Previous results (retained)
 - Predictive ASAP7 **2.517 GHz** after resizing three clock leaf buffers and shifting one adjacent cell 108 DBU; 172 pins and all 8,800 instances retained. Native and exact independent DRT 69→0; extracted setup +0.097103 ps, hold +1.168385 ps, TNS 0; 2.518 GHz fails. Direct DRC/electrical zero, 97 physically unloaded drivers and zero partial annotation; scoped GDS VT.AUX.2 zero. Both mapped runs 1,563 retirements, 50,016 values, 17,628 cycles. No full foundry signoff, MCMM, LVS, PDN or silicon. See Scripts/replay_2517.sh. FPGA unchanged at 196.5022583 MHz.
 - Full data archive: 511,484,788 bytes; SHA-256 f2b86ce1507224607123350c9015c4490cda9237ab49be308130a655247042c2; 2,514 logical file hashes, 485 payload members, 234 duplicate destinations, two exact SPEF DATE patches. Restore via Scripts/restore_duplicate_evidence.py.
 

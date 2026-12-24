@@ -1,0 +1,210 @@
+{
+  "accepted": true,
+  "technology": "ASAP7 predictive mixed VT TT; independent final EOL repair from exact pre-repair checkpoint, not full flow replay/silicon",
+  "peak_mhz": 2522,
+  "setup_ps": 0.136488,
+  "hold_ps": 0.203754,
+  "tns_ps": 0,
+  "next_fail_mhz": 2523,
+  "next_fail_setup_ps": -0.020692,
+  "native_drt": 0,
+  "native_drt_iterations": [
+    91,
+    4,
+    4,
+    0
+  ],
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unannotated_unloaded": 97,
+  "partially_unannotated": 0,
+  "constant_outputs": [
+    "mem_addr[0]",
+    "mem_addr[1]"
+  ],
+  "fixed_constraints": {
+    "io_max_ps": 200,
+    "io_min_ps": 80,
+    "clock_uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "placement": {
+    "pin_section_exact": true,
+    "instances": 8800,
+    "changed_components": {
+      "_05470_": [
+        "AO32x1_ASAP7_75t_R + PLACED ( 39204 48870 ) FS",
+        "AO32x1_ASAP7_75t_R + PLACED ( 39204 48600 ) N"
+      ],
+      "_05516_": [
+        "INVx1_ASAP7_75t_R + PLACED ( 34074 49410 ) FS",
+        "INVx1_ASAP7_75t_R + PLACED ( 34452 49410 ) FS"
+      ],
+      "_07365_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 10962 34020 ) N",
+        "AND2x2_ASAP7_75t_L + PLACED ( 10962 34020 ) N"
+      ],
+      "_07366_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 12312 34290 ) FS",
+        "AND2x2_ASAP7_75t_L + PLACED ( 12312 34290 ) FS"
+      ],
+      "_07368_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 11394 34020 ) N",
+        "AND2x2_ASAP7_75t_L + PLACED ( 11394 34020 ) N"
+      ],
+      "_07878_": [
+        "AO21x2_ASAP7_75t_L + PLACED ( 45954 52110 ) FS",
+        "AO21x2_ASAP7_75t_L + PLACED ( 46062 52110 ) FS"
+      ],
+      "_08626_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 36018 45090 ) FS",
+        "AND2x2_ASAP7_75t_R + PLACED ( 36126 45090 ) FS"
+      ],
+      "_08645_": [
+        "AND3x1_ASAP7_75t_R + PLACED ( 40716 46980 ) N",
+        "AND3x1_ASAP7_75t_R + PLACED ( 41040 46980 ) N"
+      ],
+      "_08646_": [
+        "AO21x1_ASAP7_75t_R + PLACED ( 41040 46980 ) N",
+        "AO21x1_ASAP7_75t_R + PLACED ( 41364 46980 ) N"
+      ],
+      "_08704_": [
+        "AND2x2_ASAP7_75t_R + PLACED ( 27000 56700 ) N",
+        "AND2x2_ASAP7_75t_L + PLACED ( 27000 56700 ) N"
+      ],
+      "_10193_": [
+        "AO21x1_ASAP7_75t_R + PLACED ( 33642 49410 ) FS",
+        "AO21x1_ASAP7_75t_R + PLACED ( 33642 49140 ) N"
+      ],
+      "_12123_": [
+        "DFFHQx4_ASAP7_75t_SL + PLACED ( 38448 44010 ) FS",
+        "DFFHQx4_ASAP7_75t_SL + PLACED ( 38448 48870 ) FS"
+      ],
+      "_13393_": [
+        "DFFHQx4_ASAP7_75t_SL + PLACED ( 33804 45090 ) FS",
+        "DFFHQx4_ASAP7_75t_SL + PLACED ( 33804 49680 ) N"
+      ],
+      "clkbuf_leaf_39_clk": [
+        "BUFx8_ASAP7_75t_L + SOURCE TIMING + PLACED ( 27108 57510 ) FS",
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 27108 57510 ) FS"
+      ],
+      "clkbuf_leaf_40_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 27432 52110 ) FS",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 27432 52110 ) FS"
+      ],
+      "clkbuf_leaf_49_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 35262 45090 ) FS",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 35262 45090 ) FS"
+      ],
+      "clkbuf_leaf_50_clk": [
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 39852 46980 ) N",
+        "BUFx16f_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 39852 46980 ) N"
+      ],
+      "clkbuf_leaf_52_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 33804 49680 ) N",
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 33804 49410 ) FS"
+      ],
+      "clkbuf_leaf_58_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 41094 54000 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 41094 54000 ) N"
+      ],
+      "clkbuf_leaf_59_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 45198 52110 ) FS",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 45198 52110 ) FS"
+      ],
+      "clkbuf_leaf_60_clk": [
+        "BUFx8_ASAP7_75t_L + SOURCE TIMING + PLACED ( 47412 55350 ) FS",
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 47412 55350 ) FS"
+      ]
+    },
+    "netlist_master_changes": {
+      "_07365_": [
+        "AND2x2_ASAP7_75t_R",
+        "AND2x2_ASAP7_75t_L"
+      ],
+      "_07366_": [
+        "AND2x2_ASAP7_75t_R",
+        "AND2x2_ASAP7_75t_L"
+      ],
+      "_07368_": [
+        "AND2x2_ASAP7_75t_R",
+        "AND2x2_ASAP7_75t_L"
+      ],
+      "_08704_": [
+        "AND2x2_ASAP7_75t_R",
+        "AND2x2_ASAP7_75t_L"
+      ],
+      "clkbuf_leaf_39_clk": [
+        "BUFx8_ASAP7_75t_L",
+        "BUFx8_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_40_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_49_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_50_clk": [
+        "BUFx12_ASAP7_75t_SL",
+        "BUFx16f_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_58_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_59_clk": [
+        "BUFx8_ASAP7_75t_SL",
+        "BUFx12_ASAP7_75t_SL"
+      ],
+      "clkbuf_leaf_60_clk": [
+        "BUFx8_ASAP7_75t_L",
+        "BUFx8_ASAP7_75t_SL"
+      ]
+    },
+    "netlist_only_master_changes": true
+  },
+  "native_sha256": {
+    "routed.odb": "edeaee30180b076abbce1efd4cdf84a7f3c25866e18f05b50cbf6b7a18f2a980",
+    "routed.def": "0118d532bfab73f728ee32a82922fc232c9724794337a85935ca0ee00feb4440",
+    "routed.v": "1d20e2ef027c0f96d535c4da49becd004c1eb0168c00da757dc7c55a6d2992fb",
+    "routed.spef": "7aeeba9607871de073e83c873bd1d67bec6297ff30489124fe99011d2106bd3d"
+  },
+  "replay_sha256": {
+    "routed.odb": "edeaee30180b076abbce1efd4cdf84a7f3c25866e18f05b50cbf6b7a18f2a980",
+    "routed.def": "0118d532bfab73f728ee32a82922fc232c9724794337a85935ca0ee00feb4440",
+    "routed.v": "1d20e2ef027c0f96d535c4da49becd004c1eb0168c00da757dc7c55a6d2992fb",
+    "routed.spef": "6055ef64578ad9b7ca711087bdc5d571f7d575bed3c051915ba8b248299933c4"
+  },
+  "mapped_values": 50016,
+  "mapped_retirements": 1563,
+  "mapped_cycles": 17628,
+  "replay_mapped_values": 50016,
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "529b129675fb1e06e5747031f477748c3bb361700335be62157510b0a1568d13",
+    "lvt_area_um2": 47.63286,
+    "slvt_area_um2": 173.7207,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "critical_path": {
+    "from": "_12092_",
+    "to": "mem_wstrb[1]",
+    "arrival_ps": 146.374222
+  },
+  "base_checkpoint": "ASIC/asap7_output_clock_2522/routed.odb",
+  "base_sha256": "e7e865c714bf53a14edec762f437a4110ce31ed1660bbb15ed2e41c2a77d3567",
+  "native_dir": "ASIC/asap7_eol_closed_2522",
+  "replay_dir": "Verification/asap7_eol_closed_2522_replay",
+  "repair_net": "_01872_",
+  "temporary_M4_obstruction_dbu": [
+    30693,
+    58696,
+    30741,
+    58736
+  ]
+}
