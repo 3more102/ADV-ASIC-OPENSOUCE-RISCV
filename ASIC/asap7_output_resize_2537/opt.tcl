@@ -1,0 +1,42 @@
+set_thread_count 1
+set plat [file normalize multiVT]
+foreach f [lsort [glob $plat/lib/NLDM/*]] {read_liberty $f}
+read_db fresh.odb
+read_sdc flow.sdc
+create_clock -name clk -period [expr {1e6/2536}] [get_ports clk]
+set_clock_uncertainty 50 [get_clocks clk]
+set_propagated_clock [all_clocks]
+source $plat/setRC.tcl
+set db [ord::get_db];set b [ord::get_db_block]
+set orig [dict create]
+foreach i [$b getInsts] {dict set orig [$i getName] [list [$i getLocation] [$i getOrient] [[$i getMaster] getName]]}
+foreach {n drive} {52 12 39 10 66 10 64 12 59 10 58 10 35 10} {
+ set name clkbuf_leaf_${n}_clk
+ set i [$b findInst $name];set dest [$db findMaster BUFx${drive}_ASAP7_75t_SL]
+ if {$dest eq "NULL"} {error "missing $name"}
+ puts "CHANGE_MASTER $name [[$i getMaster] getName] [$dest getName]"
+ if {![$i swapMaster $dest]} {error "swap failed"}
+}
+detailed_placement -max_displacement {2 2}
+check_placement -verbose
+set affected [dict create];set moved 0
+foreach i [$b getInsts] {
+ set now [list [$i getLocation] [$i getOrient] [[$i getMaster] getName]]
+ if {$now eq [dict get $orig [$i getName]]} {continue}
+ incr moved
+ puts "CHANGED [$i getName] [dict get $orig [$i getName]] -> $now"
+ foreach t [$i getITerms] {set n [$t getNet];if {$n ne "NULL"} {dict set affected [$n getName] $n}}
+}
+puts "CHANGED_INSTANCES $moved NETS [dict size $affected]"
+dict for {name n} $affected {set w [$n getWire];if {$w ne "NULL"} {odb::dbWire_destroy $w}}
+write_db changed.odb
+set_routing_layers -signal M2-M7 -clock M4-M7
+global_route -allow_congestion -guide_file changed.guide
+estimate_parasitics -global_routing
+report_worst_slack -max -digits 6
+report_worst_slack -min -digits 6
+report_tns -digits 6
+write_db changed_global.odb
+write_def changed_global.def
+write_verilog changed_global.v
+exit
