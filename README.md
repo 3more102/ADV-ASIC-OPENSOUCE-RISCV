@@ -25,7 +25,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 4,003 of 5,544 logical archive paths, plus this README and public manifest. 1,541 omissions are documented; all raw data kept in complete private archive.
+Published: 4,166 of 5,746 logical archive paths, plus this README and public manifest. 1,580 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -49,10 +49,10 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Current full data archive — actual SS 2243 MHz; nominal 2536 MHz unchanged
+## Current full data archive — actual SS 2276 MHz; nominal 2536 MHz unchanged
 
-496,863,959 bytes; SHA-256 `35e963fa2e5c298870a4d3da17889704dda6cb02f35a0342527b606e1cfa673c`; 5,543 SHA-256 entries. All original evidence retained with exact reference-dictionary and screenshot restoration.
+497,409,525 bytes; SHA-256 `cb1ac8f207d7f3e75f3f56560475add68bc06e38ecd6c11f7e63c872808bebd8`; 5,745 SHA-256 entries. All original evidence retained with exact reference-dictionary and screenshot restoration.
 
-24 further exact same-family VT swaps on the prior 2235 MHz companion preserve signal geometry. Nominal TT 2.536 GHz (+0.004066 ps setup, +3.071529 ps hold) and artificial ±2% early/late 2.517 GHz (+0.094300/+0.676556 ps) both pass. Actual official SS Liberty (0.63 V, 100°C) **2.243 GHz** passes +0.196065 ps setup and +10.657531 ps hold, TNS0; 2.244 fails setup -0.002665 ps. Actual FF at2243 hold remains -10.342699 ps, 268 negative endpoints, aggregate rounded negative endpoint slack worsens -911.265037 to -947.028567 ps. Earlier 2206 companion retains better count 267. Same nominal RC, no full MCMM or fabricated silicon. 8793 instances/145 types bound, independent ODB/DEF/V exact and SPEF DATE only, 50,016 architectural values PASS twice. Supplemental/electrical checks clean, DRT0 inherited, GDS top XOR zero and scoped VT.AUX.2 zero, 98 Liberty/LEF/GDS model contracts. Targeted 101-buffer AP-free hold-repair trial pre-route mapped PASS but DRT stuck with 23 markers and timed out; not accepted. FPGA unchanged at 196.502 MHz.
+34 further exact same-family VT swaps on the 2243 MHz companion preserve signal geometry. Nominal TT 2.536 GHz (+0.004066 ps setup, +3.071529 ps hold) and artificial ±2% early/late 2.517 GHz (+0.094300/+0.676556 ps) both pass. Actual official SS Liberty (0.63 V, 100°C) **2.276 GHz** passes +0.045519 ps setup and +10.657531 ps hold, TNS0; 2.277 fails setup -0.147438 ps. Actual FF at2276 hold remains -10.342699 ps, 268 negative endpoints, aggregate rounded negative endpoint slack improves only slightly (-947.028567 to -946.957636 ps); earlier 2206 companion retains better count267. Same nominal RC, no full MCMM or fabricated silicon. 8793 instances/144 types bound, independent ODB/DEF/V exact and SPEF DATE only, 50,016 architectural values PASS twice. Supplemental/electrical checks clean, DRT0 inherited, top GDS XOR zero and scoped VT.AUX.2 zero, 98 Liberty/LEF/GDS model contracts. FPGA free-running result capture passes functional checks but strict200 fails186.706 MHz; accepted FPGA unchanged196.502 MHz. 
 
-[Latest SS companion](ASIC/asap7_corner_2243/), [independent evidence](Verification/20261224_1200_asap7_corner2243_Evidence.json), [new trials](Research_history/20261224_1200/TRIALS.md). Restore exact private archive with Scripts/restore_duplicate_evidence.py, GNU gzip 1.13, zstd and exact PNG recipe before verifying all SHA-256 entries.
+[Latest SS companion](ASIC/asap7_corner_2276/), [independent evidence](Verification/20261224_1230_asap7_corner2276_Evidence.json), [new trials](Research_history/20261224_1230/TRIALS.md). Restore exact private archive with Scripts/restore_duplicate_evidence.py, GNU gzip 1.13, zstd and exact PNG recipe before verifying all SHA-256 entries.
