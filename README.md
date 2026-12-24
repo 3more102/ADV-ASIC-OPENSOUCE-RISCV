@@ -19,6 +19,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
 - [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
 - [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
+- [Separate fresh 12-buffer hold companion](ASIC/asap7_hold12_2538/) and [independent replay](Verification/asap7_hold12_2538_replay/).
 - [Latest ASAP7 2.538 GHz fresh clock margin ECO](ASIC/asap7_margin_resize_2538/) and [independent replay](Verification/asap7_margin_resize_2538_replay/).
 - [Prior ASAP7 2.536 GHz CTS dummy-load ECO](ASIC/asap7_dummy_load_2536/) and [independent replay](Verification/asap7_dummy_load_2536_replay/).
 - [Prior ASAP7 2.532 GHz hold-margin ECO](ASIC/asap7_hold_margin_2532/) and [independent replay](Verification/asap7_hold_margin_2532_replay/).
@@ -26,7 +27,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 4,719 of 6,507 logical archive paths, plus this README and public manifest. 1,788 omissions are documented; all raw data kept in complete private archive.
+Published: 4,971 of 6,849 logical archive paths, plus this README and public manifest. 1,878 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -50,10 +51,14 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Current full data archive — fresh TT2538 / actual SS2281 / artificial stress2520
+## Current full data archive — TT2538 / actual SS2281 / targeted FF hold repair
 
-510,363,101 bytes; SHA-256 `a43add6c2438a28c8ca3b7e8f4f4c1c78d067ec1ad3c19cecdeadaca9734a478`; 6,506 logical SHA-256 entries. All original evidence retained.
+517,133,361 bytes; SHA-256 `76b90e3ddb2195590e4b03ec5a71e00ff52397a452fef9b1412e5cd21b22dc45`; 6,848 logical SHA-256 entries. All original evidence retained.
 
-Two additional clock-leaf drive changes after clean exact DEF import; no displacement, exact 8793 terminal maps and 172 pins. Native and independent fresh detailed route DRT15→0, exact ODB/DEF/V and SPEF DATE only. **TT2.538 GHz** +0.078743/+3.384765 ps, TNS0, 2.539 fails. **SS2.281 GHz** +0.053180/+11.572049 ps, TNS0, 2.282 fails. Same route explicit artificial ±2% stress **2.520 GHz** +0.014488/+0.993039 ps, TNS0, 2.521 fails. Actual FF hold -10.769205 ps (265 negative endpoints; sum -968.608604 ps), remains open. Previous separate margin companion worst FF -9.926074 ps and prior robust routes retained; no full MCMM, same nominal RC, no full foundry signoff or silicon. Both mapped 50,016 architectural values, 8793/145 actual type bindings, 99 cell contracts, native/direct DRC/electrical clean, exact GDS recursive layer XOR and scoped VT.AUX.2 zero. FPGA best 196.5022583 MHz unchanged; replayed five-anchor trial fails strict197.005508 at186.081131, full endpoint audit and logical PASS, not accepted.
+The accepted prior fresh clock margin route remains the peak TT2.538 GHz, SS2.281 GHz, artificial ±2% stress2.520 GHz. A **separate fresh targeted 12-D-buffer companion** retains TT2.538 GHz setup +0.063741 ps/hold +4.686821 ps, TNS0 and SS2.281 GHz +0.034042/+11.499482 ps TNS0. Next 2.539/2.282 GHz fail setup. FF worst hold -9.026627 ps with 253 negative endpoints vs prior −10.769205 ps/265, sum of rounded negative endpoint slacks -851.875703 ps vs −968.608604. FF hold remains open. Companion artificial ±2% stress peak 2.519 GHz; 2.520 fails by −0.000833 ps. Previous separate 2.520 route retained. No full MCMM, full foundry signoff/silicon.
 
-[Fresh routed peak](ASIC/asap7_margin_resize_2538/), [evidence](Verification/20261224_1400_asap7_margin_resize2538_Evidence.json), [prior fresh peak](ASIC/asap7_output_resize_2537/), [prior margin companion](ASIC/asap7_corner_2277/), [trials](Research_history/20261224_1400/TRIALS.md). Exact original native PNG bytes reconstructed with pinned filtered-stream reference deltas. Restore before SHA checks.
+Fresh detailed routing DRT47→0, independent native route ODB/DEF/V exact, SPEF DATE only; 12 exclusive single-pin noninverting buffers collapse to original 8793 instance maps, all 172 pin entries exact, one old cell moved, actual 8805/145 corner bindings; 99 Liberty/LEF/GDS cell geometry checks, zero direct/electrical/scoped VT.AUX.2 markers, 90 unloaded/zero partial, both mapped 1,563 retires and 50,016 register values, all recursive layer XOR empty.
+
+FPGA accepted 196.5022583 MHz unchanged: 34-LUT conditional substitution and same-cycle branch-retime experiments mapped correctly but fail strict200 at 190.766876/188.857407 MHz respectively. These and nonphysical FF clock screens are archived as trials, not improvements.
+
+[Peak route](ASIC/asap7_margin_resize_2538/), [new hold companion](ASIC/asap7_hold12_2538/), [evidence](Verification/20261224_1430_asap7_hold12_2538_Evidence.json), [trials](Research_history/20261224_1430/TRIALS.md). Exact original native PNG bytes reconstructed with pinned filtered-stream reference deltas. Restore before SHA checks.
