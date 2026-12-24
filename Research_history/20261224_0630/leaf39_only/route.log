@@ -1,0 +1,933 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 3 thread(s).
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] <RUN_DIR>/leaf39_only/multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     21
+Number of macros:     636
+Number of vias:       9
+Number of viarulegen: 11
+
+[INFO DRT-0150] Reading design.
+[WARNING DRT-0120] Large net _01872_ has 143 pins which may impact routing performance. Consider optimization.
+[WARNING DRT-0120] Large net _01889_ has 150 pins which may impact routing performance. Consider optimization.
+
+Design:                   riscv_core
+Die area:                 ( 0 0 ) ( 64000 64000 )
+Number of track patterns: 32
+Number of DEF vias:       0
+Number of components:     8800
+Number of terminals:      172
+Number of snets:          0
+Number of nets:           8771
+
+[INFO DRT-0167] List of default vias:
+  Layer V1
+    default via: VIA12
+  Layer V2
+    default via: VIA23
+  Layer V3
+    default via: VIA34
+  Layer V4
+    default via: VIA45
+  Layer V5
+    default via: VIA56
+  Layer V6
+    default via: VIA67
+  Layer V7
+    default via: VIA78
+  Layer V8
+    default via: VIA89
+  Layer V9
+    default via: VIA9Pad
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+[INFO DRT-0164] Number of unique instances = 359.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0024]   Complete Active.
+[INFO DRT-0024]   Complete V0.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete M2.
+[INFO DRT-0024]   Complete V2.
+[INFO DRT-0024]   Complete M3.
+[INFO DRT-0024]   Complete V3.
+[INFO DRT-0024]   Complete M4.
+[INFO DRT-0024]   Complete V4.
+[INFO DRT-0024]   Complete M5.
+[INFO DRT-0024]   Complete V5.
+[INFO DRT-0024]   Complete M6.
+[INFO DRT-0024]   Complete V6.
+[INFO DRT-0024]   Complete M7.
+[INFO DRT-0024]   Complete V7.
+[INFO DRT-0024]   Complete M8.
+[INFO DRT-0024]   Complete V8.
+[INFO DRT-0024]   Complete M9.
+[INFO DRT-0024]   Complete V9.
+[INFO DRT-0024]   Complete Pad.
+[INFO DRT-0033] Active shape region query size = 0.
+[INFO DRT-0033] V0 shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 226948.
+[INFO DRT-0033] V1 shape region query size = 23246.
+[INFO DRT-0033] M2 shape region query size = 7921.
+[INFO DRT-0033] V2 shape region query size = 0.
+[INFO DRT-0033] M3 shape region query size = 0.
+[INFO DRT-0033] V3 shape region query size = 0.
+[INFO DRT-0033] M4 shape region query size = 0.
+[INFO DRT-0033] V4 shape region query size = 0.
+[INFO DRT-0033] M5 shape region query size = 172.
+[INFO DRT-0033] V5 shape region query size = 0.
+[INFO DRT-0033] M6 shape region query size = 0.
+[INFO DRT-0033] V6 shape region query size = 0.
+[INFO DRT-0033] M7 shape region query size = 0.
+[INFO DRT-0033] V7 shape region query size = 0.
+[INFO DRT-0033] M8 shape region query size = 0.
+[INFO DRT-0033] V8 shape region query size = 0.
+[INFO DRT-0033] M9 shape region query size = 0.
+[INFO DRT-0033] V9 shape region query size = 0.
+[INFO DRT-0033] Pad shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2063 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0079]   Complete 200 unique inst patterns.
+[INFO DRT-0079]   Complete 300 unique inst patterns.
+[INFO DRT-0081]   Complete 359 unique inst patterns.
+[INFO DRT-0084]   Complete 8787 groups.
+#scanned instances     = 8800
+#unique  instances     = 359
+#stdCellGenAp          = 11134
+#stdCellValidPlanarAp  = 143
+#stdCellValidViaAp     = 9279
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 32075
+#instTermValidViaApCnt = 0
+#macroGenAp            = 0
+#macroValidPlanarAp    = 0
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:01:34, elapsed time = 00:00:31, memory = 496.92 (MB), peak = 496.23 (MB)
+
+[INFO DRT-0157] Number of guides:     89606
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 118 STEP 540 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 118 STEP 540 ;
+[INFO DRT-0028]   Complete Active.
+[INFO DRT-0028]   Complete V0.
+[INFO DRT-0028]   Complete M1.
+[INFO DRT-0028]   Complete V1.
+[INFO DRT-0028]   Complete M2.
+[INFO DRT-0028]   Complete V2.
+[INFO DRT-0028]   Complete M3.
+[INFO DRT-0028]   Complete V3.
+[INFO DRT-0028]   Complete M4.
+[INFO DRT-0028]   Complete V4.
+[INFO DRT-0028]   Complete M5.
+[INFO DRT-0028]   Complete V5.
+[INFO DRT-0028]   Complete M6.
+[INFO DRT-0028]   Complete V6.
+[INFO DRT-0028]   Complete M7.
+[INFO DRT-0028]   Complete V7.
+[INFO DRT-0028]   Complete M8.
+[INFO DRT-0028]   Complete V8.
+[INFO DRT-0028]   Complete M9.
+[INFO DRT-0028]   Complete V9.
+[INFO DRT-0028]   Complete Pad.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0035]   Complete Active (guide).
+[INFO DRT-0035]   Complete V0 (guide).
+[INFO DRT-0035]   Complete M1 (guide).
+[INFO DRT-0035]   Complete V1 (guide).
+[INFO DRT-0035]   Complete M2 (guide).
+[INFO DRT-0035]   Complete V2 (guide).
+[INFO DRT-0035]   Complete M3 (guide).
+[INFO DRT-0035]   Complete V3 (guide).
+[INFO DRT-0035]   Complete M4 (guide).
+[INFO DRT-0035]   Complete V4 (guide).
+[INFO DRT-0035]   Complete M5 (guide).
+[INFO DRT-0035]   Complete V5 (guide).
+[INFO DRT-0035]   Complete M6 (guide).
+[INFO DRT-0035]   Complete V6 (guide).
+[INFO DRT-0035]   Complete M7 (guide).
+[INFO DRT-0035]   Complete V7 (guide).
+[INFO DRT-0035]   Complete M8 (guide).
+[INFO DRT-0035]   Complete V8 (guide).
+[INFO DRT-0035]   Complete M9 (guide).
+[INFO DRT-0035]   Complete V9 (guide).
+[INFO DRT-0035]   Complete Pad (guide).
+[INFO DRT-0036] Active guide region query size = 0.
+[INFO DRT-0036] V0 guide region query size = 0.
+[INFO DRT-0036] M1 guide region query size = 29790.
+[INFO DRT-0036] V1 guide region query size = 0.
+[INFO DRT-0036] M2 guide region query size = 23677.
+[INFO DRT-0036] V2 guide region query size = 0.
+[INFO DRT-0036] M3 guide region query size = 10357.
+[INFO DRT-0036] V3 guide region query size = 0.
+[INFO DRT-0036] M4 guide region query size = 831.
+[INFO DRT-0036] V4 guide region query size = 0.
+[INFO DRT-0036] M5 guide region query size = 363.
+[INFO DRT-0036] V5 guide region query size = 0.
+[INFO DRT-0036] M6 guide region query size = 3.
+[INFO DRT-0036] V6 guide region query size = 0.
+[INFO DRT-0036] M7 guide region query size = 0.
+[INFO DRT-0036] V7 guide region query size = 0.
+[INFO DRT-0036] M8 guide region query size = 0.
+[INFO DRT-0036] V8 guide region query size = 0.
+[INFO DRT-0036] M9 guide region query size = 0.
+[INFO DRT-0036] V9 guide region query size = 0.
+[INFO DRT-0036] Pad guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 523.88 (MB), peak = 523.11 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0185] Post process initialize RPin region query.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 40510 vertical wires in 3 frboxes and 24511 horizontal wires in 3 frboxes.
+[INFO DRT-0186] Done with 2926 vertical wires in 3 frboxes and 6222 horizontal wires in 3 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:00:09, elapsed time = 00:00:04, memory = 612.32 (MB), peak = 630.53 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:00, elapsed time = 00:00:00, memory = 612.32 (MB), peak = 630.53 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 0 violations.
+    elapsed time = 00:00:14, memory = 1150.54 (MB).
+    Completing 20% with 0 violations.
+    elapsed time = 00:00:25, memory = 1405.90 (MB).
+    Completing 30% with 1 violations.
+    elapsed time = 00:00:30, memory = 1511.78 (MB).
+    Completing 40% with 1 violations.
+    elapsed time = 00:00:42, memory = 1582.30 (MB).
+    Completing 50% with 1 violations.
+    elapsed time = 00:00:49, memory = 1582.52 (MB).
+    Completing 60% with 5 violations.
+    elapsed time = 00:00:57, memory = 1634.88 (MB).
+    Completing 70% with 5 violations.
+    elapsed time = 00:01:06, memory = 1619.61 (MB).
+    Completing 80% with 5 violations.
+    elapsed time = 00:01:13, memory = 1647.00 (MB).
+    Completing 90% with 5 violations.
+    elapsed time = 00:01:23, memory = 1582.34 (MB).
+    Completing 100% with 4 violations.
+    elapsed time = 00:01:29, memory = 1468.41 (MB).
+[INFO DRT-0199]   Number of violations = 13.
+Viol/Layer          M1     M2     M3     M4
+Metal Spacing        2      0      0      0
+Recheck              0      6      3      0
+Short                0      1      0      1
+[INFO DRT-0267] cpu time = 00:04:23, elapsed time = 00:01:30, memory = 1657.24 (MB), peak = 1771.72 (MB)
+Total wire length = 47499 um.
+Total wire length on LAYER M1 = 394 um.
+Total wire length on LAYER M2 = 17298 um.
+Total wire length on LAYER M3 = 22267 um.
+Total wire length on LAYER M4 = 5365 um.
+Total wire length on LAYER M5 = 2154 um.
+Total wire length on LAYER M6 = 18 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98230.
+Up-via summary (total 98230):
+
+----------------
+ Active        0
+     M1    36733
+     M2    55468
+     M3     5196
+     M4      819
+     M5       14
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98230
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 13 violations.
+    elapsed time = 00:00:09, memory = 1760.20 (MB).
+    Completing 20% with 13 violations.
+    elapsed time = 00:00:17, memory = 1722.19 (MB).
+    Completing 30% with 13 violations.
+    elapsed time = 00:00:24, memory = 1638.29 (MB).
+    Completing 40% with 13 violations.
+    elapsed time = 00:00:37, memory = 1659.21 (MB).
+    Completing 50% with 13 violations.
+    elapsed time = 00:00:42, memory = 1499.29 (MB).
+    Completing 60% with 13 violations.
+    elapsed time = 00:00:56, memory = 1691.29 (MB).
+    Completing 70% with 13 violations.
+    elapsed time = 00:01:05, memory = 1650.40 (MB).
+    Completing 80% with 13 violations.
+    elapsed time = 00:01:14, memory = 1662.57 (MB).
+    Completing 90% with 13 violations.
+    elapsed time = 00:01:26, memory = 1669.18 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:01:30, memory = 1507.29 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:04:26, elapsed time = 00:01:31, memory = 1665.38 (MB), peak = 1969.35 (MB)
+Total wire length = 47498 um.
+Total wire length on LAYER M1 = 394 um.
+Total wire length on LAYER M2 = 17298 um.
+Total wire length on LAYER M3 = 22266 um.
+Total wire length on LAYER M4 = 5365 um.
+Total wire length on LAYER M5 = 2154 um.
+Total wire length on LAYER M6 = 18 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98221.
+Up-via summary (total 98221):
+
+----------------
+ Active        0
+     M1    36735
+     M2    55461
+     M3     5196
+     M4      815
+     M5       14
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98221
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 47498 um.
+Total wire length on LAYER M1 = 394 um.
+Total wire length on LAYER M2 = 17298 um.
+Total wire length on LAYER M3 = 22266 um.
+Total wire length on LAYER M4 = 5365 um.
+Total wire length on LAYER M5 = 2154 um.
+Total wire length on LAYER M6 = 18 um.
+Total wire length on LAYER M7 = 0 um.
+Total wire length on LAYER M8 = 0 um.
+Total wire length on LAYER M9 = 0 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 98221.
+Up-via summary (total 98221):
+
+----------------
+ Active        0
+     M1    36735
+     M2    55461
+     M3     5196
+     M4      815
+     M5       14
+     M6        0
+     M7        0
+     M8        0
+     M9        0
+----------------
+           98221
+
+
+[INFO DRT-0267] cpu time = 00:08:49, elapsed time = 00:03:01, memory = 1665.44 (MB), peak = 1969.35 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO RCX-0435] Reading extraction model file <RUN_DIR>/leaf39_only/multiVT/rcx_patterns.rules ...
+[INFO RCX-0434] Defined process_corner MinMax0 with ext_model_index 0 (using extRulesFile defaults)
+[INFO RCX-0436] RC segment generation riscv_core (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 80041 rc segments
+[INFO RCX-0439] Coupling Cap extraction riscv_core ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 54% of 81291 wires extracted
+[INFO RCX-0442] 100% of 81291 wires extracted
+[INFO RCX-0045] Extract 8769 nets, 88810 rsegs, 88810 caps, 155257 ccs
+[INFO RCX-0443] 8771 nets finished
+FREQUENCY 2532
+worst slack -0.620781
+worst slack 0.168032
+tns -1.454475
+FREQUENCY 2533
+worst slack -0.776712
+worst slack 0.168032
+tns -2.112588
+FREQUENCY 2534
+worst slack -0.932504
+worst slack 0.168032
+tns -2.891520
+FREQUENCY 2535
+worst slack -1.088185
+worst slack 0.168032
+tns -3.669953
+FREQUENCY 2536
+worst slack -1.243727
+worst slack 0.168032
+tns -4.447664
+FREQUENCY 2540
+worst slack -1.864703
+worst slack 0.168032
+tns -11.921062
+Startpoint: _11574_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11277_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  18.470642   18.470642 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.026175   38.496819 ^ clkbuf_2_2_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  18.574642   57.071461 ^ clkbuf_3_5__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.150166   78.221626 ^ clkbuf_leaf_72_clk/Y (BUFx12_ASAP7_75t_SL)
+   0.827179   79.048805 ^ _11574_/CLK (DFFHQx4_ASAP7_75t_SL)
+  49.030136  128.078934 v _11574_/Q (DFFHQx4_ASAP7_75t_SL)
+  16.213266  144.292206 ^ _08440_/Y (XOR2x1_ASAP7_75t_L)
+  14.613908  158.906113 v _08442_/Y (NOR3x1_ASAP7_75t_R)
+   0.096617  159.002731 v _11277_/D (DFFHQx4_ASAP7_75t_R)
+             159.002731   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.465609   61.524715 ^ clkbuf_3_7__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  29.431707   90.956421 ^ clkbuf_leaf_67_clk/Y (BUFx8_ASAP7_75t_L)
+   2.297447   93.253868 ^ _11277_/CLK (DFFHQx4_ASAP7_75t_R)
+  50.000000  143.253860   clock uncertainty
+  -0.653472  142.600388   clock reconvergence pessimism
+  16.234301  158.834702   library hold time
+             158.834702   data required time
+-----------------------------------------------------------------
+             158.834702   data required time
+            -159.002731   data arrival time
+-----------------------------------------------------------------
+               0.168032   slack (MET)
+
+
+Startpoint: _12461_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11968_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  18.470642   18.470642 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.007994   39.478638 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.965557   59.444191 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  24.411430   83.855621 ^ clkbuf_leaf_56_clk/Y (BUFx8_ASAP7_75t_SL)
+   0.434174   84.289795 ^ _12461_/CLK (DFFHQx4_ASAP7_75t_SL)
+  49.848042  134.137833 v _12461_/Q (DFFHQx4_ASAP7_75t_SL)
+  27.386745  161.524582 v _10404_/Y (AO221x1_ASAP7_75t_R)
+   0.055053  161.579636 v _11968_/D (DFFHQx4_ASAP7_75t_R)
+             161.579636   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  29.287968   91.120628 ^ clkbuf_leaf_38_clk/Y (BUFx8_ASAP7_75t_L)
+   3.610425   94.731049 ^ _11968_/CLK (DFFHQx4_ASAP7_75t_R)
+  50.000000  144.731049   clock uncertainty
+  -2.388464  142.342590   clock reconvergence pessimism
+  17.183949  159.526535   library hold time
+             159.526535   data required time
+-----------------------------------------------------------------
+             159.526535   data required time
+            -161.579636   data arrival time
+-----------------------------------------------------------------
+               2.053108   slack (MET)
+
+
+Startpoint: _12466_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11973_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  18.470642   18.470642 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.007994   39.478638 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.965557   59.444191 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  24.411430   83.855621 ^ clkbuf_leaf_56_clk/Y (BUFx8_ASAP7_75t_SL)
+   0.549297   84.404922 ^ _12466_/CLK (DFFHQx4_ASAP7_75t_SL)
+  49.016296  133.421219 v _12466_/Q (DFFHQx4_ASAP7_75t_SL)
+  25.822233  159.243454 v _10459_/Y (AO221x1_ASAP7_75t_R)
+   0.043548  159.287003 v _11973_/D (DFFHQx4_ASAP7_75t_R)
+             159.287003   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.465609   61.524715 ^ clkbuf_3_7__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  28.580860   90.105576 ^ clkbuf_leaf_57_clk/Y (BUFx8_ASAP7_75t_L)
+   1.978841   92.084419 ^ _11973_/CLK (DFFHQx4_ASAP7_75t_R)
+  50.000000  142.084412   clock uncertainty
+  -1.580472  140.503937   clock reconvergence pessimism
+  16.265394  156.769333   library hold time
+             156.769333   data required time
+-----------------------------------------------------------------
+             156.769333   data required time
+            -159.287003   data arrival time
+-----------------------------------------------------------------
+               2.517667   slack (MET)
+
+
+Startpoint: _12445_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11945_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  18.470642   18.470642 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.007994   39.478638 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.965557   59.444191 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  23.279884   82.724075 ^ clkbuf_leaf_53_clk/Y (BUFx8_ASAP7_75t_SL)
+   0.986440   83.710518 ^ _12445_/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.430042  134.140564 v _12445_/Q (DFFHQx4_ASAP7_75t_SL)
+  24.890202  159.030762 v _09926_/Y (AO21x1_ASAP7_75t_R)
+   0.046824  159.077591 v _11945_/D (DFFHQx4_ASAP7_75t_R)
+             159.077591   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.465609   61.524715 ^ clkbuf_3_7__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  28.580860   90.105576 ^ clkbuf_leaf_57_clk/Y (BUFx8_ASAP7_75t_L)
+   1.636448   91.742027 ^ _11945_/CLK (DFFHQx4_ASAP7_75t_R)
+  50.000000  141.742020   clock uncertainty
+  -1.580472  140.161545   clock reconvergence pessimism
+  16.249029  156.410583   library hold time
+             156.410583   data required time
+-----------------------------------------------------------------
+             156.410583   data required time
+            -159.077591   data arrival time
+-----------------------------------------------------------------
+               2.667006   slack (MET)
+
+
+Startpoint: _12156_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _12059_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  18.470642   18.470642 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.007994   39.478638 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.965557   59.444191 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.968517   81.412712 ^ clkbuf_leaf_49_clk/Y (BUFx12_ASAP7_75t_SL)
+   1.274043   82.686752 ^ _12156_/CLK (DFFHQx4_ASAP7_75t_R)
+  70.310081  152.996841 v _12156_/Q (DFFHQx4_ASAP7_75t_R)
+   1.342010  154.338852 v _12059_/D (DFFHQx4_ASAP7_75t_R)
+             154.338852   data arrival time
+
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  24.957390   86.790047 ^ clkbuf_leaf_52_clk/Y (BUFx8_ASAP7_75t_SL)
+   1.791602   88.581650 ^ _12059_/CLK (DFFHQx4_ASAP7_75t_R)
+  50.000000  138.581650   clock uncertainty
+  -2.388464  136.193176   clock reconvergence pessimism
+  15.301618  151.494797   library hold time
+             151.494797   data required time
+-----------------------------------------------------------------
+             151.494797   data required time
+            -154.338852   data arrival time
+-----------------------------------------------------------------
+               2.844044   slack (MET)
+
+
+Startpoint: _13392_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_addr[13] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  24.957390   86.790047 ^ clkbuf_leaf_52_clk/Y (BUFx8_ASAP7_75t_SL)
+   0.584158   87.374207 ^ _13392_/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.233887  137.608093 ^ _13392_/Q (DFFHQx4_ASAP7_75t_SL)
+   7.957399  145.565491 ^ mem_addr[13] (out)
+             145.565491   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -145.565491   data arrival time
+-----------------------------------------------------------------
+              -1.864703   slack (VIOLATED)
+
+
+Startpoint: mem_ready (input port clocked by clk)
+Endpoint: _12469_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 v input external delay
+   0.000000  200.000000 v mem_ready (in)
+  51.991119  251.991119 v hold198/Y (BUFx2_ASAP7_75t_R)
+  89.524940  341.516052 ^ _07293_/Y (NAND2x2_ASAP7_75t_SL)
+  53.706291  395.222351 ^ _05547_/Y (AO21x1_ASAP7_75t_R)
+  18.285318  413.507660 ^ hold100/Y (BUFx2_ASAP7_75t_R)
+   0.062284  413.569946 ^ _12469_/D (DFFHQx4_ASAP7_75t_R)
+             413.569946   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock source latency
+   0.000000  393.700806 ^ clk (in)
+  18.470642  412.171448 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.008001  433.179443 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.965557  453.144989 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  18.521711  471.666718 ^ clkbuf_leaf_40_clk/Y (BUFx16f_ASAP7_75t_SL)
+   0.257072  471.923767 ^ _12469_/CLK (DFFHQx4_ASAP7_75t_R)
+ -50.000000  421.923767   clock uncertainty
+   0.000000  421.923767   clock reconvergence pessimism
+ -10.085193  411.838593   library setup time
+             411.838593   data required time
+-----------------------------------------------------------------
+             411.838593   data required time
+            -413.569946   data arrival time
+-----------------------------------------------------------------
+              -1.731365   slack (VIOLATED)
+
+
+Startpoint: _13391_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_addr[12] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  24.957390   86.790047 ^ clkbuf_leaf_52_clk/Y (BUFx8_ASAP7_75t_SL)
+   0.666245   87.456291 ^ _13391_/CLK (DFFHQx4_ASAP7_75t_SL)
+  49.861336  137.317627 ^ _13391_/Q (DFFHQx4_ASAP7_75t_SL)
+   7.973303  145.290939 ^ mem_addr[12] (out)
+             145.290939   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -145.290939   data arrival time
+-----------------------------------------------------------------
+              -1.590145   slack (VIOLATED)
+
+
+Startpoint: _13393_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_addr[14] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  23.401731   85.234390 ^ clkbuf_leaf_49_clk/Y (BUFx12_ASAP7_75t_SL)
+   1.741128   86.975517 ^ _13393_/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.713234  137.688751 ^ _13393_/Q (DFFHQx4_ASAP7_75t_SL)
+   7.222695  144.911438 ^ mem_addr[14] (out)
+             144.911438   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -144.911438   data arrival time
+-----------------------------------------------------------------
+              -1.210657   slack (VIOLATED)
+
+
+Startpoint: _13395_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_addr[16] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.773550   61.832657 ^ clkbuf_3_6__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  23.401731   85.234390 ^ clkbuf_leaf_49_clk/Y (BUFx12_ASAP7_75t_SL)
+   1.539428   86.773819 ^ _13395_/CLK (DFFHQx4_ASAP7_75t_SL)
+  49.753223  136.527039 ^ _13395_/Q (DFFHQx4_ASAP7_75t_SL)
+   8.329392  144.856430 ^ mem_addr[16] (out)
+             144.856430   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -144.856430   data arrival time
+-----------------------------------------------------------------
+              -1.155645   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13371_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 ^ input external delay
+   0.000000  200.000000 ^ reset (in)
+  42.013130  242.013138 ^ hold1/Y (BUFx2_ASAP7_75t_R)
+  22.811003  264.824127 v _05169_/Y (CKINVDCx20_ASAP7_75t_SL)
+  46.821213  311.645355 v _08704_/Y (AND2x2_ASAP7_75t_L)
+  43.603817  355.249176 v _08715_/Y (AO32x2_ASAP7_75t_SL)
+  77.566483  432.815643 v _07367_/Y (AND2x2_ASAP7_75t_R)
+   0.044825  432.860474 v _13371_/D (DFFHQx4_ASAP7_75t_SL)
+             432.860474   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock source latency
+   0.000000  393.700806 ^ clk (in)
+  18.470642  412.171448 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  22.072454  434.243896 ^ clkbuf_2_1_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.513142  453.757019 ^ clkbuf_3_2__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  27.284286  481.041321 ^ clkbuf_leaf_8_clk/Y (BUFx8_ASAP7_75t_L)
+   1.512401  482.553711 ^ _13371_/CLK (DFFHQx4_ASAP7_75t_SL)
+ -50.000000  432.553711   clock uncertainty
+   0.000000  432.553711   clock reconvergence pessimism
+  -0.277588  432.276123   library setup time
+             432.276123   data required time
+-----------------------------------------------------------------
+             432.276123   data required time
+            -432.860474   data arrival time
+-----------------------------------------------------------------
+              -0.584338   slack (VIOLATED)
+
+
+Startpoint: _12113_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_wdata[18] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.465609   61.524715 ^ clkbuf_3_7__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  23.948107   85.472824 ^ clkbuf_leaf_58_clk/Y (BUFx12_ASAP7_75t_SL)
+   2.075833   87.548653 ^ _12113_/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.496475  138.045135 ^ _12113_/Q (DFFHQx4_ASAP7_75t_SL)
+   6.164583  144.209717 ^ mem_wdata[18] (out)
+             144.209717   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -144.209717   data arrival time
+-----------------------------------------------------------------
+              -0.508926   slack (VIOLATED)
+
+
+Startpoint: pc_output_clone_17 (rising edge-triggered flip-flop clocked by clk)
+Endpoint: pc[17] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  23.043940   42.168053 ^ clkbuf_2_1_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.340584   62.508636 ^ clkbuf_3_3__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  26.157286   88.665924 ^ clkbuf_leaf_35_clk/Y (BUFx8_ASAP7_75t_SL)
+   1.344938   90.010857 ^ pc_output_clone_17/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.955933  140.966797 ^ pc_output_clone_17/Q (DFFHQx4_ASAP7_75t_SL)
+   3.222811  144.189606 ^ pc[17] (out)
+             144.189606   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -144.189606   data arrival time
+-----------------------------------------------------------------
+              -0.488817   slack (VIOLATED)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _13359_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock network delay (propagated)
+ 200.000000  200.000000 ^ input external delay
+   0.000000  200.000000 ^ reset (in)
+  42.013130  242.013138 ^ hold1/Y (BUFx2_ASAP7_75t_R)
+  22.811003  264.824127 v _05169_/Y (CKINVDCx20_ASAP7_75t_SL)
+  46.821213  311.645355 v _08704_/Y (AND2x2_ASAP7_75t_L)
+  43.603817  355.249176 v _08715_/Y (AO32x2_ASAP7_75t_SL)
+  76.388786  431.637939 v _07354_/Y (AND2x2_ASAP7_75t_R)
+   0.056011  431.693970 v _13359_/D (DFFHQx4_ASAP7_75t_SL)
+             431.693970   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock source latency
+   0.000000  393.700806 ^ clk (in)
+  18.470642  412.171448 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  22.072454  434.243896 ^ clkbuf_2_1_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  19.513142  453.757019 ^ clkbuf_3_2__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  27.477020  481.234039 ^ clkbuf_leaf_9_clk/Y (BUFx8_ASAP7_75t_L)
+   0.468126  481.702179 ^ _13359_/CLK (DFFHQx4_ASAP7_75t_SL)
+ -50.000000  431.702179   clock uncertainty
+   0.000000  431.702179   clock reconvergence pessimism
+  -0.450240  431.251923   library setup time
+             431.251923   data required time
+-----------------------------------------------------------------
+             431.251923   data required time
+            -431.693970   data arrival time
+-----------------------------------------------------------------
+              -0.442035   slack (VIOLATED)
+
+
+Startpoint: _12097_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: mem_wdata[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ clk (in)
+  19.124113   19.124113 ^ clkbuf_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  21.934994   41.059109 ^ clkbuf_2_3_0_clk/Y (BUFx24_ASAP7_75t_SL)
+  20.465609   61.524715 ^ clkbuf_3_7__f_clk/Y (BUFx24_ASAP7_75t_SL)
+  22.930796   84.455513 ^ clkbuf_leaf_59_clk/Y (BUFx12_ASAP7_75t_SL)
+   1.966302   86.421814 ^ _12097_/CLK (DFFHQx4_ASAP7_75t_SL)
+  50.178959  136.600769 ^ _12097_/Q (DFFHQx4_ASAP7_75t_SL)
+   7.521650  144.122421 ^ mem_wdata[2] (out)
+             144.122421   data arrival time
+
+ 393.700806  393.700806   clock clk (rise edge)
+   0.000000  393.700806   clock network delay (propagated)
+ -50.000000  343.700806   clock uncertainty
+   0.000000  343.700806   clock reconvergence pessimism
+-200.000000  143.700790   output external delay
+             143.700790   data required time
+-----------------------------------------------------------------
+             143.700790   data required time
+            -144.122421   data arrival time
+-----------------------------------------------------------------
+              -0.421635   slack (VIOLATED)
+
+

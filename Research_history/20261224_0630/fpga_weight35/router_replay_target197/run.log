@@ -1,0 +1,1563 @@
+Info: Using uarch 'xilinx' for device 'xc7z020clg400-1'
+Info: constraining clock net 'clk' to 197.00 MHz
+
+Info: Parsing XDC file...
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'dout[14]' driven by OBUF '$iopadmap$top.dout_14'
+Info:     IO port 'dout[13]' driven by OBUF '$iopadmap$top.dout_13'
+Info:     IO port 'dout[12]' driven by OBUF '$iopadmap$top.dout_12'
+Info:     IO port 'dout[11]' driven by OBUF '$iopadmap$top.dout_11'
+Info:     IO port 'dout[10]' driven by OBUF '$iopadmap$top.dout_10'
+Info:     IO port 'dout[9]' driven by OBUF '$iopadmap$top.dout_9'
+Info:     IO port 'dout[8]' driven by OBUF '$iopadmap$top.dout_8'
+Info:     IO port 'dout[7]' driven by OBUF '$iopadmap$top.dout_7'
+Info:     IO port 'dout[6]' driven by OBUF '$iopadmap$top.dout_6'
+Info:     IO port 'dout[5]' driven by OBUF '$iopadmap$top.dout_5'
+Info:     IO port 'dout[4]' driven by OBUF '$iopadmap$top.dout_4'
+Info:     IO port 'dout[3]' driven by OBUF '$iopadmap$top.dout_3'
+Info:     IO port 'dout[2]' driven by OBUF '$iopadmap$top.dout_2'
+Info:     IO port 'dout[1]' driven by OBUF '$iopadmap$top.dout_1'
+Info:     IO port 'dout[0]' driven by OBUF '$iopadmap$top.dout'
+Info:     IO port 'din[31]' driven by IBUF '$iopadmap$top.din_31'
+Info:     IO port 'din[30]' driven by IBUF '$iopadmap$top.din_30'
+Info:     IO port 'din[29]' driven by IBUF '$iopadmap$top.din_29'
+Info:     IO port 'din[28]' driven by IBUF '$iopadmap$top.din_28'
+Info:     IO port 'din[27]' driven by IBUF '$iopadmap$top.din_27'
+Info:     IO port 'din[26]' driven by IBUF '$iopadmap$top.din_26'
+Info:     IO port 'din[25]' driven by IBUF '$iopadmap$top.din_25'
+Info:     IO port 'din[24]' driven by IBUF '$iopadmap$top.din_24'
+Info:     IO port 'din[23]' driven by IBUF '$iopadmap$top.din_23'
+Info:     IO port 'din[22]' driven by IBUF '$iopadmap$top.din_22'
+Info:     IO port 'din[21]' driven by IBUF '$iopadmap$top.din_21'
+Info:     IO port 'din[20]' driven by IBUF '$iopadmap$top.din_20'
+Info:     IO port 'din[19]' driven by IBUF '$iopadmap$top.din_19'
+Info:     IO port 'din[18]' driven by IBUF '$iopadmap$top.din_18'
+Info:     IO port 'din[17]' driven by IBUF '$iopadmap$top.din_17'
+Info:     IO port 'din[16]' driven by IBUF '$iopadmap$top.din_16'
+Info:     IO port 'din[15]' driven by IBUF '$iopadmap$top.din_15'
+Info:     IO port 'din[14]' driven by IBUF '$iopadmap$top.din_14'
+Info:     IO port 'din[13]' driven by IBUF '$iopadmap$top.din_13'
+Info:     IO port 'din[12]' driven by IBUF '$iopadmap$top.din_12'
+Info:     IO port 'din[11]' driven by IBUF '$iopadmap$top.din_11'
+Info:     IO port 'din[10]' driven by IBUF '$iopadmap$top.din_10'
+Info:     IO port 'din[9]' driven by IBUF '$iopadmap$top.din_9'
+Info:     IO port 'din[8]' driven by IBUF '$iopadmap$top.din_8'
+Info:     IO port 'din[7]' driven by IBUF '$iopadmap$top.din_7'
+Info:     IO port 'din[6]' driven by IBUF '$iopadmap$top.din_6'
+Info:     IO port 'din[5]' driven by IBUF '$iopadmap$top.din_5'
+Info:     IO port 'din[4]' driven by IBUF '$iopadmap$top.din_4'
+Info:     IO port 'din[3]' driven by IBUF '$iopadmap$top.din_3'
+Info:     IO port 'din[2]' driven by IBUF '$iopadmap$top.din_2'
+Info:     IO port 'din[1]' driven by IBUF '$iopadmap$top.din_1'
+Info:     IO port 'din[0]' driven by IBUF '$iopadmap$top.din'
+Info:     IO port 'clk' driven by IBUF '$iopadmap$top.clk'
+Info:     IO port 'select[1]' driven by IBUF '$iopadmap$top.select_1'
+Info:     IO port 'select[0]' driven by IBUF '$iopadmap$top.select'
+Info:     IO port 'retired' driven by OBUF '$iopadmap$top.retired'
+Info:     IO port 'reset' driven by IBUF '$iopadmap$top.reset'
+Info:     IO port 'mem_wstrb[3]' driven by OBUF '$iopadmap$top.mem_wstrb_3'
+Info:     IO port 'mem_wstrb[2]' driven by OBUF '$iopadmap$top.mem_wstrb_2'
+Info:     IO port 'mem_wstrb[1]' driven by OBUF '$iopadmap$top.mem_wstrb_1'
+Info:     IO port 'mem_wstrb[0]' driven by OBUF '$iopadmap$top.mem_wstrb'
+Info:     IO port 'mem_valid' driven by OBUF '$iopadmap$top.mem_valid'
+Info:     IO port 'mem_ready' driven by IBUF '$iopadmap$top.mem_ready'
+Info:     IO port 'instr_valid' driven by IBUF '$iopadmap$top.instr_valid'
+Info:     IO port 'instr_ready' driven by OBUF '$iopadmap$top.instr_ready'
+Info:     IO port 'fault' driven by OBUF '$iopadmap$top.fault'
+Info:     IO port 'dout[31]' driven by OBUF '$iopadmap$top.dout_31'
+Info:     IO port 'dout[30]' driven by OBUF '$iopadmap$top.dout_30'
+Info:     IO port 'dout[29]' driven by OBUF '$iopadmap$top.dout_29'
+Info:     IO port 'dout[28]' driven by OBUF '$iopadmap$top.dout_28'
+Info:     IO port 'dout[27]' driven by OBUF '$iopadmap$top.dout_27'
+Info:     IO port 'dout[26]' driven by OBUF '$iopadmap$top.dout_26'
+Info:     IO port 'dout[25]' driven by OBUF '$iopadmap$top.dout_25'
+Info:     IO port 'dout[24]' driven by OBUF '$iopadmap$top.dout_24'
+Info:     IO port 'dout[23]' driven by OBUF '$iopadmap$top.dout_23'
+Info:     IO port 'dout[22]' driven by OBUF '$iopadmap$top.dout_22'
+Info:     IO port 'dout[21]' driven by OBUF '$iopadmap$top.dout_21'
+Info:     IO port 'dout[20]' driven by OBUF '$iopadmap$top.dout_20'
+Info:     IO port 'dout[19]' driven by OBUF '$iopadmap$top.dout_19'
+Info:     IO port 'dout[18]' driven by OBUF '$iopadmap$top.dout_18'
+Info:     IO port 'dout[17]' driven by OBUF '$iopadmap$top.dout_17'
+Info:     IO port 'dout[16]' driven by OBUF '$iopadmap$top.dout_16'
+Info:     IO port 'dout[15]' driven by OBUF '$iopadmap$top.dout_15'
+Info:     Constraining 'dout[14]' to pad 'X186Y102/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[13]' to pad 'X186Y65/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[12]' to pad 'X186Y82/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[11]' to pad 'X186Y80/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[10]' to pad 'X186Y100/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[9]' to pad 'X186Y44/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[8]' to pad 'X186Y44/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[7]' to pad 'X186Y15/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[6]' to pad 'X186Y15/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[5]' to pad 'X186Y17/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[4]' to pad 'X186Y17/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[3]' to pad 'X186Y48/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[2]' to pad 'X186Y48/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[1]' to pad 'X186Y19/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[0]' to pad 'X186Y19/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[31]' to pad 'X186Y46/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[30]' to pad 'X186Y46/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[29]' to pad 'X186Y21/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[28]' to pad 'X186Y25/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[27]' to pad 'X186Y50/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[26]' to pad 'X186Y42/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[25]' to pad 'X186Y36/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[24]' to pad 'X186Y21/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[23]' to pad 'X186Y30/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[22]' to pad 'X186Y50/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[21]' to pad 'X186Y51/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[20]' to pad 'X186Y42/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[19]' to pad 'X186Y36/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[18]' to pad 'X186Y30/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[17]' to pad 'X186Y28/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[16]' to pad 'X186Y28/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[15]' to pad 'X186Y40/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[14]' to pad 'X186Y38/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[13]' to pad 'X186Y38/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[12]' to pad 'X186Y34/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[11]' to pad 'X186Y34/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[10]' to pad 'X186Y1/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[9]' to pad 'X186Y32/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[8]' to pad 'X186Y32/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[7]' to pad 'X186Y13/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[6]' to pad 'X186Y11/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[5]' to pad 'X186Y11/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[4]' to pad 'X186Y7/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[3]' to pad 'X186Y9/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[2]' to pad 'X186Y9/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[1]' to pad 'X186Y7/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[0]' to pad 'X186Y3/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'clk' to pad 'X186Y25/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'select[1]' to pad 'X186Y23/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'select[0]' to pad 'X186Y23/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'retired' to pad 'X186Y59/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'reset' to pad 'X186Y5/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[3]' to pad 'X186Y57/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[2]' to pad 'X0Y129/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[1]' to pad 'X0Y140/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_wstrb[0]' to pad 'X0Y140/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_valid' to pad 'X0Y127/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_ready' to pad 'X186Y3/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'instr_valid' to pad 'X186Y5/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'instr_ready' to pad 'X186Y84/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'fault' to pad 'X186Y75/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[31]' to pad 'X186Y103/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[30]' to pad 'X186Y94/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[29]' to pad 'X186Y71/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[28]' to pad 'X186Y63/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[27]' to pad 'X186Y63/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[26]' to pad 'X186Y57/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[25]' to pad 'X186Y55/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[24]' to pad 'X186Y55/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[23]' to pad 'X0Y129/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[22]' to pad 'X0Y144/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[21]' to pad 'X186Y53/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[20]' to pad 'X186Y94/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[19]' to pad 'X186Y92/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[18]' to pad 'X186Y82/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[17]' to pad 'X186Y80/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[16]' to pad 'X186Y100/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[15]' to pad 'X186Y102/IOB_X0Y0.IOB33S.PAD'
+Info: Generating output buffer for '$iopadmap$top.dout_14'
+Info: Generating output buffer for '$iopadmap$top.dout_13'
+Info: Generating output buffer for '$iopadmap$top.dout_12'
+Info: Generating output buffer for '$iopadmap$top.dout_11'
+Info: Generating output buffer for '$iopadmap$top.dout_10'
+Info: Generating output buffer for '$iopadmap$top.dout_9'
+Info: Generating output buffer for '$iopadmap$top.dout_8'
+Info: Generating output buffer for '$iopadmap$top.dout_7'
+Info: Generating output buffer for '$iopadmap$top.dout_6'
+Info: Generating output buffer for '$iopadmap$top.dout_5'
+Info: Generating output buffer for '$iopadmap$top.dout_4'
+Info: Generating output buffer for '$iopadmap$top.dout_3'
+Info: Generating output buffer for '$iopadmap$top.dout_2'
+Info: Generating output buffer for '$iopadmap$top.dout_1'
+Info: Generating output buffer for '$iopadmap$top.dout'
+Info: Generating input buffer for '$iopadmap$top.din_31'
+Info: Generating input buffer for '$iopadmap$top.din_30'
+Info: Generating input buffer for '$iopadmap$top.din_29'
+Info: Generating input buffer for '$iopadmap$top.din_28'
+Info: Generating input buffer for '$iopadmap$top.din_27'
+Info: Generating input buffer for '$iopadmap$top.din_26'
+Info: Generating input buffer for '$iopadmap$top.din_25'
+Info: Generating input buffer for '$iopadmap$top.din_24'
+Info: Generating input buffer for '$iopadmap$top.din_23'
+Info: Generating input buffer for '$iopadmap$top.din_22'
+Info: Generating input buffer for '$iopadmap$top.din_21'
+Info: Generating input buffer for '$iopadmap$top.din_20'
+Info: Generating input buffer for '$iopadmap$top.din_19'
+Info: Generating input buffer for '$iopadmap$top.din_18'
+Info: Generating input buffer for '$iopadmap$top.din_17'
+Info: Generating input buffer for '$iopadmap$top.din_16'
+Info: Generating input buffer for '$iopadmap$top.din_15'
+Info: Generating input buffer for '$iopadmap$top.din_14'
+Info: Generating input buffer for '$iopadmap$top.din_13'
+Info: Generating input buffer for '$iopadmap$top.din_12'
+Info: Generating input buffer for '$iopadmap$top.din_11'
+Info: Generating input buffer for '$iopadmap$top.din_10'
+Info: Generating input buffer for '$iopadmap$top.din_9'
+Info: Generating input buffer for '$iopadmap$top.din_8'
+Info: Generating input buffer for '$iopadmap$top.din_7'
+Info: Generating input buffer for '$iopadmap$top.din_6'
+Info: Generating input buffer for '$iopadmap$top.din_5'
+Info: Generating input buffer for '$iopadmap$top.din_4'
+Info: Generating input buffer for '$iopadmap$top.din_3'
+Info: Generating input buffer for '$iopadmap$top.din_2'
+Info: Generating input buffer for '$iopadmap$top.din_1'
+Info: Generating input buffer for '$iopadmap$top.din'
+Info: Generating input buffer for '$iopadmap$top.clk'
+Info: Generating input buffer for '$iopadmap$top.select_1'
+Info: Generating input buffer for '$iopadmap$top.select'
+Info: Generating output buffer for '$iopadmap$top.retired'
+Info: Generating input buffer for '$iopadmap$top.reset'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_3'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_2'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_1'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb'
+Info: Generating output buffer for '$iopadmap$top.mem_valid'
+Info: Generating input buffer for '$iopadmap$top.mem_ready'
+Info: Generating input buffer for '$iopadmap$top.instr_valid'
+Info: Generating output buffer for '$iopadmap$top.instr_ready'
+Info: Generating output buffer for '$iopadmap$top.fault'
+Info: Generating output buffer for '$iopadmap$top.dout_31'
+Info: Generating output buffer for '$iopadmap$top.dout_30'
+Info: Generating output buffer for '$iopadmap$top.dout_29'
+Info: Generating output buffer for '$iopadmap$top.dout_28'
+Info: Generating output buffer for '$iopadmap$top.dout_27'
+Info: Generating output buffer for '$iopadmap$top.dout_26'
+Info: Generating output buffer for '$iopadmap$top.dout_25'
+Info: Generating output buffer for '$iopadmap$top.dout_24'
+Info: Generating output buffer for '$iopadmap$top.dout_23'
+Info: Generating output buffer for '$iopadmap$top.dout_22'
+Info: Generating output buffer for '$iopadmap$top.dout_21'
+Info: Generating output buffer for '$iopadmap$top.dout_20'
+Info: Generating output buffer for '$iopadmap$top.dout_19'
+Info: Generating output buffer for '$iopadmap$top.dout_18'
+Info: Generating output buffer for '$iopadmap$top.dout_17'
+Info: Generating output buffer for '$iopadmap$top.dout_16'
+Info: Generating output buffer for '$iopadmap$top.dout_15'
+Info:     Created 78 PAD cells from:
+Info:             78x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing IOLOGIC...
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing global buffers...
+Info:     Constrained BUFGCTRL '$auto$clkbufmap.cc:268:execute$132511' to bel 'X87Y103/BUFGCTRL_X0Y0.BUFGCTRL' based on dedicated routing
+Info: Packing Gigabit Transceivers..
+Info: Generating derived timing constraints...
+Info:     Derived frequency constraint of 197.0 MHz for net $auto$clkbufmap.cc:269:execute$132512
+Info:     Derived frequency constraint of 197.0 MHz for net $abc$130125$aiger$o0
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 272 MUXCYs and 272 XORCYs into 34 chains.
+Info:    Moved 66 shared LUTs driving carry S inputs into the carry site.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 2623 SLICE_LUTX cells from:
+Info:            421x LUT1
+Info:            208x LUT2
+Info:            213x LUT3
+Info:            798x LUT4
+Info:            518x LUT5
+Info:            465x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: BRAM cascade scan: 0 BRAM(s), 0 tie(s) seen, 0 dropped
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 2243 SLICE_FFX cells from:
+Info:           2242x FDRE
+Info:              1x FDSE
+Info: Constrained 945 LUTFF pairs.
+Info: Checksum: 0xf9106445
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    2623/  53200     4%
+Info: 	           SLICE_FFX:    2243/ 106400     2%
+Info: 	              CARRY4:      68/  13300     0%
+Info: 	               HARD0:       0/    992     0%
+Info: 	             DSP48E1:       0/    220     0%
+Info: 	                 PAD:      78/    125    62%
+Info: 	       IOB33M_OUTBUF:       0/     60     0%
+Info: 	       IOB33S_OUTBUF:       0/     61     0%
+Info: 	        IOB33_OUTBUF:      40/    125    32%
+Info: 	     IOB33M_INBUF_EN:       0/     60     0%
+Info: 	     IOB33S_INBUF_EN:       0/     61     0%
+Info: 	      IOB33_INBUF_EN:      38/    125    30%
+Info: 	IOB33M_TERM_OVERRIDE:       0/     60     0%
+Info: 	IOB33S_TERM_OVERRIDE:       0/     61     0%
+Info: 	 IOB33_TERM_OVERRIDE:       0/    125     0%
+Info: 	       PULL_OR_KEEP1:       0/    246     0%
+Info: 	            IDELAYE2:       0/    200     0%
+Info: 	        OLOGICE3_TFF:       0/    125     0%
+Info: 	      OLOGICE3_OUTFF:       0/    125     0%
+Info: 	       OLOGICE3_MISR:       0/    125     0%
+Info: 	           OSERDESE2:       0/    125     0%
+Info: 	        ILOGICE3_IFF:       0/    125     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:       0/    125     0%
+Info: 	           ISERDESE2:       0/    125     0%
+Info: 	               BUFIO:       0/     16     0%
+Info: 	            BUFGCTRL:       1/     32     3%
+Info: 	                 PS7:       0/      1     0%
+Info: 	               BSCAN:       0/      4     0%
+Info: 	            DCIRESET:       0/      1     0%
+Info: 	            DNA_PORT:       0/      1     0%
+Info: 	           EFUSE_USR:       0/      1     0%
+Info: 	                BUFG:       0/     32     0%
+Info: 	              BUFHCE:       0/     72     0%
+Info: 	            FIFO18E1:       0/    140     0%
+Info: 	          IDELAYCTRL:       0/      4     0%
+Info: 	            INVERTER:       0/     61     0%
+Info: 	          MMCME2_ADV:       0/      4     0%
+Info: 	        OLOGICE2_TFF:       0/    125     0%
+Info: 	      OLOGICE2_OUTFF:       0/    125     0%
+Info: 	           PLLE2_ADV:       0/      4     0%
+Info: 	            RAMB18E1:       0/    280     0%
+Info: 	            RAMB36E1:       0/    140     0%
+Info: 	           SELMUX2_1:       0/  40400     0%
+Info: 	        RAMBFIFO36E1:       0/    140     0%
+Info: 	           FRAME_ECC:       0/      1     0%
+Info: 	                ICAP:       0/      2     0%
+Info: 	             STARTUP:       0/      1     0%
+Info: 	          USR_ACCESS:       0/      1     0%
+Info: 	        ILOGICE2_IFF:       0/    125     0%
+Info: 	       OLOGICE2_MISR:       0/    125     0%
+
+Info:     source at X92Y77 reached 768 of 2401 offsets
+Info:     source at X81Y84 reached 752 of 2401 offsets
+Info:     source at X103Y68 reached 517 of 2401 offsets
+Info: Delay matrix: 1484 of 2401 offsets measured from 3 sources in 5.48s (window 24).
+Info: Delay matrix: interpolated 917 structural holes.
+Info: Delay matrix: out-of-window rates 19.1 ps/tile (x), 25.8 ps/tile (y).
+Info: clock-tree: no clock delays measured for xc7z020, global clocks keep their routed delay
+Info: Indexed 86 control sets.
+Info: Placed 78 cells based on constraints.
+Info: Creating initial analytic placement for 3411 cells, random placement wirelen = 783399.
+Info:     at initial placer iter 0, wirelen = 10280
+Info:     at initial placer iter 1, wirelen = 7791
+Info:     at initial placer iter 2, wirelen = 7567
+Info:     at initial placer iter 3, wirelen = 7331
+Info: Running main analytical placer, max placement attempts per cell = 3242331.
+Info:     at iteration #1, type ALL: wirelen solved = 7134, spread = 83447, legal = 104842; time = 1.29s
+Info:     at iteration #2, type ALL: wirelen solved = 10514, spread = 45591, legal = 73437; time = 1.46s
+Info:     at iteration #3, type ALL: wirelen solved = 15692, spread = 44568, legal = 68036; time = 1.06s
+Info:     at iteration #4, type ALL: wirelen solved = 18615, spread = 41811, legal = 64710; time = 1.23s
+Info:     at iteration #5, type ALL: wirelen solved = 21598, spread = 41814, legal = 68594; time = 1.46s
+Info:     at iteration #6, type ALL: wirelen solved = 24330, spread = 41178, legal = 69622; time = 1.00s
+Info:     at iteration #7, type ALL: wirelen solved = 24998, spread = 41068, legal = 65044; time = 0.91s
+Info:     at iteration #8, type ALL: wirelen solved = 26608, spread = 41131, legal = 69500; time = 0.83s
+Info:     at iteration #9, type ALL: wirelen solved = 29201, spread = 44798, legal = 72475; time = 1.05s
+Info: HeAP Placer Time: 11.94s
+Info:   of which solving equations: 2.13s
+Info:   of which spreading cells: 0.29s
+Info:   of which strict legalisation: 8.45s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 86, wirelen = 64710
+Info:   at iteration #5: temp = 0.000000, timing cost = 94, wirelen = 57518
+Info:   at iteration #10: temp = 0.000000, timing cost = 127, wirelen = 56025
+Info:   at iteration #15: temp = 0.000000, timing cost = 119, wirelen = 55580
+Info:   at iteration #19: temp = 0.000000, timing cost = 117, wirelen = 55465 
+Info: SA placement time 8.41s
+
+Info: Max frequency for clock '$abc$130125$aiger$o0': 259.61 MHz (PASS at 197.01 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [  1224,   1387) |+
+Info: [  1387,   1550) |+
+Info: [  1550,   1713) |*+
+Info: [  1713,   1876) |****+
+Info: [  1876,   2039) |*******+
+Info: [  2039,   2202) |**********+
+Info: [  2202,   2365) |*********************+
+Info: [  2365,   2528) |**********************+
+Info: [  2528,   2691) |********************+
+Info: [  2691,   2854) |********************************+
+Info: [  2854,   3017) |********************+
+Info: [  3017,   3180) |*************************+
+Info: [  3180,   3343) |************************+
+Info: [  3343,   3506) |*****************************+
+Info: [  3506,   3669) |*****************************************+
+Info: [  3669,   3832) |********************************************+
+Info: [  3832,   3995) |************************************************************ 
+Info: [  3995,   4158) |*****************************************+
+Info: [  4158,   4321) |****************************************************+
+Info: [  4321,   4484) |***************+
+Info: Checksum: 0x20dcb311
+Info: bram-place: no clock delays measured for xc7z020, block RAMs keep the heap placement (-o bram-place=force to run it)
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock '$abc$130125$aiger$o0'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=90686 overused=1732 overuse=1751 tmgfail=16 archfail=NA
+Info:     iter=2 wires=92106 overused=657 overuse=657 tmgfail=49 archfail=NA
+Info:     iter=3 wires=92465 overused=404 overuse=404 tmgfail=13 archfail=NA
+Info:     iter=4 wires=92594 overused=269 overuse=269 tmgfail=25 archfail=NA
+Info:     iter=5 wires=92740 overused=171 overuse=171 tmgfail=52 archfail=NA
+Info:     iter=6 wires=92741 overused=234 overuse=234 tmgfail=8 archfail=NA
+Info:     iter=7 wires=92845 overused=117 overuse=117 tmgfail=9 archfail=NA
+Info:     iter=8 wires=92855 overused=140 overuse=140 tmgfail=4 archfail=NA
+Info:     iter=9 wires=92891 overused=68 overuse=68 tmgfail=44 archfail=NA
+Info:     iter=10 wires=92878 overused=138 overuse=140 tmgfail=0 archfail=NA
+Info:     iter=11 wires=92881 overused=82 overuse=82 tmgfail=8 archfail=NA
+Info:     iter=12 wires=92934 overused=46 overuse=46 tmgfail=20 archfail=NA
+Info:     iter=13 wires=92911 overused=69 overuse=69 tmgfail=4 archfail=NA
+Info:     iter=14 wires=92935 overused=56 overuse=56 tmgfail=19 archfail=NA
+Info:     iter=15 wires=92919 overused=62 overuse=64 tmgfail=4 archfail=NA
+Info:     iter=16 wires=92932 overused=31 overuse=31 tmgfail=16 archfail=NA
+Info:     iter=17 wires=92944 overused=43 overuse=43 tmgfail=4 archfail=NA
+Info:     iter=18 wires=92946 overused=22 overuse=22 tmgfail=4 archfail=NA
+Info:     iter=19 wires=92962 overused=22 overuse=22 tmgfail=0 archfail=NA
+Info:     iter=20 wires=92974 overused=21 overuse=21 tmgfail=0 archfail=NA
+Info:     iter=21 wires=92970 overused=20 overuse=20 tmgfail=0 archfail=NA
+Info:     iter=22 wires=92983 overused=18 overuse=18 tmgfail=0 archfail=NA
+Info:     iter=23 wires=92981 overused=19 overuse=19 tmgfail=0 archfail=NA
+Info:     iter=24 wires=92986 overused=7 overuse=7 tmgfail=0 archfail=NA
+Info:     iter=25 wires=92990 overused=18 overuse=18 tmgfail=0 archfail=NA
+Info:     iter=26 wires=93007 overused=5 overuse=5 tmgfail=0 archfail=NA
+Info:     iter=27 wires=93010 overused=5 overuse=5 tmgfail=0 archfail=NA
+Info:     iter=28 wires=93011 overused=0 overuse=0 tmgfail=0 archfail=0
+Info: 1000 slowest nets by runtime:
+                                                                         $PACKER_GND_NET   2245 1253.0ms
+                                                                           u.r2_sel_q[4]     32 369.9ms
+                                                                               u.fsel[4]     36 331.6ms
+                                                                               u.fsel[1]     83 305.0ms
+                u.$techmap132147$auto$abc_ops_reintegrate.cc:772:reintegrate$101443.A[2]     35 271.2ms
+                                                                          u.r1_sel_q[20]     32 257.8ms
+                                                                               u.fsel[7]     34 248.6ms
+                                                                                u.rhs[2]     96 237.9ms
+                                   u.$techmap130188$abc$101114$lut$aiger101113$3949.A[4]     32 216.9ms
+                                                                                u.op_reg     34 215.3ms
+                                                                                u.rhs[3]     97 212.8ms
+                                                                               u.fsel[0]     44 193.6ms
+                                                                                 u.a[28]     13 192.5ms
+                                                                             u.op_branch     65 181.3ms
+                                                                          u.r2_sel_q[29]     32 180.6ms
+                                   u.$techmap130185$abc$101114$lut$aiger101113$4834.A[4]     33 176.6ms
+                                                                              u.state[6]    258 149.8ms
+                                                                                u.rhs[4]     51 145.7ms
+                                                                  $abc$130125$aiger$o267    211 144.4ms
+                                                                          u.r2_sel_q[10]     32 144.3ms
+                                   u.$techmap130159$abc$101114$lut$aiger101113$3960.A[3]     63 143.7ms
+                                                                          u.r1_sel_q[26]     32 132.9ms
+                                                                                 u.bad_q     33 127.7ms
+                                                                               u.fsel[6]     34 120.6ms
+                                                                                u.is_sub     40 114.2ms
+                                                                                u.rhs[0]     70 111.4ms
+                                                                          u.r2_sel_q[27]     32 110.8ms
+                                                                          u.r1_sel_q[23]     32 110.6ms
+                                                                          u.r1_sel_q[16]     32 105.2ms
+                                                                           u.r1_sel_q[4]     32 102.9ms
+                                                                          u.r1_sel_q[27]     32 102.5ms
+                                                                          u.r1_sel_q[18]     32 101.8ms
+                                                                          u.r2_sel_q[26]     32 101.2ms
+                                                                               u.op_jalr     37 101.0ms
+                                                                           u.r2_sel_q[1]     32 97.4ms
+                                                                          u.r2_sel_q[19]     32 96.8ms
+                                                                         u.mem_addr_q[0]     31 94.7ms
+                                                                          u.r2_sel_q[31]     32 94.6ms
+                                                                                 u.a[30]     15 94.4ms
+                                                                          u.r1_sel_q[10]     32 94.3ms
+                                                                          u.r2_sel_q[24]     32 93.1ms
+                                           $techmap130126$abc$130125$lut$aiger$o139.A[0]     32 91.6ms
+                                                                          u.r1_sel_q[22]     32 90.7ms
+                                           $techmap130126$abc$130125$lut$aiger$o139.A[1]     32 89.2ms
+                                   u.$techmap130185$abc$101114$lut$aiger101113$4834.A[3]     33 88.7ms
+                                                                          u.r1_sel_q[24]     32 86.4ms
+                                                                          u.r1_sel_q[30]     32 86.3ms
+                                                                          u.r1_sel_q[28]     32 86.1ms
+                                                                           u.regs[4][25]      2 86.1ms
+                                                                          u.r2_sel_q[16]     32 85.9ms
+                                                                          u.r1_sel_q[15]     32 83.7ms
+                                                                          u.r2_sel_q[28]     32 82.8ms
+                                                                                 reset_q    144 81.9ms
+                                                                           u.byte_off[1]     33 80.2ms
+                                                                          u.r2_sel_q[25]     32 79.1ms
+                                                                          u.r2_sel_q[18]     32 78.7ms
+                                                                              u.state[4]    196 77.0ms
+                                                                          u.result_q[31]     31 76.9ms
+                                                                           u.r2_sel_q[5]     32 76.8ms
+                                                                          u.r2_sel_q[14]     32 76.2ms
+                                                                           u.r1_sel_q[3]     32 75.4ms
+                                   u.$techmap131377$abc$101114$lut$aiger101113$4205.A[5]      8 74.4ms
+                                                                          u.r2_sel_q[12]     32 70.7ms
+                                                                          u.r2_sel_q[15]     32 70.2ms
+                                                                          u.result_q[22]     31 69.6ms
+                                                                           u.r1_sel_q[8]     32 68.4ms
+                                                                          u.r2_sel_q[13]     32 68.2ms
+                                                                          u.r1_sel_q[11]     32 67.9ms
+                                         u.$techmap131833$abc$101114$lut$aiger$o711.A[1]     19 67.5ms
+                                                                               din_q[20]     22 65.5ms
+                                                                          u.r1_sel_q[17]     32 65.3ms
+                                                                           u.r2_sel_q[8]     32 63.8ms
+                                                                                 u.a[13]     11 63.6ms
+                                                                           u.r2_sel_q[6]     32 63.4ms
+                                                                           u.r1_sel_q[6]     32 63.3ms
+                                                                          u.r1_sel_q[13]     32 63.2ms
+                                                                                u.op_jal     35 61.5ms
+                                                                          u.r2_sel_q[20]     32 61.1ms
+                                                                                 u.a[12]     12 60.0ms
+                                                                             u.state[10]    166 59.0ms
+                                                                          u.r1_sel_q[31]     32 58.9ms
+                                                                                u.op_lui     22 56.0ms
+                                                               u.$abc$101114$aiger$o1053     58 54.2ms
+                                                                          u.r2_sel_q[30]     32 53.8ms
+                                                                           u.r2_sel_q[2]     32 53.7ms
+                                                                             u.state[11]     15 53.6ms
+                                                                                  u.a[1]     13 53.4ms
+                                                                          u.r1_sel_q[29]     32 53.2ms
+                u.$techmap132117$auto$abc_ops_reintegrate.cc:772:reintegrate$101413.A[5]     30 53.1ms
+                                                                          u.r1_sel_q[12]     32 52.7ms
+                                                                                  u.a[2]     13 52.4ms
+                                                                          u.result_q[12]     31 52.3ms
+                                                                          u.r2_sel_q[11]     32 52.1ms
+                                                                                  u.a[3]     15 51.4ms
+                                                                                u.rhs[1]     45 50.5ms
+                                                                              u.op_auipc     34 49.5ms
+                                                                           u.result_q[1]     31 49.3ms
+                                   u.$techmap130279$abc$101114$lut$aiger101113$7467.A[1]     19 49.2ms
+                                                                              u.state[7]     98 49.0ms
+                                        u.$techmap130581$abc$101114$lut$aiger$o1682.A[4]     12 48.9ms
+                                                                               din_q[22]     22 48.5ms
+                                                                          u.result_q[21]     31 47.8ms
+                                                                           u.byte_off[0]     36 47.7ms
+                                                                          u.wr_sel_q[20]     33 47.4ms
+                                                                          u.wr_sel_q[23]     33 46.5ms
+                                                                          u.result_q[20]     31 46.3ms
+                                                                           u.r1_sel_q[7]     32 46.3ms
+                                                                           u.result_q[5]     31 46.1ms
+                                                                           u.r1_sel_q[2]     32 46.1ms
+                                                                              u.state[2]     38 45.8ms
+                                                                         u.mem_addr_q[1]     30 45.4ms
+                                                                          u.r1_sel_q[14]     32 44.9ms
+                                                                           u.r2_sel_q[3]     32 44.7ms
+                                                                                  u.a[5]     12 44.3ms
+                                                                                 u.a[24]     12 43.7ms
+                                                                          u.wr_sel_q[12]     33 43.6ms
+                                                                                 u.a[15]     13 43.2ms
+                                                                                  u.a[7]     13 43.1ms
+                                                                           u.r2_sel_q[7]     32 42.9ms
+                                                                          u.wr_sel_q[21]     33 42.8ms
+                                                                          u.wr_sel_q[26]     33 42.6ms
+                                                                              u.u0[2][5]      1 42.6ms
+                u.$techmap132209$auto$abc_ops_reintegrate.cc:772:reintegrate$101508.A[2]      1 42.3ms
+                                                                                 u.a[20]     13 42.2ms
+                                                                          u.result_q[28]     31 41.9ms
+                                                                           u.regs[8][10]      2 41.6ms
+                                                                           u.wr_sel_q[4]     33 41.4ms
+                                                                          u.result_q[23]     31 41.2ms
+                                                                          u.r2_sel_q[23]     32 41.2ms
+                                                                          u.r2_sel_q[17]     32 41.2ms
+                                                                                 u.a[14]     12 40.9ms
+                                                                            u.regs[4][5]      2 40.7ms
+                                                                          u.result_q[26]     31 40.6ms
+                                                                           u.r1_sel_q[1]     32 40.6ms
+                                   u.$techmap130240$abc$101114$lut$aiger101113$7561.A[3]      3 40.4ms
+                                                                          u.r2_sel_q[21]     32 40.2ms
+                                                                          u.regs[25][19]      2 39.7ms
+                                                                          u.r1_sel_q[19]     32 39.3ms
+                                                                          u.result_q[16]     31 38.5ms
+                                                                                din_q[9]     18 38.3ms
+                                                                         u.shift_mid[31]     20 38.1ms
+                                                                           u.result_q[7]     31 37.8ms
+                                                                          u.result_q[15]     31 36.6ms
+                                                                          u.result_q[13]     31 36.5ms
+                                                                          u.result_q[25]     31 36.5ms
+                                                                          u.r2_sel_q[22]     32 36.4ms
+                                                                          u.wr_sel_q[19]     33 36.2ms
+                                                                           u.r1_sel_q[5]     32 36.0ms
+                                                                                 u.a[31]     16 35.6ms
+                                                                          u.r1_sel_q[25]     32 35.4ms
+                                   u.$techmap130838$abc$101114$lut$aiger101113$4505.A[3]      1 35.4ms
+                                                                         u.shift_mid[15]      6 35.1ms
+                                        u.$techmap130644$abc$101114$lut$aiger$o1191.A[1]     16 34.9ms
+                                                                          u.r1_sel_q[21]     32 34.2ms
+                                                                           u.rf_valid[1]      2 34.1ms
+                                                                          u.wr_sel_q[22]     33 34.1ms
+                u.$techmap131989$auto$abc_ops_reintegrate.cc:772:reintegrate$101284.A[0]     11 34.0ms
+                                                                           u.result_q[0]     31 33.9ms
+                                                                                  u.a[6]     13 33.7ms
+                                                                         u.shift_mid[27]      6 33.3ms
+                                                                           u.result_q[4]     31 33.2ms
+                                                                          u.result_q[27]     31 33.1ms
+                                                                                   pc[1]      5 32.9ms
+                                                                          u.wr_sel_q[14]     33 32.6ms
+                                                                               u.fsel[2]     24 32.2ms
+                                                                          u.regs[27][25]      2 32.1ms
+                                                                               din_q[23]     22 31.8ms
+                                                                           u.regs[18][5]      2 31.7ms
+                                                                          u.result_q[30]     31 31.6ms
+                                                                                 u.a[17]     12 31.5ms
+                                                                          u.result_q[14]     31 31.4ms
+                                                                               din_q[17]     19 31.3ms
+                                                                           u.wr_sel_q[6]     33 30.7ms
+                                                                               u.rhs[26]      6 30.5ms
+                                                                               din_q[14]      6 30.5ms
+                                                                           u.regs[14][0]      2 30.4ms
+                                                                               u.rhs[31]      6 30.2ms
+                                                                           u.result_q[8]     31 30.0ms
+                                                                                 u.a[21]     11 30.0ms
+                                                                          u.result_q[11]     31 30.0ms
+                                                                           u.wr_sel_q[9]     33 29.7ms
+                                                                           u.result_q[3]     31 29.7ms
+                                                                                 u.a[19]     13 29.5ms
+                                                                               din_q[30]      7 29.3ms
+                                                                               din_q[19]     34 29.3ms
+                                                                           u.r2_sel_q[9]     32 29.2ms
+                                                                          u.result_q[10]     31 29.1ms
+                                                                              u.state[1]     35 29.1ms
+                                                                         u.shift_mid[18]      5 29.1ms
+                                                                                 u.a[26]     13 29.0ms
+                                                                          u.wr_sel_q[18]     33 28.7ms
+                                                                          u.result_q[18]     31 28.3ms
+                                                                                 u.a[11]     12 28.3ms
+                                                                         u.rd_mask_q[24]      1 28.3ms
+                                                                          u.wr_sel_q[16]     33 28.2ms
+                                                                           u.result_q[9]     31 28.2ms
+                                                                               u.rhs[22]      4 28.1ms
+                                                                          u.result_q[19]     31 28.0ms
+                                                                               u.rhs[10]      5 27.9ms
+                                                                           u.r1_sel_q[9]     32 27.8ms
+                                                                          u.wr_sel_q[31]     33 27.7ms
+                                                                               din_q[10]     20 27.6ms
+                                        u.$techmap131757$abc$101114$lut$aiger$o7314.A[1]     12 27.5ms
+                                                                           u.result_q[6]     31 27.5ms
+                                                                                 u.a[23]     13 27.1ms
+                                                                           u.result_q[2]     31 27.1ms
+                                                                                  u.a[4]     14 27.0ms
+                                                                          u.wr_sel_q[15]     33 26.5ms
+                                        u.$techmap130902$abc$101114$lut$aiger$o4499.A[2]      2 26.3ms
+                                         u.$techmap130511$abc$101114$lut$aiger$o427.A[2]      3 26.1ms
+                u.$techmap132088$auto$abc_ops_reintegrate.cc:772:reintegrate$101383.A[5]      1 25.9ms
+                                                                               din_q[26]      6 25.5ms
+                                                                          u.wr_sel_q[25]     33 25.4ms
+                                                                          u.result_q[24]     31 25.3ms
+                                                                         u.load_word[31]      5 24.8ms
+                u.$techmap132009$auto$abc_ops_reintegrate.cc:772:reintegrate$101304.A[1]      2 24.8ms
+                                                                                din_q[6]      9 24.7ms
+                                                                           u.regs[12][5]      2 24.7ms
+                                                                               u.fsel[5]      7 24.7ms
+                                                                           u.regs[11][7]      2 24.4ms
+                                                                                  u.a[0]     10 24.3ms
+                                                                                 u.a[22]     12 24.1ms
+                                                                          u.regs[16][12]      2 24.0ms
+                                                                           u.regs[1][25]      2 24.0ms
+                                                                         u.bank_a[2][18]      1 24.0ms
+                                                                               din_q[16]     19 23.9ms
+                                                                               u.rhs[23]      5 23.9ms
+                                                                               u.rhs[12]      4 23.8ms
+                                                                           u.regs[17][0]      2 23.8ms
+                                        u.$techmap130644$abc$101114$lut$aiger$o1191.A[4]     24 23.6ms
+                                                                         u.shift_mid[21]      4 23.6ms
+                                                                                  u.b[2]      5 23.5ms
+                                                                          u.regs[14][20]      2 23.3ms
+                                                                          u.result_q[29]     31 23.3ms
+                                                                         u.bank_b[0][22]      1 23.3ms
+                                                                              u.state[5]     35 23.2ms
+                                                                          u.regs[26][17]      2 23.2ms
+                                                                          u.wr_sel_q[24]     33 23.1ms
+                                                                           u.wr_sel_q[8]     33 22.7ms
+                                                                                  u.a[8]     12 22.5ms
+                                                                               din_q[24]     37 22.5ms
+                                                                              u.a0[0][8]      5 22.5ms
+                                                                           u.alu_calc[7]      1 22.3ms
+                u.$techmap131933$auto$abc_ops_reintegrate.cc:772:reintegrate$101198.A[3]      1 22.3ms
+                                                                          u.wr_sel_q[11]     33 22.0ms
+                                                                               din_q[21]     22 22.0ms
+                                                                            u.regs[4][0]      2 21.9ms
+                                                                          u.regs[16][21]      2 21.7ms
+                                                                         u.pc_target[25]      2 21.6ms
+                                                                                 u.a[10]     12 21.4ms
+                                                                           u.wr_sel_q[5]     33 21.4ms
+                                                                           u.regs[8][18]      2 21.4ms
+                                                                          u.pc_next4[10]      3 21.0ms
+                                                                                 u.b[12]      5 20.5ms
+                                                                           u.regs[19][8]      2 20.4ms
+                                                                           u.regs[5][19]      2 20.4ms
+                                                                          u.shift_mid[1]      6 20.2ms
+                                                                                u.rhs[9]      5 20.2ms
+                                                                          u.wr_sel_q[17]     33 20.1ms
+                                                                                u.rhs[7]      5 20.0ms
+                                                                                 u.a[18]     11 20.0ms
+                                                                                  u.a[9]     13 20.0ms
+                                                                         u.pc_target[30]      2 20.0ms
+                                                                         $PACKER_VCC_NET    670 20.0ms
+                                                                             u.u_prop[1]      4 20.0ms
+                                                                            u.less_ar[0]      1 19.8ms
+                                                                                  md[25]      1 19.8ms
+                                                                               din_q[18]     19 19.7ms
+                                                                          u.regs[12][16]      2 19.6ms
+                                                                           u.regs[1][24]      2 19.3ms
+                u.$techmap131996$auto$abc_ops_reintegrate.cc:772:reintegrate$101291.A[1]      4 19.2ms
+                                                                          u.regs[26][19]      2 19.2ms
+                                                                          u.regs[20][15]      2 19.2ms
+                                                                               din_q[31]     35 18.8ms
+                                                                         u.shift_mid[17]      5 18.7ms
+                                                                          u.wr_sel_q[29]     33 18.7ms
+                                                                            u.regs[2][0]      2 18.6ms
+                                                                               din_q[15]     19 18.6ms
+                                                                           u.wr_sel_q[2]     33 18.6ms
+                                                                          u.result_q[17]     31 18.5ms
+                u.$techmap132153$auto$abc_ops_reintegrate.cc:772:reintegrate$101448.A[4]      1 18.5ms
+                                                                          u.wr_sel_q[30]     33 18.4ms
+                                                                         u.shift_mid[10]      5 18.4ms
+                                   u.$techmap130264$abc$101114$lut$aiger101113$6988.A[4]      5 18.3ms
+                                                                           u.regs[14][7]      2 18.1ms
+                                                                                  u.b[4]      6 17.9ms
+                                                                                  u.b[3]      6 17.8ms
+                u.$techmap132065$auto$abc_ops_reintegrate.cc:772:reintegrate$101360.A[2]      1 17.8ms
+                                                                                din_q[0]      2 17.6ms
+                                                                          u.wr_sel_q[13]     33 17.5ms
+                u.$techmap132209$auto$abc_ops_reintegrate.cc:772:reintegrate$101508.A[3]      1 17.4ms
+                                                                          u.shift_mid[5]      6 17.4ms
+                                   u.$techmap130279$abc$101114$lut$aiger101113$7467.A[2]      2 17.4ms
+                                                                           u.regs[17][2]      2 17.3ms
+                                                                  $abc$130125$aiger$o141      1 17.3ms
+                                                                          u.regs[17][20]      2 17.1ms
+                                                                                din_q[8]     18 17.1ms
+                u.$techmap131994$auto$abc_ops_reintegrate.cc:772:reintegrate$101289.A[1]      4 17.0ms
+                u.$techmap132086$auto$abc_ops_reintegrate.cc:772:reintegrate$101381.A[4]      1 17.0ms
+                                        u.$techmap131757$abc$101114$lut$aiger$o7314.A[2]     20 17.0ms
+                                                                                  u.fsub     23 17.0ms
+                                        u.$techmap130538$abc$101114$lut$aiger$o1683.A[2]     35 16.9ms
+                                                                              u.state[3]      5 16.7ms
+                                                                               din_q[11]      6 16.7ms
+                                                                  $abc$130125$aiger$o239      1 16.6ms
+                                                                           u.wr_sel_q[1]     33 16.6ms
+                                                                                 u.a[27]     13 16.6ms
+                                         u.$techmap130863$abc$101114$lut$aiger$o157.A[0]      3 16.6ms
+                                                                          u.shift_mid[6]      6 16.5ms
+                                                                          u.wr_sel_q[27]     33 16.5ms
+                                   u.$techmap130838$abc$101114$lut$aiger101113$4505.A[4]      1 16.3ms
+                                                                           u.regs[18][0]      2 16.3ms
+                                                                          u.regs[19][13]      2 16.3ms
+                u.$techmap131860$auto$abc_ops_reintegrate.cc:772:reintegrate$101125.A[2]      1 16.2ms
+                                                                          u.regs[13][25]      2 16.2ms
+                u.$techmap132119$auto$abc_ops_reintegrate.cc:772:reintegrate$101415.A[3]      1 16.0ms
+                                                                                 u.b[15]      5 16.0ms
+                                                                           u.regs[14][4]      2 15.9ms
+                                                                           u.regs[29][7]      2 15.7ms
+                                                                              u.p0[0][5]      1 15.7ms
+                                                                          u.regs[31][25]      2 15.7ms
+                                        u.$techmap130884$abc$101114$lut$aiger$o1176.A[4]      1 15.6ms
+                                                                           u.regs[7][27]      2 15.5ms
+                                                                          u.regs[17][12]      2 15.5ms
+                                                                          u.regs[22][20]      2 15.5ms
+                                                                           u.regs[28][5]      2 15.4ms
+                                                                            u.regs[9][7]      2 15.4ms
+                                                                          u.alu_calc[18]      1 15.4ms
+                                                                           u.regs[29][5]      2 15.4ms
+                                                                  $abc$130125$aiger$o183      1 15.4ms
+                                                                                  pc[17]      6 15.3ms
+                                                                                  pc[12]      6 15.1ms
+                                   u.$techmap130558$abc$101114$lut$aiger101113$3749.A[2]      1 15.0ms
+                u.$techmap132008$auto$abc_ops_reintegrate.cc:772:reintegrate$101303.A[3]      5 15.0ms
+                                                                                 u.a[29]     13 14.9ms
+                u.$techmap131934$auto$abc_ops_reintegrate.cc:772:reintegrate$101199.A[5]      1 14.9ms
+                                                                              u.n0[2][7]      1 14.9ms
+                                                                           u.regs[1][19]      2 14.9ms
+                                                                               din_q[25]      6 14.8ms
+                                         u.$techmap130511$abc$101114$lut$aiger$o427.A[1]      3 14.8ms
+                                                                          u.shift_mid[7]      6 14.8ms
+                                                                           u.regs[16][3]      2 14.7ms
+                                                                                   pc[4]      5 14.6ms
+                                                                         u.load_word[24]      4 14.5ms
+                                                                                u.rhs[5]      5 14.4ms
+                                                                               din_q[27]      6 14.3ms
+                                         u.$techmap131613$abc$101114$lut$aiger$o783.A[2]      2 14.3ms
+                                                                          u.pc_imm_q[14]      1 14.3ms
+                                                                           u.wr_sel_q[7]     33 14.3ms
+                                                                         u.shift_mid[16]      5 14.2ms
+                u.$techmap132226$auto$abc_ops_reintegrate.cc:772:reintegrate$101525.A[2]      1 14.2ms
+                                                                         u.pc_target[16]      2 14.2ms
+                                                                         u.shift_mid[14]      6 14.2ms
+                                                                           u.alu_calc[3]      1 14.2ms
+                                   u.$techmap130448$abc$101114$lut$aiger101113$3810.A[0]      1 14.1ms
+                                                                               u.rhs[11]      4 14.1ms
+                                                                            u.regs[6][7]      2 14.1ms
+                                                                u.$abc$101114$aiger$o432      1 14.0ms
+                                                                                  pc[19]      6 13.9ms
+                                                                         u.pc_target[17]      2 13.9ms
+                                                                               u.rhs[16]      5 13.9ms
+                                                                          u.regs[21][19]      2 13.9ms
+                                                                           u.regs[8][27]      2 13.8ms
+                                        u.$techmap130839$abc$101114$lut$aiger$o1179.A[3]      1 13.8ms
+                                                                                 u.b[22]      4 13.8ms
+                                                                           u.regs[4][24]      2 13.8ms
+                                                                            u.regs[3][1]      2 13.8ms
+                u.$techmap131940$auto$abc_ops_reintegrate.cc:772:reintegrate$101205.A[2]      1 13.8ms
+                                                                              u.eq_ar[1]      1 13.7ms
+                u.$techmap131884$auto$abc_ops_reintegrate.cc:772:reintegrate$101149.A[3]      1 13.7ms
+                                                               u.$abc$101114$aiger$o1099     32 13.6ms
+                                        u.$techmap130351$abc$101114$lut$aiger$o4487.A[4]      2 13.6ms
+                                                                         u.load_word[29]      4 13.6ms
+                u.$techmap131994$auto$abc_ops_reintegrate.cc:772:reintegrate$101289.A[3]      3 13.5ms
+                                                                          u.regs[10][22]      2 13.5ms
+                                                                         u.shift_mid[19]      7 13.5ms
+                                                                         u.load_word[23]      4 13.5ms
+                                                                                  pc[28]      5 13.5ms
+                u.$techmap131887$auto$abc_ops_reintegrate.cc:772:reintegrate$101152.A[4]      1 13.4ms
+                                                                                 u.b[20]      4 13.4ms
+                                                                          u.regs[29][25]      2 13.4ms
+                                                                           u.regs[15][7]      2 13.4ms
+                                                                         u.shift_mid[25]      4 13.4ms
+                u.$techmap131939$auto$abc_ops_reintegrate.cc:772:reintegrate$101204.A[5]      1 13.2ms
+                                                                                din_q[5]      9 13.2ms
+                                                                         u.load_word[25]      4 13.2ms
+                                        u.$techmap130287$abc$101114$lut$aiger$o5012.A[2]      2 13.2ms
+                                                                                 u.a[16]     12 13.2ms
+                                                                         u.addr_imm_q[6]      2 13.2ms
+                                                                                 u.b[11]      5 13.1ms
+                                                                         u.load_word[18]      3 13.1ms
+                                                                               u.rhs[20]      5 13.0ms
+                u.$techmap132016$auto$abc_ops_reintegrate.cc:772:reintegrate$101311.A[2]     12 13.0ms
+                                                                         u.pc_target[26]      2 13.0ms
+                                        u.$techmap130762$abc$101114$lut$aiger$o4496.A[2]      2 13.0ms
+                                                                                   pc[3]      5 12.9ms
+                                                                           u.regs[7][14]      2 12.8ms
+                                                                          u.pc_next4[28]      3 12.8ms
+                u.$techmap131924$auto$abc_ops_reintegrate.cc:772:reintegrate$101189.A[4]      1 12.8ms
+                                                                           u.regs[5][25]      2 12.8ms
+                                                                            u.regs[3][0]      2 12.8ms
+                                                                          u.regs[10][13]      2 12.7ms
+                                                                          u.regs[25][14]      2 12.7ms
+                                                                         u.shift_mid[11]      6 12.7ms
+                                                                                 u.b[23]      4 12.7ms
+                                                                         u.load_word[14]      2 12.7ms
+                                                                                 u.b[27]      3 12.6ms
+                                                                           u.wr_sel_q[3]     33 12.6ms
+                                        u.$techmap130756$abc$101114$lut$aiger$o1185.A[4]      1 12.5ms
+                u.$techmap131989$auto$abc_ops_reintegrate.cc:772:reintegrate$101284.A[2]      2 12.5ms
+                                                                           u.regs[16][0]      2 12.5ms
+                                                                                 u.b[16]      3 12.5ms
+                                                                         u.pc_target[29]      2 12.4ms
+                                                                           u.regs[24][0]      2 12.4ms
+                                                                               u.op_load      5 12.4ms
+                                         u.$techmap130675$abc$101114$lut$aiger$o437.A[1]      3 12.3ms
+                                                                         u.bank_b[3][18]      1 12.3ms
+                                                                          u.shift_mid[2]      6 12.2ms
+                                                                          u.pc_target[4]      2 12.2ms
+                                                                                 u.f3[1]      1 12.2ms
+                                                                           u.regs[28][6]      2 12.2ms
+                u.$techmap131990$auto$abc_ops_reintegrate.cc:772:reintegrate$101285.A[2]      1 12.2ms
+                                         u.$techmap130524$abc$101114$lut$aiger$o426.A[2]      2 12.1ms
+                                   u.$techmap131250$abc$101114$lut$aiger101113$4257.A[5]      1 12.1ms
+                                                                         u.bank_b[1][18]      1 12.1ms
+                                                                          u.regs[16][19]      2 12.1ms
+                                                                                  pc[16]      6 12.0ms
+                u.$techmap132016$auto$abc_ops_reintegrate.cc:772:reintegrate$101311.A[1]     11 12.0ms
+                u.$techmap132076$auto$abc_ops_reintegrate.cc:772:reintegrate$101371.A[4]      1 12.0ms
+                                                                         u.shift_mid[30]      5 12.0ms
+                                        u.$techmap130351$abc$101114$lut$aiger$o4487.A[2]      2 11.9ms
+                                                                          u.bank_b[0][3]      1 11.9ms
+                                                                          u.regs[26][20]      2 11.9ms
+                                                                              u.state[9]     37 11.9ms
+                                                                         u.shift_mid[23]      8 11.8ms
+                                                                                din_q[2]      6 11.8ms
+                                                                          u.regs[22][21]      2 11.8ms
+                                                                          u.bank_b[3][7]      1 11.8ms
+                                                                              u.a0[1][8]      3 11.8ms
+                                                                          u.regs[18][20]      2 11.7ms
+                u.$techmap131986$auto$abc_ops_reintegrate.cc:772:reintegrate$101281.A[4]      1 11.7ms
+                                                                                  pc[14]      6 11.7ms
+                                                                                   pc[7]      5 11.7ms
+                                   u.$techmap130780$abc$101114$lut$aiger101113$8540.A[4]      1 11.6ms
+                                                                  $abc$130125$aiger$o272      1 11.6ms
+                                                                          u.pc_next4[15]      3 11.5ms
+                                        u.$techmap130269$abc$101114$lut$aiger$o5009.A[2]      2 11.5ms
+                                                                                  pc[21]      6 11.4ms
+                                                                          u.rf_valid[23]      2 11.4ms
+                                                                                  u.b[7]      6 11.4ms
+                                                                          u.regs[30][27]      2 11.3ms
+                                                                         u.shift_mid[29]      4 11.3ms
+                                         u.$techmap130528$abc$101114$lut$aiger$o425.A[1]      3 11.3ms
+                                                                            u.regs[2][5]      2 11.3ms
+                                                                       u.address_calc[7]      2 11.3ms
+                                                                           u.regs[6][15]      2 11.3ms
+                                         u.$techmap130609$abc$101114$lut$aiger$o445.A[0]      3 11.3ms
+                                                                          u.regs[15][12]      2 11.3ms
+                                                                            u.regs[4][4]      2 11.2ms
+                u.$techmap131997$auto$abc_ops_reintegrate.cc:772:reintegrate$101292.A[3]      2 11.2ms
+                                                                          u.regs[23][10]      2 11.2ms
+                u.$techmap132207$auto$abc_ops_reintegrate.cc:772:reintegrate$101506.A[4]      1 11.1ms
+                                                                          u.regs[22][13]      2 11.1ms
+                                                                          u.regs[11][26]      2 11.1ms
+                                                                          u.regs[23][15]      2 11.1ms
+                                        u.$techmap131537$abc$101114$lut$aiger$o1137.A[1]      1 11.1ms
+                                                                         u.bank_b[3][19]      1 11.1ms
+                                                                          u.regs[13][15]      2 11.1ms
+                                                                                  pc[11]      6 11.1ms
+                u.$techmap132053$auto$abc_ops_reintegrate.cc:772:reintegrate$101348.A[3]      1 11.0ms
+                                                                          u.regs[26][24]      2 11.0ms
+                                                                           u.regs[2][18]      2 11.0ms
+                                                                              u.n0[0][8]      3 11.0ms
+                                                                                u.rhs[6]      5 11.0ms
+                                                                          u.regs[10][18]      2 10.9ms
+                u.$techmap132008$auto$abc_ops_reintegrate.cc:772:reintegrate$101303.A[2]      3 10.9ms
+                                                                              u.p0[3][4]      1 10.9ms
+                                                                          u.regs[11][29]      2 10.8ms
+                                                                           u.regs[19][1]      2 10.8ms
+                                                                          u.regs[22][17]      2 10.8ms
+                u.$techmap132072$auto$abc_ops_reintegrate.cc:772:reintegrate$101367.A[3]      1 10.8ms
+                                   u.$techmap130622$abc$101114$lut$aiger101113$7483.A[3]      2 10.7ms
+                                                                                  pc[24]      5 10.7ms
+                                                                           u.regs[3][20]      2 10.7ms
+                                                                           u.regs[31][5]      2 10.7ms
+                                   u.$techmap130640$abc$101114$lut$aiger101113$4609.A[4]      1 10.7ms
+                                                                            u.regs[8][6]      2 10.7ms
+                                                                         u.pc_target[24]      2 10.6ms
+                                                                          u.regs[15][11]      2 10.6ms
+                                                                  $abc$130125$aiger$o254      1 10.6ms
+                u.$techmap131999$auto$abc_ops_reintegrate.cc:772:reintegrate$101294.A[4]      2 10.6ms
+                                                                          u.regs[30][15]      2 10.6ms
+                                                               u.$abc$101114$aiger$o1087     31 10.6ms
+                                                                         u.shift_out[25]      1 10.5ms
+                u.$techmap131897$auto$abc_ops_reintegrate.cc:772:reintegrate$101162.A[2]      1 10.5ms
+                                                                          u.bank_a[0][2]      1 10.4ms
+                                                                          u.regs[21][12]      2 10.4ms
+                                                                               u.rhs[28]      5 10.4ms
+                                                                          u.regs[19][24]      2 10.4ms
+                                  u.$techmap131328$abc$101114$lut$aiger101113$10561.A[4]      1 10.4ms
+                                                                              u.u0[1][8]      4 10.3ms
+                                                                          u.regs[11][15]      2 10.3ms
+                                                                           u.regs[11][5]      2 10.2ms
+                                                                                  pc[22]      6 10.2ms
+                                                                          u.regs[11][30]      2 10.1ms
+                                                                          u.regs[18][19]      2 10.1ms
+                                                                           u.regs[7][20]      2 10.1ms
+                                                                                 u.b[14]      5 10.1ms
+                                                                            u.regs[9][4]      2 10.1ms
+                                        u.$techmap130680$abc$101114$lut$aiger$o3236.A[1]      2 10.1ms
+                                                                          u.regs[19][10]      2 10.0ms
+                                                                      u.address_calc[21]      2 10.0ms
+                                        u.$techmap130644$abc$101114$lut$aiger$o1191.A[3]      1 10.0ms
+                                                                            u.regs[9][1]      2 10.0ms
+                                                                           u.regs[19][4]      2 10.0ms
+                                                                                u.op_imm      1 10.0ms
+                                   u.$techmap130418$abc$101114$lut$aiger101113$7177.A[4]      2 9.9ms
+                                        u.$techmap131695$abc$101114$lut$aiger$o7234.A[1]     33 9.9ms
+                u.$techmap131992$auto$abc_ops_reintegrate.cc:772:reintegrate$101287.A[1]      1 9.9ms
+                                                                         u.shift_out[31]      1 9.9ms
+                                                                           u.regs[8][20]      2 9.9ms
+                                        u.$techmap131664$abc$101114$lut$aiger$o1131.A[3]      1 9.9ms
+                                                                          u.regs[12][19]      2 9.9ms
+                                                                         u.bank_b[0][25]      1 9.9ms
+                                                                           u.regs[20][6]      2 9.9ms
+                                                                           u.regs[8][28]      2 9.9ms
+                                                                          u.regs[18][13]      2 9.8ms
+                                                                            u.regs[2][7]      2 9.8ms
+                                                                          u.regs[28][20]      2 9.8ms
+                                                                  $abc$130125$aiger$o151      1 9.8ms
+                                                                           u.regs[5][17]      2 9.8ms
+                                                                                  u.b[0]      5 9.7ms
+                                                                          u.bank_a[3][8]      1 9.7ms
+                                   u.$techmap130317$abc$101114$lut$aiger101113$7185.A[4]      3 9.7ms
+                                                                          u.wr_sel_q[28]     33 9.6ms
+                                                                          u.pc_next4[14]      3 9.6ms
+                                                                          u.regs[23][19]      2 9.6ms
+                                                                          u.regs[26][12]      2 9.6ms
+                                        u.$techmap130590$abc$101114$lut$aiger$o4493.A[3]      2 9.6ms
+                                                                           u.alu_calc[0]      1 9.6ms
+                                                                              u.p0[1][4]      1 9.5ms
+                u.$techmap131879$auto$abc_ops_reintegrate.cc:772:reintegrate$101144.A[5]      1 9.5ms
+                                                                              u.eq_ab[3]      3 9.5ms
+                                   u.$techmap131202$abc$101114$lut$aiger101113$7513.A[5]      2 9.5ms
+                                                                           u.regs[2][17]      2 9.5ms
+                                                                            u.regs[1][6]      2 9.5ms
+                                                                           u.regs[2][13]      2 9.5ms
+                u.$techmap131990$auto$abc_ops_reintegrate.cc:772:reintegrate$101285.A[3]      2 9.4ms
+                                                                                  u.b[6]      6 9.4ms
+                                                               u.$abc$101114$aiger$o7170     15 9.4ms
+                u.$techmap132263$auto$abc_ops_reintegrate.cc:772:reintegrate$101561.A[5]      4 9.4ms
+                                                                               din_q[29]      7 9.4ms
+                                        u.$techmap130762$abc$101114$lut$aiger$o4496.A[3]      2 9.3ms
+                                                                                u.cmp_ar      1 9.3ms
+                u.$techmap132009$auto$abc_ops_reintegrate.cc:772:reintegrate$101304.A[2]      1 9.3ms
+                                                                           u.regs[24][1]      2 9.3ms
+                                                                          u.bank_a[3][6]      1 9.3ms
+                                                                         u.bank_a[3][18]      1 9.3ms
+                                                                         u.shift_mid[12]      6 9.3ms
+                                                                         u.bank_b[1][24]      1 9.3ms
+                                                                          u.regs[25][12]      2 9.3ms
+                                        u.$techmap130713$abc$101114$lut$aiger$o1044.A[1]      2 9.2ms
+                                                                               u.rhs[21]      4 9.2ms
+                                                                            u.regs[5][2]      2 9.2ms
+                                                                  $abc$130125$aiger$o279      1 9.2ms
+                u.$techmap132216$auto$abc_ops_reintegrate.cc:772:reintegrate$101515.A[3]      1 9.2ms
+                                                                          u.regs[23][20]      2 9.1ms
+                                                                u.$abc$101114$aiger$o101      1 9.1ms
+                                                                          u.regs[19][26]      2 9.1ms
+                                                                          u.regs[23][17]      2 9.1ms
+                                                                           u.regs[3][13]      2 9.1ms
+                                                                                  pc[23]      6 9.1ms
+                                                                            u.regs[8][5]      2 9.0ms
+                                                                          u.regs[10][19]      2 9.0ms
+                                                                          u.shift_mid[9]      5 9.0ms
+                                                                           u.regs[3][22]      2 9.0ms
+                                                                          u.bank_a[2][8]      1 9.0ms
+                                                                         u.load_word[28]      4 9.0ms
+                                                                          u.bank_b[0][7]      1 9.0ms
+                                        u.$techmap130801$abc$101114$lut$aiger$o1182.A[3]      1 9.0ms
+                                                                          u.regs[13][17]      2 9.0ms
+                                                                           u.pc_imm_q[1]      2 9.0ms
+                                                                          u.regs[14][10]      2 8.9ms
+                                   u.$techmap130246$abc$101114$lut$aiger101113$3926.A[4]      1 8.9ms
+                                                                                  pc[10]      6 8.9ms
+                                         u.$techmap130675$abc$101114$lut$aiger$o437.A[2]      3 8.9ms
+                                                                           u.regs[11][4]      2 8.9ms
+                                                                               din_q[13]      7 8.9ms
+                                                                               u.rhs[15]      5 8.9ms
+                                        u.$techmap131479$abc$101114$lut$aiger$o1140.A[1]      1 8.8ms
+                                                                          u.regs[25][16]      2 8.8ms
+                                                                                  pc[26]      5 8.8ms
+                                                                           u.pc_next4[4]      3 8.8ms
+                                         u.$techmap130863$abc$101114$lut$aiger$o157.A[2]      3 8.8ms
+                                                                                 u.b[31]      4 8.8ms
+                u.$techmap131874$auto$abc_ops_reintegrate.cc:772:reintegrate$101139.A[4]      1 8.8ms
+                                                                          u.regs[14][17]      2 8.8ms
+                                                                           u.regs[23][3]      2 8.8ms
+                                                                                  md[28]      1 8.7ms
+                                                                                  pc[20]      6 8.7ms
+                                         u.$techmap130870$abc$101114$lut$aiger$o905.A[2]      2 8.7ms
+                u.$techmap132151$auto$abc_ops_reintegrate.cc:772:reintegrate$101446.A[4]      1 8.7ms
+                                                                          u.shift_out[9]      1 8.7ms
+                                                                                 u.b[10]      4 8.7ms
+                                        u.$techmap130323$abc$101114$lut$aiger$o5024.A[2]      2 8.7ms
+                                                               u.$abc$101114$aiger$o7149      2 8.7ms
+                                                                          u.regs[25][21]      2 8.7ms
+                                                                         u.shift_mid[24]      5 8.7ms
+                                                                           u.regs[19][5]      2 8.7ms
+                                   u.$techmap131037$abc$101114$lut$aiger101113$7014.A[3]      2 8.7ms
+                                   u.$techmap130558$abc$101114$lut$aiger101113$3749.A[3]      1 8.6ms
+                                                                              u.n0[3][4]      1 8.6ms
+                u.$techmap132073$auto$abc_ops_reintegrate.cc:772:reintegrate$101368.A[2]      1 8.6ms
+                                                                          u.regs[16][13]      2 8.6ms
+                                                                          u.regs[17][25]      2 8.6ms
+                                                                         u.bank_a[1][19]      1 8.6ms
+                u.$techmap132013$auto$abc_ops_reintegrate.cc:772:reintegrate$101308.A[4]      1 8.6ms
+                                                                          u.bank_a[3][0]      1 8.6ms
+                                                                          u.regs[18][16]      2 8.6ms
+                                                                           u.regs[9][26]      2 8.5ms
+                                        u.$techmap130465$abc$101114$lut$aiger$o4490.A[3]      2 8.5ms
+                                                                              u.a0[0][2]      1 8.5ms
+                                                                         u.bank_b[1][19]      1 8.5ms
+                                                                                  pc[29]      5 8.5ms
+                                                                          u.regs[25][20]      2 8.4ms
+                                                                           u.regs[24][7]      2 8.4ms
+                                        u.$techmap131610$abc$101114$lut$aiger$o1134.A[1]      1 8.4ms
+                                                                         u.mem_addr_q[4]      1 8.4ms
+                                                                           u.regs[7][24]      2 8.4ms
+                                                                        u.early_write_ok      1 8.4ms
+                                   u.$techmap131721$abc$101114$lut$aiger101113$4017.A[2]      1 8.4ms
+                                                                           u.regs[1][13]      2 8.4ms
+                                  u.$techmap130816$abc$101114$lut$aiger101113$10168.A[4]      1 8.4ms
+                                                                                 u.a[25]     12 8.4ms
+                                                                          u.regs[27][21]      2 8.4ms
+                                                                          u.regs[18][30]      2 8.3ms
+                u.$techmap132065$auto$abc_ops_reintegrate.cc:772:reintegrate$101360.A[3]      1 8.3ms
+                                         u.$techmap130679$abc$101114$lut$aiger$o436.A[1]      2 8.3ms
+                                                                              u.n0[0][0]      1 8.3ms
+                                                                           u.regs[27][2]      2 8.3ms
+                                                                           u.regs[1][10]      2 8.3ms
+                                                                           u.regs[28][1]      2 8.3ms
+                u.$techmap131907$auto$abc_ops_reintegrate.cc:772:reintegrate$101172.A[4]      1 8.3ms
+                                                                           u.regs[2][31]      2 8.3ms
+                                        u.$techmap130713$abc$101114$lut$aiger$o1044.A[4]      1 8.3ms
+                                                                                  md[22]      1 8.2ms
+                                                                  $abc$130125$aiger$o253      1 8.2ms
+                                                                         u.bank_a[0][26]      1 8.2ms
+                                                                           u.regs[15][6]      2 8.2ms
+                                                                               u.rhs[30]      6 8.2ms
+                                                                          u.regs[27][12]      2 8.2ms
+                                   u.$techmap130883$abc$101114$lut$aiger101113$4479.A[3]      1 8.2ms
+                                                                  $abc$130125$aiger$o195      1 8.2ms
+                u.$techmap131893$auto$abc_ops_reintegrate.cc:772:reintegrate$101158.A[5]      1 8.2ms
+                                                                          u.wr_sel_q[10]     33 8.2ms
+                                                                          u.alu_calc[26]      1 8.2ms
+                                                                          u.regs[11][31]      2 8.2ms
+                u.$techmap131996$auto$abc_ops_reintegrate.cc:772:reintegrate$101291.A[4]      1 8.2ms
+                u.$techmap132215$auto$abc_ops_reintegrate.cc:772:reintegrate$101514.A[4]      1 8.1ms
+                u.$techmap131940$auto$abc_ops_reintegrate.cc:772:reintegrate$101205.A[4]      1 8.1ms
+                                                                           u.regs[19][3]      2 8.1ms
+                                                                           u.regs[9][21]      2 8.1ms
+                                                                                din_q[1]      2 8.1ms
+                                                                           u.regs[9][10]      2 8.1ms
+                                                                          u.regs[28][31]      2 8.0ms
+                                                                           u.regs[5][22]      2 8.0ms
+                                                                          u.pc_next4[21]      3 8.0ms
+                                                                           u.regs[17][5]      2 8.0ms
+                                  u.$techmap131275$abc$101114$lut$aiger101113$10531.A[4]      1 8.0ms
+                                                                          u.pc_next4[13]      3 8.0ms
+                                                                           u.regs[29][3]      2 8.0ms
+                                                                          u.regs[16][20]      2 8.0ms
+                                                                         u.bank_a[3][14]      1 8.0ms
+                                                                              u.a0[0][6]      1 8.0ms
+                                                                                   pc[6]      5 8.0ms
+                                                                          u.regs[24][20]      2 7.9ms
+                                                                          u.regs[29][31]      2 7.9ms
+                                                                          u.regs[30][20]      2 7.9ms
+                                                                          u.regs[28][13]      2 7.9ms
+                                                                                  u.b[1]      6 7.9ms
+                                                                         u.bank_b[1][25]      1 7.9ms
+                                                                          u.pc_next4[26]      3 7.9ms
+                                                                          u.regs[21][10]      2 7.9ms
+                                                                            u.regs[9][2]      2 7.9ms
+                                                                         u.shift_out[30]      1 7.9ms
+                                                                          u.pc_imm_q[22]      2 7.9ms
+                                                                                u.rhs[8]      5 7.9ms
+                                                                           u.regs[5][16]      2 7.8ms
+                                                                          u.regs[25][24]      2 7.8ms
+                                                                              u.p0[1][7]      1 7.8ms
+                                                                              u.p0[1][2]      1 7.8ms
+                                                                          u.bank_a[3][3]      1 7.8ms
+                                                                         u.load_word[26]      4 7.8ms
+                                                                         u.bank_b[3][15]      1 7.8ms
+                u.$techmap131950$auto$abc_ops_reintegrate.cc:772:reintegrate$101215.A[5]      1 7.8ms
+                                                                          u.regs[12][18]      2 7.8ms
+                                   u.$techmap130329$abc$101114$lut$aiger101113$7347.A[1]      3 7.7ms
+                                                                          u.pc_next4[18]      3 7.7ms
+                                                                           u.regs[7][21]      2 7.7ms
+                                                                           u.regs[16][8]      2 7.7ms
+                u.$techmap131995$auto$abc_ops_reintegrate.cc:772:reintegrate$101290.A[3]      1 7.7ms
+                                                                         u.bank_b[2][31]      1 7.7ms
+                                                                          u.regs[24][24]      2 7.6ms
+                                                                           u.regs[5][31]      2 7.6ms
+                                   u.$techmap131196$abc$101114$lut$aiger101113$4285.A[5]      1 7.6ms
+                                                                  $abc$130125$aiger$o147      1 7.6ms
+                                                                            u.regs[6][0]      2 7.6ms
+                                                                          u.bank_a[3][2]      1 7.6ms
+                u.$techmap131999$auto$abc_ops_reintegrate.cc:772:reintegrate$101294.A[3]      4 7.6ms
+                                                                          u.regs[10][24]      2 7.6ms
+                u.$techmap131880$auto$abc_ops_reintegrate.cc:772:reintegrate$101145.A[4]      1 7.6ms
+                u.$techmap131987$auto$abc_ops_reintegrate.cc:772:reintegrate$101282.A[4]      2 7.6ms
+                                                                            u.regs[5][8]      2 7.6ms
+                                                                         u.bank_a[3][12]      1 7.6ms
+                                                                               u.rhs[18]      4 7.6ms
+                                        u.$techmap130644$abc$101114$lut$aiger$o1191.A[0]      1 7.6ms
+                                                                         u.shift_out[18]      1 7.5ms
+                u.$techmap132094$auto$abc_ops_reintegrate.cc:772:reintegrate$101389.A[4]      1 7.5ms
+                                                                          u.shift_mid[3]      4 7.5ms
+                                         u.$techmap131147$abc$101114$lut$aiger$o869.A[1]      2 7.5ms
+                                        u.$techmap130373$abc$101114$lut$aiger$o5534.A[3]      6 7.5ms
+                                                                               u.rhs[14]      4 7.5ms
+                                                                          u.bank_b[3][3]      1 7.5ms
+                                                                           u.regs[22][6]      2 7.5ms
+                                                                         u.bank_b[0][10]      1 7.5ms
+                                                                  $abc$130125$aiger$o265      1 7.5ms
+                u.$techmap132098$auto$abc_ops_reintegrate.cc:772:reintegrate$101393.A[5]      1 7.5ms
+                                                                           u.regs[25][3]      2 7.5ms
+                                                                           u.regs[19][2]      2 7.5ms
+                                                                                 u.ii[3]      1 7.5ms
+                                                                              u.equal_ab      1 7.5ms
+                u.$techmap132057$auto$abc_ops_reintegrate.cc:772:reintegrate$101352.A[3]      1 7.4ms
+                                                                         u.shift_mid[26]      4 7.4ms
+                                                                                  pc[18]      6 7.4ms
+                                                                           u.regs[10][1]      2 7.4ms
+                u.$techmap132088$auto$abc_ops_reintegrate.cc:772:reintegrate$101383.A[4]      1 7.4ms
+                                                                          u.pc_imm_q[28]      2 7.4ms
+                                                                                   pc[2]      5 7.4ms
+                                                                          u.regs[19][12]      2 7.3ms
+                u.$techmap131856$auto$abc_ops_reintegrate.cc:772:reintegrate$101121.A[2]      1 7.3ms
+                                                                          u.regs[27][19]      2 7.3ms
+                                                                                    iv_q      2 7.3ms
+                                                                          u.regs[24][26]      2 7.3ms
+                                                                           u.regs[5][11]      2 7.3ms
+                                                                          u.shift_out[1]      1 7.3ms
+                                   u.$techmap131431$abc$101114$lut$aiger101113$6361.A[4]      1 7.3ms
+                                                                         u.load_word[19]      3 7.3ms
+                                                                          u.regs[10][21]      2 7.3ms
+                                                                           u.regs[1][23]      2 7.3ms
+                                                                            u.regs[1][9]      2 7.3ms
+                                   u.$techmap130920$abc$101114$lut$aiger101113$5774.A[4]      1 7.2ms
+                                                                           u.regs[9][24]      2 7.2ms
+                                                                              u.n0[2][6]      1 7.2ms
+                                                                                u.ir[16]      1 7.2ms
+                                                                          u.regs[21][20]      2 7.2ms
+                                                                           u.regs[7][25]      2 7.2ms
+                                                                         u.pc_target[27]      2 7.2ms
+                                                                          u.regs[20][17]      2 7.2ms
+                                                                           u.regs[1][22]      2 7.2ms
+                                                                                  u.b[9]      5 7.2ms
+                                                                          u.regs[31][21]      2 7.2ms
+                                                                                   md[0]      2 7.2ms
+                                                                           u.regs[25][2]      2 7.2ms
+                                                                          u.bank_b[2][0]      1 7.2ms
+                                                                          u.alu_calc[10]      1 7.2ms
+                                                                                  pc[27]      5 7.2ms
+                                                                            u.regs[3][9]      2 7.1ms
+                                                                          u.shift_mid[4]      5 7.1ms
+                u.$techmap132171$auto$abc_ops_reintegrate.cc:772:reintegrate$101470.A[2]      1 7.1ms
+                                                                              u.pc_q[17]      1 7.1ms
+                u.$techmap132154$auto$abc_ops_reintegrate.cc:772:reintegrate$101449.A[4]      1 7.1ms
+                                                                                   ma[4]      1 7.1ms
+                                                                            u.regs[5][7]      2 7.1ms
+                                                                         u.addr_imm_q[9]      2 7.1ms
+                u.$techmap132036$auto$abc_ops_reintegrate.cc:772:reintegrate$101331.A[4]      1 7.1ms
+                u.$techmap132147$auto$abc_ops_reintegrate.cc:772:reintegrate$101443.A[3]      2 7.1ms
+                                                                           u.regs[15][2]      2 7.1ms
+                                                                   $abc$130125$aiger$o77      1 7.1ms
+                u.$techmap131860$auto$abc_ops_reintegrate.cc:772:reintegrate$101125.A[3]      1 7.1ms
+                                                                          u.regs[14][16]      2 7.0ms
+                                                                           u.regs[7][19]      2 7.0ms
+                                                                              u.p0[0][8]      5 7.0ms
+                                                                          u.rd_mask_q[1]      1 7.0ms
+                u.$techmap131906$auto$abc_ops_reintegrate.cc:772:reintegrate$101171.A[4]      1 7.0ms
+                                                                         u.bank_b[3][28]      1 7.0ms
+                                                                           u.regs[21][4]      2 7.0ms
+                                                                           u.regs[26][1]      2 7.0ms
+                                                                                din_q[7]     18 7.0ms
+                                                                          u.regs[21][25]      2 7.0ms
+                                                                            u.regs[1][7]      2 6.9ms
+                                         u.$techmap130528$abc$101114$lut$aiger$o425.A[0]      2 6.9ms
+                                   u.$techmap130558$abc$101114$lut$aiger101113$3749.A[4]      1 6.9ms
+                                                                           u.regs[3][18]      2 6.9ms
+                                                                  $abc$130125$aiger$o143      1 6.9ms
+                                                                           u.regs[29][4]      2 6.9ms
+                                                                                 u.b[18]      3 6.9ms
+                u.$techmap131869$auto$abc_ops_reintegrate.cc:772:reintegrate$101134.A[4]      1 6.9ms
+                                                                  $abc$130125$aiger$o264      1 6.9ms
+                                                                          u.regs[26][30]      2 6.9ms
+                u.$techmap131988$auto$abc_ops_reintegrate.cc:772:reintegrate$101283.A[2]      2 6.8ms
+                                                                           u.regs[22][3]      2 6.8ms
+                                                                           u.regs[11][2]      2 6.8ms
+                u.$techmap131883$auto$abc_ops_reintegrate.cc:772:reintegrate$101148.A[5]      1 6.8ms
+                                                                          u.regs[11][14]      2 6.8ms
+                u.$techmap131923$auto$abc_ops_reintegrate.cc:772:reintegrate$101188.A[2]      1 6.8ms
+                                                                           u.regs[24][4]      2 6.8ms
+                                                                           u.regs[23][5]      2 6.8ms
+                                                                           u.regs[14][9]      2 6.8ms
+                                                                           u.pc_next4[9]      3 6.7ms
+                                                                           u.regs[21][8]      2 6.7ms
+                                                                            u.less_ab[2]      1 6.7ms
+                                                                          u.regs[17][15]      2 6.7ms
+                                                                         u.load_word[15]      3 6.7ms
+                                                                           u.regs[5][10]      2 6.7ms
+                                                                           u.regs[8][17]      2 6.7ms
+                                                                          u.regs[25][31]      2 6.7ms
+                                                                            u.regs[6][2]      2 6.7ms
+                                        u.$techmap131735$abc$101114$lut$aiger$o4955.A[2]      2 6.7ms
+                                                                           u.pc_next4[8]      3 6.7ms
+                                        u.$techmap130713$abc$101114$lut$aiger$o1044.A[2]      2 6.6ms
+                                                                           u.regs[31][0]      2 6.6ms
+                                                                                  u.b[8]      4 6.6ms
+                                                                           u.regs[24][6]      2 6.6ms
+                                                                         u.load_word[22]      3 6.6ms
+                                                                            u.regs[4][2]      2 6.6ms
+                                                                          u.regs[19][19]      2 6.6ms
+                                                                          u.regs[17][21]      2 6.6ms
+                                                                          u.regs[17][13]      2 6.6ms
+                                                                        u.addr_imm_q[11]     22 6.6ms
+                                                               u.$abc$101114$aiger$o1689      2 6.6ms
+                u.$techmap132072$auto$abc_ops_reintegrate.cc:772:reintegrate$101367.A[2]      1 6.6ms
+                                                                           u.regs[28][3]      2 6.6ms
+                                                                           u.regs[13][0]      2 6.6ms
+                                                                           u.regs[2][16]      2 6.6ms
+                                                                          u.regs[19][31]      2 6.6ms
+                u.$techmap132078$auto$abc_ops_reintegrate.cc:772:reintegrate$101373.A[3]      1 6.6ms
+                                   u.$techmap130690$abc$101114$lut$aiger101113$4582.A[5]      1 6.5ms
+                                                                           u.regs[4][19]      2 6.5ms
+                                                                          u.bank_a[1][6]      1 6.5ms
+                                                                           u.regs[14][2]      2 6.5ms
+                                                                           u.regs[17][3]      2 6.5ms
+                                                                                 u.b[19]      4 6.5ms
+                                                                            u.regs[7][2]      2 6.5ms
+                                                                          u.regs[26][18]      2 6.5ms
+                u.$techmap131948$auto$abc_ops_reintegrate.cc:772:reintegrate$101213.A[3]      1 6.5ms
+                                                                           u.regs[5][14]      2 6.5ms
+                                        u.$techmap131722$abc$101114$lut$aiger$o1128.A[3]      1 6.5ms
+                                   u.$techmap130264$abc$101114$lut$aiger101113$6988.A[3]      5 6.5ms
+                                   u.$techmap130481$abc$101114$lut$aiger101113$7280.A[4]      3 6.4ms
+                                        u.$techmap131664$abc$101114$lut$aiger$o1131.A[2]      1 6.4ms
+                                                                           u.regs[18][4]      2 6.4ms
+                                                                          u.regs[28][19]      2 6.4ms
+                                                                          u.pc_target[7]      2 6.4ms
+                                                                           u.regs[15][4]      2 6.4ms
+                                         u.$techmap130869$abc$101114$lut$aiger$o155.A[0]      2 6.4ms
+                                                                  $abc$130125$aiger$o270      1 6.4ms
+                                                                               din_q[12]      7 6.4ms
+                                                                          u.regs[16][27]      2 6.4ms
+                                                                           u.pc_next4[7]      3 6.4ms
+                                                                          u.regs[30][22]      2 6.4ms
+                                                                         u.shift_mid[22]      4 6.4ms
+                u.$techmap132080$auto$abc_ops_reintegrate.cc:772:reintegrate$101375.A[3]      1 6.4ms
+                                                                               u.pc_q[4]      1 6.4ms
+                                                                           u.regs[13][2]      2 6.4ms
+                                                                           u.regs[30][4]      2 6.4ms
+                u.$techmap132216$auto$abc_ops_reintegrate.cc:772:reintegrate$101515.A[2]      1 6.3ms
+                                                                           u.regs[7][16]      2 6.3ms
+                u.$techmap131927$auto$abc_ops_reintegrate.cc:772:reintegrate$101192.A[2]      1 6.3ms
+                                                                              u.n0[2][3]      1 6.3ms
+                u.$techmap131885$auto$abc_ops_reintegrate.cc:772:reintegrate$101150.A[2]      1 6.3ms
+                                   u.$techmap131663$abc$101114$lut$aiger101113$4045.A[3]      1 6.3ms
+                                                                          u.regs[15][14]      2 6.3ms
+                                        u.$techmap130590$abc$101114$lut$aiger$o4493.A[2]      2 6.3ms
+                                                                  $abc$130125$aiger$o153      1 6.3ms
+                                                                          u.regs[11][16]      2 6.3ms
+                                                                          u.regs[10][27]      2 6.3ms
+                                                                  $abc$130125$aiger$o155      1 6.3ms
+                                                                          u.regs[24][25]      2 6.3ms
+                                                                         u.bank_b[0][20]      1 6.3ms
+                                                                          u.regs[28][21]      2 6.3ms
+                                                                          u.pc_next4[12]      3 6.3ms
+                                                                         u.pc_target[10]      2 6.2ms
+                                                                          u.pc_next4[30]      3 6.2ms
+                                                                           u.regs[6][18]      2 6.2ms
+                                                                          u.regs[28][29]      2 6.2ms
+                                                                          u.regs[23][16]      2 6.2ms
+                                                                            u.regs[7][4]      2 6.2ms
+                u.$techmap131911$auto$abc_ops_reintegrate.cc:772:reintegrate$101176.A[3]      1 6.2ms
+                                   u.$techmap130353$abc$101114$lut$aiger101113$3868.A[4]      1 6.2ms
+                                                                        u.addr_imm_q[10]      2 6.2ms
+                u.$techmap131879$auto$abc_ops_reintegrate.cc:772:reintegrate$101144.A[4]      1 6.2ms
+                                                                          u.regs[24][15]      2 6.1ms
+                                                                            u.regs[2][6]      2 6.1ms
+                                  u.$techmap130808$abc$101114$lut$aiger101113$10155.A[4]      1 6.1ms
+                                                                           u.regs[25][1]      2 6.1ms
+                                        u.$techmap131557$abc$101114$lut$aiger$o6737.A[2]      2 6.1ms
+                                                                            u.regs[8][3]      2 6.1ms
+                                                                          u.rf_valid[27]      2 6.1ms
+                                                                           u.regs[9][29]      2 6.1ms
+                                                                          u.regs[14][23]      2 6.1ms
+                                         u.$techmap130870$abc$101114$lut$aiger$o905.A[0]      2 6.1ms
+                                                                            u.regs[2][1]      2 6.1ms
+                                                                            u.regs[3][6]      2 6.1ms
+                                                                                    mr_q      4 6.1ms
+                                                                                 u.b[17]      4 6.1ms
+                                                                          u.regs[16][15]      2 6.1ms
+                                                                          u.regs[14][29]      2 6.1ms
+                                                                           u.regs[5][30]      2 6.1ms
+                                                                         u.bank_b[0][30]      1 6.0ms
+                                                                         u.bank_b[2][24]      1 6.0ms
+                                                                            u.regs[7][5]      2 6.0ms
+                                                                           u.regs[26][0]      2 6.0ms
+                                                                               u.rhs[19]      5 6.0ms
+                                        u.$techmap130644$abc$101114$lut$aiger$o1191.A[2]      1 6.0ms
+                                                                              u.p0[1][1]      1 6.0ms
+                                                                              u.n0[0][7]      1 6.0ms
+                                                                           u.regs[16][5]      2 6.0ms
+                                                                           u.regs[6][17]      2 6.0ms
+                u.$techmap131893$auto$abc_ops_reintegrate.cc:772:reintegrate$101158.A[4]      1 6.0ms
+                                                                           u.regs[17][4]      2 6.0ms
+                                                                          u.regs[29][14]      2 6.0ms
+                                                                          u.bank_b[2][7]      1 5.9ms
+                                                                           u.regs[25][5]      2 5.9ms
+                                                               u.$abc$101114$aiger$o1283      4 5.9ms
+                                                                          u.regs[22][25]      2 5.9ms
+                u.$techmap132043$auto$abc_ops_reintegrate.cc:772:reintegrate$101338.A[2]      1 5.9ms
+                u.$techmap131887$auto$abc_ops_reintegrate.cc:772:reintegrate$101152.A[3]      1 5.9ms
+                                   u.$techmap131626$abc$101114$lut$aiger101113$8853.A[4]      1 5.9ms
+                                                                          u.regs[28][23]      2 5.9ms
+                                                                          u.regs[10][20]      2 5.9ms
+                                                                          u.regs[11][19]      2 5.9ms
+                                   u.$techmap131457$abc$101114$lut$aiger101113$3118.A[4]      1 5.9ms
+                                                                         u.shift_out[12]      1 5.9ms
+                                                                         u.bank_b[1][28]      1 5.9ms
+                                                                          u.rd_mask_q[7]      1 5.9ms
+                                         u.$techmap130609$abc$101114$lut$aiger$o445.A[1]      2 5.9ms
+                                                                          u.shift_out[7]      1 5.8ms
+                                        u.$techmap131490$abc$101114$lut$aiger$o4517.A[2]      2 5.8ms
+                                                                          u.regs[12][22]      2 5.8ms
+                                                                              u.p0[3][0]      1 5.8ms
+                                                                          u.regs[18][18]      2 5.8ms
+                                                                          u.regs[31][15]      2 5.8ms
+                                                                          u.regs[28][22]      2 5.8ms
+                                                                              u.n0[0][2]      1 5.8ms
+                                        u.$techmap130801$abc$101114$lut$aiger$o1182.A[5]      1 5.7ms
+                                                                            u.regs[8][2]      2 5.7ms
+                                                                          u.regs[20][10]      2 5.7ms
+                                                                         u.bank_a[3][31]      1 5.7ms
+                                        u.$techmap131008$abc$101114$lut$aiger$o4502.A[3]      2 5.7ms
+                                                                  $abc$130125$aiger$o161      1 5.7ms
+                                                                           u.regs[3][12]      2 5.7ms
+                                                                           u.regs[7][10]      2 5.7ms
+                u.$techmap132034$auto$abc_ops_reintegrate.cc:772:reintegrate$101329.A[3]      1 5.7ms
+                                                                           u.regs[9][25]      2 5.7ms
+                                                                           u.regs[31][2]      2 5.7ms
+                                                                                  pc[13]      6 5.7ms
+                                                                          u.regs[10][30]      2 5.7ms
+                                                                           u.regs[3][17]      2 5.6ms
+                                                                            u.regs[6][5]      2 5.6ms
+                                                                            u.regs[8][7]      2 5.6ms
+                u.$techmap131994$auto$abc_ops_reintegrate.cc:772:reintegrate$101289.A[4]      1 5.6ms
+                                                                          u.pc_next4[27]      3 5.6ms
+                u.$techmap132057$auto$abc_ops_reintegrate.cc:772:reintegrate$101352.A[4]      1 5.6ms
+                u.$techmap131994$auto$abc_ops_reintegrate.cc:772:reintegrate$101289.A[5]      1 5.6ms
+                u.$techmap131922$auto$abc_ops_reintegrate.cc:772:reintegrate$101187.A[4]      1 5.6ms
+                                                                          u.regs[11][25]      2 5.6ms
+                                                                          u.regs[15][17]      2 5.6ms
+                                                                          u.regs[30][31]      2 5.6ms
+                                                                          u.regs[26][16]      2 5.6ms
+                                                                          u.pc_imm_q[13]      1 5.6ms
+                                                                          u.regs[25][17]      2 5.5ms
+                                                                         u.shift_out[19]      1 5.5ms
+                                                                           u.regs[23][1]      2 5.5ms
+                                                                  $abc$130125$aiger$o149      1 5.5ms
+                                                                           u.regs[1][18]      2 5.5ms
+                                                                           u.alu_calc[9]      1 5.5ms
+                                                                          u.regs[15][27]      2 5.5ms
+                                                                          u.bank_b[0][6]      1 5.5ms
+                                                                                   pc[8]      6 5.5ms
+                u.$techmap131953$auto$abc_ops_reintegrate.cc:772:reintegrate$101218.A[3]      1 5.5ms
+                u.$techmap131991$auto$abc_ops_reintegrate.cc:772:reintegrate$101286.A[2]      2 5.5ms
+                                   u.$techmap131046$abc$101114$lut$aiger101113$6599.A[4]      1 5.5ms
+                u.$techmap131941$auto$abc_ops_reintegrate.cc:772:reintegrate$101206.A[2]      1 5.5ms
+                                                                            u.regs[1][1]      2 5.5ms
+                                                                          u.regs[20][31]      2 5.5ms
+                                                               u.$abc$101114$aiger$o7161      2 5.5ms
+                                                                           u.regs[6][20]      2 5.5ms
+                                         u.$techmap131395$abc$101114$lut$aiger$o828.A[1]      1 5.5ms
+                                                                            u.regs[2][2]      2 5.5ms
+                                                                         u.shift_out[28]      1 5.4ms
+                                                                           u.regs[24][5]      2 5.4ms
+                u.$techmap132246$auto$abc_ops_reintegrate.cc:772:reintegrate$101545.A[4]      1 5.4ms
+                                                                           u.regs[17][6]      2 5.4ms
+                                                                            u.regs[3][3]      2 5.4ms
+                                        u.$techmap131479$abc$101114$lut$aiger$o1140.A[2]      1 5.4ms
+                                                                                u.cmp_ab      1 5.4ms
+                                                                          u.regs[11][18]      2 5.4ms
+                                                                  $abc$130125$aiger$o249      1 5.4ms
+                                                               u.$abc$101114$aiger$o4562      2 5.4ms
+                                                                         u.bank_a[2][16]      1 5.4ms
+Info: Checksum: 0xd5cd432b
+Info: Router2 time 30.89s
+
+Info: Critical path report for clock '$abc$130125$aiger$o0' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$19287.Q
+Info:    routing  1.90  2.25 Net u.fsel[7] (169,35) -> (162,51)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4496.A4
+Info:                          Defined in:
+Info:                               core.v:46.12-46.16
+Info:      logic  0.15  2.40 Source u.$abc$101114$lut$aiger101113$4496.O5
+Info:    routing  1.26  3.66 Net u.$techmap130838$abc$101114$lut$aiger101113$4505.A[4] (162,51) -> (162,33)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4505.A5
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.12  3.79 Source u.$abc$101114$lut$aiger101113$4505.O6
+Info:    routing  1.23  5.01 Net u.$techmap130839$abc$101114$lut$aiger$o1179.A[3] (162,33) -> (169,39)
+Info:                          Sink u.$abc$101114$lut$aiger$o1179.A5
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.15  5.16 Source u.$abc$101114$lut$aiger$o1179.O5
+Info:    routing  0.02  5.18 Net u.$abc$101114$aiger$o1179 (169,39) -> (169,39)
+Info:                          Sink u.$auto$ff.cc:337:slice$6769.D
+Info:      setup  0.10  5.28 Source u.$auto$ff.cc:337:slice$6769.D
+Info: 0.88 ns logic, 4.41 ns routing
+
+ERROR: Max frequency for clock '$abc$130125$aiger$o0': 189.21 MHz (FAIL at 197.01 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [  -209,     22) |+
+Info: [    22,    253) |****+
+Info: [   253,    484) |******+
+Info: [   484,    715) |*********+
+Info: [   715,    946) |**********+
+Info: [   946,   1177) |************+
+Info: [  1177,   1408) |************+
+Info: [  1408,   1639) |*************+
+Info: [  1639,   1870) |********************+
+Info: [  1870,   2101) |*******************+
+Info: [  2101,   2332) |*********************+
+Info: [  2332,   2563) |***************************+
+Info: [  2563,   2794) |**************************************+
+Info: [  2794,   3025) |****************************************************+
+Info: [  3025,   3256) |**********************************************+
+Info: [  3256,   3487) |******************************************************+
+Info: [  3487,   3718) |************************************************************ 
+Info: [  3718,   3949) |*****************************************+
+Info: [  3949,   4180) |******************+
+Info: [  4180,   4411) |***+
+
+Info: Critical path report for clock '$abc$130125$aiger$o0' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$19287.Q
+Info:    routing  1.90  2.25 Net u.fsel[7] (169,35) -> (162,51)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4496.A4
+Info:                          Defined in:
+Info:                               core.v:46.12-46.16
+Info:      logic  0.15  2.40 Source u.$abc$101114$lut$aiger101113$4496.O5
+Info:    routing  1.26  3.66 Net u.$techmap130838$abc$101114$lut$aiger101113$4505.A[4] (162,51) -> (162,33)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4505.A5
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.12  3.79 Source u.$abc$101114$lut$aiger101113$4505.O6
+Info:    routing  1.23  5.01 Net u.$techmap130839$abc$101114$lut$aiger$o1179.A[3] (162,33) -> (169,39)
+Info:                          Sink u.$abc$101114$lut$aiger$o1179.A5
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.15  5.16 Source u.$abc$101114$lut$aiger$o1179.O5
+Info:    routing  0.02  5.18 Net u.$abc$101114$aiger$o1179 (169,39) -> (169,39)
+Info:                          Sink u.$auto$ff.cc:337:slice$6769.D
+Info:      setup  0.10  5.28 Source u.$auto$ff.cc:337:slice$6769.D
+Info: 0.88 ns logic, 4.41 ns routing
+
+ERROR: Max frequency for clock '$abc$130125$aiger$o0': 189.21 MHz (FAIL at 197.01 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 9 endpoint(s)
+Info:          + represents [1,9) endpoint(s)
+Info: [  -209,     22) |+
+Info: [    22,    253) |****+
+Info: [   253,    484) |******+
+Info: [   484,    715) |*********+
+Info: [   715,    946) |**********+
+Info: [   946,   1177) |************+
+Info: [  1177,   1408) |************+
+Info: [  1408,   1639) |*************+
+Info: [  1639,   1870) |********************+
+Info: [  1870,   2101) |*******************+
+Info: [  2101,   2332) |*********************+
+Info: [  2332,   2563) |***************************+
+Info: [  2563,   2794) |**************************************+
+Info: [  2794,   3025) |****************************************************+
+Info: [  3025,   3256) |**********************************************+
+Info: [  3256,   3487) |******************************************************+
+Info: [  3487,   3718) |************************************************************ 
+Info: [  3718,   3949) |*****************************************+
+Info: [  3949,   4180) |******************+
+Info: [  4180,   4411) |***+
+Info: Running post-routing legalisation...
+Info:     7189 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)
+Info: Timing after re-mapping permuted LUT inputs:
+
+Info: Critical path report for clock '$abc$130125$aiger$o0' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.35  0.35 Source u.$auto$ff.cc:337:slice$19287.Q
+Info:    routing  1.90  2.25 Net u.fsel[7] (169,35) -> (162,51)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4496.A1
+Info:                          Defined in:
+Info:                               core.v:46.12-46.16
+Info:      logic  0.15  2.40 Source u.$abc$101114$lut$aiger101113$4496.O5
+Info:    routing  1.26  3.66 Net u.$techmap130838$abc$101114$lut$aiger101113$4505.A[4] (162,51) -> (162,33)
+Info:                          Sink u.$abc$101114$lut$aiger101113$4505.A3
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.12  3.79 Source u.$abc$101114$lut$aiger101113$4505.O6
+Info:    routing  1.23  5.01 Net u.$techmap130839$abc$101114$lut$aiger$o1179.A[3] (162,33) -> (169,39)
+Info:                          Sink u.$abc$101114$lut$aiger$o1179.A3
+Info:                          Defined in:
+Info:                               <WORKSPACE>/riscv-sequential-gate/fpga/oss-cad-suite/lib/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.15  5.16 Source u.$abc$101114$lut$aiger$o1179.O5
+Info:    routing  0.02  5.18 Net u.$abc$101114$aiger$o1179 (169,39) -> (169,39)
+Info:                          Sink u.$auto$ff.cc:337:slice$6769.D
+Info:      setup  0.10  5.28 Source u.$auto$ff.cc:337:slice$6769.D
+Info: 0.88 ns logic, 4.41 ns routing
+
+Info: Max frequency for clock '$abc$130125$aiger$o0': 189.21 MHz (FAIL at 197.01 MHz)
+
+Info: Clock '$abc$130125$aiger$o0' is reported as 'clk', the port it comes from.
+
+0 warnings, 2 errors
+
+Info: Program finished normally.
