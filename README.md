@@ -24,7 +24,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 2,550 of 3,517 logical archive paths, plus this README and public manifest. 967 omissions are documented; all raw data kept in complete private archive.
+Published: 2,581 of 3,592 logical archive paths, plus this README and public manifest. 1,011 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -48,5 +48,5 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Current full data archive (2532 MHz, improved hold margin)
-498,237,065 bytes, SHA-256 `6c4a15af8822923ad998c9564bbbd2f110bf3982cee702198c46ff33f41af93b`; 3,516 logical SHA-256 entries, 111 reference-dictionary deltas, 520 exact duplicate paths and five exact historical gzip reconstructions. [Trial notes](Research_history/20261224_0730/TRIALS.md). Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`. All raw data retained in complete private archive; no fabricated silicon or board measurements.
+## Current full data archive (2532 MHz, unchanged)
+490,227,514 bytes, SHA-256 `a6b7f7fab7ca8e9f96b0a0d20105de2e1bd00406a20ffb99c9af94f0a18cf1b7`; 3,591 logical SHA-256 entries, 129 reference-dictionary deltas, 540 exact duplicate paths and nine exact historical gzip reconstructions. [Three new rejected experiments](Research_history/20261224_0800/TRIALS.md) are included for reproducibility. Accepted 2.532 GHz ASIC, 196.502 MHz FPGA and five-page PDF unchanged. Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`; original data retained in the complete private archive.
