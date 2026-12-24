@@ -1,0 +1,85 @@
+{
+  "accepted": true,
+  "technology": "ASAP7 predictive mixed VT TT, fixed I/O; no silicon/full foundry signoff",
+  "peak_mhz": 2517,
+  "setup_ps": 0.097103,
+  "hold_ps": 1.168385,
+  "tns_ps": 0,
+  "next_fail_mhz": 2518,
+  "next_fail_setup_ps": -0.06066,
+  "native_drt": 0,
+  "native_drt_iterations": [
+    69,
+    0
+  ],
+  "supplemental_drc": 0,
+  "electrical": 0,
+  "unannotated_unloaded": 97,
+  "partially_unannotated": 0,
+  "constant_outputs": [
+    "mem_addr[0]",
+    "mem_addr[1]"
+  ],
+  "fixed_constraints": {
+    "io_max_ps": 200,
+    "io_min_ps": 80,
+    "clock_uncertainty_ps": 50,
+    "output_load_fF": 10
+  },
+  "placement": {
+    "pin_section_exact": true,
+    "instances": 8800,
+    "changed_components": {
+      "_08645_": [
+        "AND3x1_ASAP7_75t_R + PLACED ( 40608 46980 ) N",
+        "AND3x1_ASAP7_75t_R + PLACED ( 40716 46980 ) N"
+      ],
+      "clkbuf_leaf_42_clk": [
+        "BUFx8_ASAP7_75t_L + SOURCE TIMING + PLACED ( 19008 49140 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 19008 49140 ) N"
+      ],
+      "clkbuf_leaf_50_clk": [
+        "BUFx8_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 39852 46980 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 39852 46980 ) N"
+      ],
+      "clkbuf_leaf_72_clk": [
+        "BUFx8_ASAP7_75t_L + SOURCE TIMING + PLACED ( 42174 43740 ) N",
+        "BUFx12_ASAP7_75t_SL + SOURCE TIMING + PLACED ( 42174 43740 ) N"
+      ]
+    },
+    "netlist_only_buffer_master_change": true
+  },
+  "native_sha256": {
+    "routed.odb": "8072b2e9148b7f9d8a46b4e2391f3f7500a2148a310d63cbda7dc26b46da7ced",
+    "routed.def": "5258e00fd06a4e18ec3eb8e7fca024cbe07ac520a9d0bd4f62bee5fd069f4300",
+    "routed.v": "a149eaefd7cee20b356e75a574f7c6e016ff2d7f631afbb2c762802d6211eacc",
+    "routed.spef": "5f7b80aea20b41f1261d67195f89054fcad416c918ef3b2e92b68d38742641e0"
+  },
+  "replay_sha256": {
+    "routed.odb": "8072b2e9148b7f9d8a46b4e2391f3f7500a2148a310d63cbda7dc26b46da7ced",
+    "routed.def": "5258e00fd06a4e18ec3eb8e7fca024cbe07ac520a9d0bd4f62bee5fd069f4300",
+    "routed.v": "a149eaefd7cee20b356e75a574f7c6e016ff2d7f631afbb2c762802d6211eacc",
+    "routed.spef": "3878a373d9c5775dcc7d99e52216ff35bd4de1a99a40ce284556d7ec129e7a8d"
+  },
+  "mapped_values": 50016,
+  "mapped_retirements": 1563,
+  "mapped_cycles": 17628,
+  "replay_mapped_values": 50016,
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "f0e1dd73f28ea799e66fccb9c35171b4e9f44614822d173df159b64765c578fd",
+    "lvt_area_um2": 47.63286,
+    "slvt_area_um2": 173.05002,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "critical_path": {
+    "from": "_12123_",
+    "to": "mem_wdata[28]",
+    "arrival_ps": 147.201248
+  },
+  "native_dir": "ASIC/asap7_clock_leaf_2517",
+  "replay_dir": "Verification/asap7_clock_leaf_2517_replay"
+}

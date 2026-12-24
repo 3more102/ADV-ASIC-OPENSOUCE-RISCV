@@ -2,6 +2,10 @@
 **Omar Islam | NANENG 501/439 | December 23, 2026**
 
 ## Latest accepted results (24 December 2026)
+- Predictive ASAP7 **2.517 GHz** after resizing three clock leaf buffers and shifting one adjacent cell 108 DBU; 172 pins and all 8,800 instances retained. Native and exact independent DRT 69→0; extracted setup +0.097103 ps, hold +1.168385 ps, TNS 0; 2.518 GHz fails. Direct DRC/electrical zero, 97 physically unloaded drivers and zero partial annotation; scoped GDS VT.AUX.2 zero. Both mapped runs 1,563 retirements, 50,016 values, 17,628 cycles. No full foundry signoff, MCMM, LVS, PDN or silicon. See Scripts/replay_2517.sh. FPGA unchanged at 196.5022583 MHz.
+- Full data archive: 511,484,788 bytes; SHA-256 f2b86ce1507224607123350c9015c4490cda9237ab49be308130a655247042c2; 2,514 logical file hashes, 485 payload members, 234 duplicate destinations, two exact SPEF DATE patches. Restore via Scripts/restore_duplicate_evidence.py.
+
+### Previous pin-locality result (retained)
 - Predictive ASAP7: **2.509 GHz** (new detailed route after 104 top output pin moves on the accepted 2.500 GHz ECO base). Fixed timing/loads, exact 8,800 cell instances and mapped logic, 172 endpoints, DRT 0 and direct electrical checks PASS; 2509 setup +0.068320 ps/hold +0.300732 ps/TNS 0; 2510 FAIL. Native and independent ODB/DEF/V exact; SPEF differs only in DATE. Both actual mapped runs checked 50,016 architectural values; scoped GDS VT.AUX.2 zero. No full new placement/CTS or foundry signoff.
 - FPGA: **196.5022583 MHz** internal max, strict 196.001556 MHz passes; exact independent FASM/SDF/routed JSON/report and 4,435/4,435 FF timing points. 2,193 LUTs/2,243 FFs; 50,016 mapped values PASS. No measured board or timed functional simulation.
 - Before any replay, restore the compact archive: python3 Scripts/restore_duplicate_evidence.py. New replay commands: Scripts/replay_2509.sh and Scripts/replay_fpga196.sh. All prior accepted experiments and failure evidence are retained. See the five-page report.

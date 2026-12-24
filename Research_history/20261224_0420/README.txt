@@ -1,0 +1,1 @@
+Exploratory timing searches; no increase over accepted 196.502 MHz. Seed 2 weight 60 target 200 intentionally terminated after persistent timing rip-up (exit 130). Other trials routed but failed strict target. No changed XDC, netlist, device, or output constraints.

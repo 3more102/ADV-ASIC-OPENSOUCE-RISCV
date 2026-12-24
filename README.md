@@ -7,7 +7,7 @@
 | Implementation | Native tool result | Scope |
 |---|---:|---|
 | Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
-| Predictive ASAP7 ASIC | **2.509 GHz** (new detailed route after output-pin locality) | 104 top output pins moved on the 2.500 GHz ECO base; exact 8,800 instances and netlist. Setup +0.068320 ps, hold +0.300732 ps, TNS 0; 2.510 GHz fails. Native and independent detailed routes exact, direct DRC/electrical zero, mapped simulation PASS. Not a new placement/CTS or full signoff. |
+| Predictive ASAP7 ASIC | **2.517 GHz** (new DRT after clock leaf resizing) | Three BUFx8→BUFx12 SLVT leaves, one adjacent cell shifted 108 DBU; all pins retained. Setup +0.097103 ps, hold +1.168385 ps, TNS 0; 2.518 GHz fails. Native and exact independent reroute, mapped tests, direct DRC/electrical checks pass. Not full foundry signoff. |
 | XC7Z020CLG400-1 FPGA | **196.5022583 MHz** | Strict 196.001556 MHz constraint passes, seed 2/timing weight 45; independent FASM/SDF/routed JSON/report exact; 4,435/4,435 internal timing points. No board measurement. |
 
 The earlier fresh 2.477 GHz ASAP7 design adds DECODE and isolated READY output, with 32 PC output flip-flops; the 2.500 GHz ECO preserves its routing and logic. Both final ECO mapped simulations pass 1,563 retirements, 50,016 architectural values, and 17,628 cycles. 92 Liberty/LEF/GDS signal-geometry pairs match except threshold implants; targeted VT.AUX.2 overlap zero. No full GDS rule deck or independently rebuilt full PnR claimed. The FPGA captures inputs speculatively within FETCH/MEM while preserving accepted-handshake transitions; mapped state and 20,000-cycle randomized miter pass, with native SDF critical route arcs totaling 4.301 ns and total path 5.126 ns.
@@ -23,7 +23,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 1,869 of 2,414 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 545 larger generated/third-party or unsupported files omitted as identified in the manifest. New genuine OpenROAD PNG captures are retained. Complete private archive SHA-256 and compact restoration map are documented in the archive notes.
+Published: 1,938 of 2,515 logical archive paths in this source/evidence snapshot, plus this README and public manifest. 577 omissions are explicitly recorded. Full raw data remains in the verified private archive.
 
 ## Browse the project
 
@@ -47,7 +47,10 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Compact evidence archive restoration
+## Current full data archive
+511,484,788 bytes, SHA-256 `f2b86ce1507224607123350c9015c4490cda9237ab49be308130a655247042c2`; 2,514 logical SHA-256 entries, 485 raw payload members, 234 exact duplicate paths and two exact SPEF DATE patches. Restore with `python Scripts/restore_duplicate_evidence.py`. The older archive metadata below is historical.
+
+## Compact evidence archive restoration (historical)
 
 The complete private data ZIP is a separate lossless evidence package, updated to the 2.500 GHz ASIC route-preserving ECO and strict 195 MHz FPGA evidence. The verified archive is 509,011,952 bytes with SHA-256 `ce8810dcd7fe03662c80c5644152669b7b3658c2331b65215264d3b4c31fdb96`. After unzipping that complete package, from its root run:
 
@@ -66,3 +69,6 @@ This repository is a public project-source/evidence release, not a mirror of the
 
 - [2.509 GHz ASIC evidence](Verification/20261224_0310_asap7_output_locality_2509_Evidence.json): 104 legal top-output pin reassignments, fixed I/O constraints and all inputs untouched. DRT 125→0 twice; extracted 2509 passes, 2510 fails; exact ODB/DEF/V and SPEF except DATE; scoped VT.AUX.2 zero, mapped 50,016 values pass twice. See `Scripts/replay_2509.sh` in the complete data package. No new placement/CTS/full signoff.
 - [196.5023 MHz FPGA evidence](Verification/20261224_0310_fpga196_Evidence.json): strict 196 MHz passes, same mapped JSON, 2193 LUT/2243 FF, route-delay arcs 2311+815+1093+20 ps, 5.089 ns total. Exact independent native artifacts and 50,016 mapped values pass. `Scripts/replay_fpga196.sh` reproduces. No board measurement.
+
+## Latest 2.517 GHz clock-leaf study
+- [Native evidence](ASIC/asap7_clock_leaf_2517/) and [independent replay](Verification/asap7_clock_leaf_2517_replay/). [Acceptance JSON](Verification/20261224_0420_asap7_clock_leaf_2517_Evidence.json), [reproduction script](Scripts/replay_2517.sh), and same five-page PDF. 2.509 GHz is prior output-locality result; FPGA remains 196.50 MHz.

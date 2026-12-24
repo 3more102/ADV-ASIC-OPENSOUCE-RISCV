@@ -1386,6 +1386,24 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "size_bytes": 0,
       "source": "ASIC/asap7_fresh_pcclone_2372/routed.drc"
+    },
+    {
+      "source": "ASIC/asap7_clock_leaf_2517/routed.odb",
+      "destination": "Verification/asap7_clock_leaf_2517_replay/routed.odb",
+      "sha256": "8072b2e9148b7f9d8a46b4e2391f3f7500a2148a310d63cbda7dc26b46da7ced",
+      "size_bytes": 14858278
+    },
+    {
+      "source": "ASIC/asap7_clock_leaf_2517/routed.def",
+      "destination": "Verification/asap7_clock_leaf_2517_replay/routed.def",
+      "sha256": "5258e00fd06a4e18ec3eb8e7fca024cbe07ac520a9d0bd4f62bee5fd069f4300",
+      "size_bytes": 8667492
+    },
+    {
+      "source": "ASIC/asap7_clock_leaf_2517/routed.v",
+      "destination": "Verification/asap7_clock_leaf_2517_replay/routed.v",
+      "sha256": "a149eaefd7cee20b356e75a574f7c6e016ff2d7f631afbb2c762802d6211eacc",
+      "size_bytes": 980112
     }
   ],
   "history_payloads": [
@@ -1858,6 +1876,35 @@
       },
       "path": "Research_history/20261224_0310_combined_native_history.tar.xz",
       "sha256": "8e25e1fc24f775afb1fb4f9e0300a8f2e8954ee74a0d905c6ace5809ab32effb"
+    },
+    {
+      "compression": "tar.xz; verified per-member SHA-256",
+      "path": "Research_history/20261224_0420_native_lossless.tar.xz",
+      "sha256": "a2f550cdf1c1a0b22409e6d1104423c8efc4741fc345955931f0fe5c837022f2",
+      "members": {
+        "ASIC/asap7_clock_leaf_2517/routed.def": "5258e00fd06a4e18ec3eb8e7fca024cbe07ac520a9d0bd4f62bee5fd069f4300",
+        "Research_history/20261224_0420/fpga_s2c6_197/routed.fasm": "3ae6a8c21cb6c715ef2b9a0b18b73901998f3e0906b976c01e94768e31420e37",
+        "Research_history/20261224_0420/fpga_s5w45/routed.fasm": "d3e2e9d42c598a67345915768632e92b1635afd10feb8f04b57dddda11809421",
+        "Research_history/20261224_0420/fpga_s6w45/routed.fasm": "3d38a1a0214ab1db6caca40410fdb3257d77796272280baad7476458e7c2c59f",
+        "ASIC/asap7_clock_leaf_2517/GDS_scope/bundle.gds": "f0e1dd73f28ea799e66fccb9c35171b4e9f44614822d173df159b64765c578fd",
+        "ASIC/asap7_clock_leaf_2517/changed.guide": "dbaf71d64fb2a4d970031730897f1077d1b52fe6b616fd5b520b5d587c2dd700",
+        "Research_history/20261224_0420/fpga_s2c6_197/report.json": "088d7d78dcc793bd7eccb157841cb0005de4bf982e155bb8bd0a1c690bd9dd8c",
+        "Research_history/20261224_0420/fpga_s5w45/report.json": "85511f2d4222453b7754e10f9d20c4f9c075f26bcd7bcd0ac2526a1f474f00ed",
+        "Research_history/20261224_0420/fpga_s6w45/report.json": "0d914434185593b6b3c6f91735d0ad0eba0c76bc238c2ffdb5185ddc50cdacd9",
+        "Research_history/20261224_0420/fpga_s2c6_197/routed.json": "dac5b1ec34a84842eeb52b9709663a5e11ea82b5ce9bde71331fd8beef195150",
+        "Research_history/20261224_0420/fpga_s5w45/routed.json": "7b12b7c306986b7f4fa4084082e2dbdbb343ed8819a7728948d1987201d593ec",
+        "Research_history/20261224_0420/fpga_s6w45/routed.json": "b0223b0e9663ef4ba0538a65284d6b0f1971eb8d14f22a9cb1bac7e31ffcf900",
+        "ASIC/asap7_clock_leaf_2517/changed.odb": "ffd76f88e384706d1bf4c88ae9c1f136da69e145d53a7759dd7750ef2e5eb33b",
+        "ASIC/asap7_clock_leaf_2517/changed_global.odb": "601bfa7c0001d45998167eea39fc0fab72bec485faafa6a4c15bf855ca0dd1ef",
+        "ASIC/asap7_clock_leaf_2517/routed.odb": "8072b2e9148b7f9d8a46b4e2391f3f7500a2148a310d63cbda7dc26b46da7ced",
+        "ASIC/asap7_clock_leaf_2517/asap7_native_detail.png": "59bbcd4ae66af90bd527b8699b2f04a153b58b7640658db19c81c285c9c45515",
+        "ASIC/asap7_clock_leaf_2517/asap7_native_route.png": "1b497dfec7df376f84e3db55c92247aca8ca43f7acd428921b40c3ec6f122145",
+        "Research_history/20261224_0420/fpga_s2c6_197/routed.sdf": "dde2c3d8533578b86c9d2413631e3cd59d7380e4d4d1182d08b69a1abd07ff42",
+        "Research_history/20261224_0420/fpga_s5w45/routed.sdf": "3342bf8730ce705e00f045553bf407696a8c33921233974cd5cd66471ca4afc5",
+        "Research_history/20261224_0420/fpga_s6w45/routed.sdf": "98489cf11698802e40b0b9a082b25ffde20df3a906ad429cdfcd1c370c1fc8de",
+        "ASIC/asap7_clock_leaf_2517/routed.spef": "5f7b80aea20b41f1261d67195f89054fcad416c918ef3b2e92b68d38742641e0",
+        "ASIC/asap7_clock_leaf_2517/routed.v": "a149eaefd7cee20b356e75a574f7c6e016ff2d7f631afbb2c762802d6211eacc"
+      }
     }
   ],
   "spef_date_replacements": [
@@ -1869,6 +1916,15 @@
       "source_date": "*DATE \"03:10:09 Thursday December 24, 2026\"",
       "source_sha256": "049e721ec482d2e2360b4a853bb2861fb738f514192c51c5cb4253ad5a8f5021",
       "target_date": "*DATE \"03:15:21 Thursday December 24, 2026\""
+    },
+    {
+      "source": "ASIC/asap7_clock_leaf_2517/routed.spef",
+      "destination": "Verification/asap7_clock_leaf_2517_replay/routed.spef",
+      "source_date": "*DATE \"04:13:27 Thursday December 24, 2026\"",
+      "target_date": "*DATE \"04:22:19 Thursday December 24, 2026\"",
+      "source_sha256": "5f7b80aea20b41f1261d67195f89054fcad416c918ef3b2e92b68d38742641e0",
+      "sha256": "3878a373d9c5775dcc7d99e52216ff35bd4de1a99a40ce284556d7ec129e7a8d",
+      "size_bytes": 15958048
     }
   ]
 }
