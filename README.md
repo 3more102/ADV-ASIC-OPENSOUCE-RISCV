@@ -7,10 +7,10 @@
 | Implementation | Native tool result | Scope |
 |---|---:|---|
 | Nangate45 ASIC | 2.067 GHz | Post-route extracted TT; setup/hold positive, native DRC/electrical checks clean. Separate 2.011 GHz filled no-marker educational GDS experiment. |
-| Predictive ASAP7 ASIC | 2.500 GHz (route-preserving ECO); 2.477 GHz (fresh route) | 2.500 GHz uses 22 same-geometry clock leaf VT swaps (16 additional on 2.490 GHz) on the fresh 2.477 GHz routed base. ECO setup +0.128827 ps, hold +0.389813 ps, TNS 0; 2.501 GHz fails. Independent ECO reconstruction, direct DRC zero both, mapped simulation PASS. Not a fresh 2.500 GHz PnR. |
-| XC7Z020CLG400-1 FPGA | 195.0838928 MHz | Same XC7Z020CLG400-1; strict 195.0078125 MHz constraint passes. Four native/replay routes (strict 192/195) have byte-identical FASM; 4,435/4,435 timing points. No board measurement. |
+| Predictive ASAP7 ASIC | **2.509 GHz** (new detailed route after output-pin locality) | 104 top output pins moved on the 2.500 GHz ECO base; exact 8,800 instances and netlist. Setup +0.068320 ps, hold +0.300732 ps, TNS 0; 2.510 GHz fails. Native and independent detailed routes exact, direct DRC/electrical zero, mapped simulation PASS. Not a new placement/CTS or full signoff. |
+| XC7Z020CLG400-1 FPGA | **196.5022583 MHz** | Strict 196.001556 MHz constraint passes, seed 2/timing weight 45; independent FASM/SDF/routed JSON/report exact; 4,435/4,435 internal timing points. No board measurement. |
 
-The fresh 2.477 GHz ASAP7 design adds DECODE and isolated READY output, with 32 PC output flip-flops; the 2.500 GHz ECO preserves its routing and logic. Both final ECO mapped simulations pass 1,563 retirements, 50,016 architectural values, and 17,628 cycles. 92 Liberty/LEF/GDS signal-geometry pairs match except threshold implants; targeted VT.AUX.2 overlap zero. No full GDS rule deck or independently rebuilt full PnR claimed. The FPGA captures inputs speculatively within FETCH/MEM while preserving accepted-handshake transitions; mapped state and 20,000-cycle randomized miter pass, with native SDF critical route arcs totaling 4.301 ns and total path 5.126 ns.
+The earlier fresh 2.477 GHz ASAP7 design adds DECODE and isolated READY output, with 32 PC output flip-flops; the 2.500 GHz ECO preserves its routing and logic. Both final ECO mapped simulations pass 1,563 retirements, 50,016 architectural values, and 17,628 cycles. 92 Liberty/LEF/GDS signal-geometry pairs match except threshold implants; targeted VT.AUX.2 overlap zero. No full GDS rule deck or independently rebuilt full PnR claimed. The FPGA captures inputs speculatively within FETCH/MEM while preserving accepted-handshake transitions; mapped state and 20,000-cycle randomized miter pass, with native SDF critical route arcs totaling 4.301 ns and total path 5.126 ns.
 
 FPGA -3 speed-grade experiment and historical alternatives are distinct investigations, not same-grade improvement claims. All accepted FPGA/ASIC comparisons keep the explicit original constraints and disclose the technology, scope, and verification limits. See the study notes for the complete chronology and commands.
 
@@ -19,10 +19,11 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Five-page report (PDF)](docs/Omar_Islam_RISCV_ASIC_FPGA_Project_Report_Rev2.pdf): student ID removed; image and report content otherwise preserved.
 - [Publication manifest](docs/PUBLICATION_MANIFEST.tsv): explicit archive path, source SHA-256, published path and SHA-256 or omission reason for every original file.
 - [Native screenshots](Figures/): actual tool captures; original PNG bytes retained.
-- [Latest ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
+- [Latest ASAP7 2.509 GHz output-locality route](ASIC/asap7_output_locality_2509/) and [independent reroute](Verification/asap7_output_locality_2509_replay/); [FPGA 196 evidence](FPGA/spec_capture/native196/).
+- [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 1,787 of 2,315 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 528 larger generated/third-party or unsupported files omitted as identified in the manifest. All 38 selected original native PNG paths are present (27 unique images).
+Previous v20 manifest: 1,787 of 2,315 logical archive paths in its source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 528 larger generated/third-party or unsupported files omitted as identified in the manifest. All 38 selected original native PNG paths are present (27 unique images).
 
 ## Browse the project
 
@@ -60,3 +61,8 @@ The restoration script validates and expands 451 unique history/large-artifact m
 ## Publication boundary
 
 This repository is a public project-source/evidence release, not a mirror of the entire full working extraction. The separate full data archive contains larger generated native ODB/SPEF/DEF/GDS/FASM/SDF files, historical archives, and externally sourced technology models. These are not redistributed here where size or redistribution rights are unclear; the manifest identifies the source path, hash and reason. Existing copyright notices in included files are retained. No default new code license is asserted without the author's selection. Only a student ID is redacted in the public report/source notes. Native numerical evidence is never changed or regenerated for presentation.
+
+## Latest verified pin-locality and FPGA placement study
+
+- [2.509 GHz ASIC evidence](Verification/20261224_0310_asap7_output_locality_2509_Evidence.json): 104 legal top-output pin reassignments, fixed I/O constraints and all inputs untouched. DRT 125→0 twice; extracted 2509 passes, 2510 fails; exact ODB/DEF/V and SPEF except DATE; scoped VT.AUX.2 zero, mapped 50,016 values pass twice. See `Scripts/replay_2509.sh` in the complete data package. No new placement/CTS/full signoff.
+- [196.5023 MHz FPGA evidence](Verification/20261224_0310_fpga196_Evidence.json): strict 196 MHz passes, same mapped JSON, 2193 LUT/2243 FF, route-delay arcs 2311+815+1093+20 ps, 5.089 ns total. Exact independent native artifacts and 50,016 mapped values pass. `Scripts/replay_fpga196.sh` reproduces. No board measurement.

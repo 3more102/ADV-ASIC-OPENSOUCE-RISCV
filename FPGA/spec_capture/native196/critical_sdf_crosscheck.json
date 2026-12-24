@@ -1,0 +1,35 @@
+{
+  "computed_MHz": 196.50225977598743,
+  "logic_ps": 850,
+  "native_MHz": 196.50225830078125,
+  "report_total_ps": 5089,
+  "routing_arcs": [
+    {
+      "from": "u.$auto$ff.cc:337:slice$5781/Q",
+      "native_sdf_ps": 2311,
+      "report_ps": 2311,
+      "to": "u.$abc$101114$lut$aiger101113$4223/A1"
+    },
+    {
+      "from": "u.$abc$101114$lut$aiger101113$4223/O6",
+      "native_sdf_ps": 815,
+      "report_ps": 815,
+      "to": "u.$abc$101114$lut$aiger101113$4227/A1"
+    },
+    {
+      "from": "u.$abc$101114$lut$aiger101113$4227/O5",
+      "native_sdf_ps": 1093,
+      "report_ps": 1093,
+      "to": "u.$abc$101114$lut$aiger$o1149/A2"
+    },
+    {
+      "from": "u.$abc$101114$lut$aiger$o1149/O6",
+      "native_sdf_ps": 20,
+      "report_ps": 20,
+      "to": "u.$auto$ff.cc:337:slice$6759/D"
+    }
+  ],
+  "routing_ps": 4239,
+  "scope": "exact routed SDF interconnect arcs and reported logic/check delay sum, not timing-annotated simulation",
+  "sdf_sha256": "4c6fb70f4e8b7068675f5fb95527f318c8bf2b8d816b0f3ee798669c3ea84fc9"
+}

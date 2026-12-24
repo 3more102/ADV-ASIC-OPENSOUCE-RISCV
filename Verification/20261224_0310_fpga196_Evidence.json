@@ -1,0 +1,108 @@
+{
+  "accepted": true,
+  "core_cycles": 12752,
+  "critical_sdf_crosscheck": {
+    "computed_MHz": 196.50225977598743,
+    "logic_ps": 850,
+    "native_MHz": 196.50225830078125,
+    "report_total_ps": 5089,
+    "routing_arcs": [
+      {
+        "from": "u.$auto$ff.cc:337:slice$5781/Q",
+        "native_sdf_ps": 2311,
+        "report_ps": 2311,
+        "to": "u.$abc$101114$lut$aiger101113$4223/A1"
+      },
+      {
+        "from": "u.$abc$101114$lut$aiger101113$4223/O6",
+        "native_sdf_ps": 815,
+        "report_ps": 815,
+        "to": "u.$abc$101114$lut$aiger101113$4227/A1"
+      },
+      {
+        "from": "u.$abc$101114$lut$aiger101113$4227/O5",
+        "native_sdf_ps": 1093,
+        "report_ps": 1093,
+        "to": "u.$abc$101114$lut$aiger$o1149/A2"
+      },
+      {
+        "from": "u.$abc$101114$lut$aiger$o1149/O6",
+        "native_sdf_ps": 20,
+        "report_ps": 20,
+        "to": "u.$auto$ff.cc:337:slice$6759/D"
+      }
+    ],
+    "routing_ps": 4239,
+    "scope": "exact routed SDF interconnect arcs and reported logic/check delay sum, not timing-annotated simulation",
+    "sdf_sha256": "4c6fb70f4e8b7068675f5fb95527f318c8bf2b8d816b0f3ee798669c3ea84fc9"
+  },
+  "estimated_MIPS": 24.085087023535216,
+  "exact_fasm_sdf_audit": true,
+  "mapped_architectural_regs": 50016,
+  "mapped_retirements": 1563,
+  "mapped_verilog_sha256": "cff0f10109c77bc378ebd1520943b624729d90bea3d4a884ab4f9dad8e4a41f1",
+  "native_audit": {
+    "constraint": 196.00155639648438,
+    "ff": 2243,
+    "ff_expected": 4435,
+    "ff_extra": [],
+    "ff_missing": [],
+    "ff_observed": 4435,
+    "mhz": 196.50225830078125,
+    "pads": 78,
+    "ram_expected": 0,
+    "ram_extra": [],
+    "ram_lut_cells": 0,
+    "ram_missing": [],
+    "ram_observed": 0,
+    "timing_complete_internal": true,
+    "utilization": {
+      "BUFGCTRL": 1,
+      "CARRY4": 68,
+      "IOB33_INBUF_EN": 38,
+      "IOB33_OUTBUF": 40,
+      "PAD": 78,
+      "SLICE_FFX": 2243,
+      "SLICE_LUTX": 2193
+    }
+  },
+  "native_sha256": {
+    "mapped.log": "463a123043a6d1d118c94c8074cd2e985269f3b230b26fc9deb611196cf6d807",
+    "report.json": "381dfe75aeda96317283395cfaab6d2c06085940c9af9cb54fa1360f20621ac6",
+    "routed.fasm": "de14611e5b0330e64c80ba1056387e46fa62cce7e046ab50a7c8df466771a9cc",
+    "routed.json": "d7b505fcfcae51f31988c765be81afd931830126a4c84c09b66da21e46bcd4a2",
+    "routed.sdf": "4c6fb70f4e8b7068675f5fb95527f318c8bf2b8d816b0f3ee798669c3ea84fc9",
+    "target.sdc": "e0a9a9a9f14063179f04b9ebbe6e8a5a95c00dd388d5e880a866bf1fffadcbff"
+  },
+  "native_target_mhz": 196,
+  "negative_target200": {
+    "actual_mhz": 196.50225830078125,
+    "exit": 1,
+    "seed": 2,
+    "weight": 45
+  },
+  "original_mapped_json_sha256": "65ae4c84cf15314e86d6decbcbe240f7f2227fc575bdd7d0110ecb100b0b601b",
+  "other_trial": {
+    "seed": 4,
+    "status": "stopped after >1000 timing-failing iterations; no accepted route",
+    "target": 200,
+    "weight": 30
+  },
+  "parameters": {
+    "placer_heap_critexp": 4,
+    "placer_heap_timingweight": 45,
+    "router2_alt_weights": true,
+    "router2_slack_order": true,
+    "seed": 2,
+    "threads": 2,
+    "tmg_ripup": true
+  },
+  "replay_sha256": {
+    "report.json": "381dfe75aeda96317283395cfaab6d2c06085940c9af9cb54fa1360f20621ac6",
+    "routed.fasm": "de14611e5b0330e64c80ba1056387e46fa62cce7e046ab50a7c8df466771a9cc",
+    "routed.json": "d7b505fcfcae51f31988c765be81afd931830126a4c84c09b66da21e46bcd4a2",
+    "routed.sdf": "4c6fb70f4e8b7068675f5fb95527f318c8bf2b8d816b0f3ee798669c3ea84fc9",
+    "target.sdc": "e0a9a9a9f14063179f04b9ebbe6e8a5a95c00dd388d5e880a866bf1fffadcbff"
+  },
+  "scope": "native XC7Z020CLG400-1 model internal clock; no measured board or timed functional simulation"
+}

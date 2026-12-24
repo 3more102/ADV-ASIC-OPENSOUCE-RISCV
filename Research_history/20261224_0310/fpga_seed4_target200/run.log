@@ -1,0 +1,1482 @@
+Info: Using uarch 'xilinx' for device 'xc7z020clg400-1'
+Info: constraining clock net 'clk' to 200.00 MHz
+
+Info: Parsing XDC file...
+Info: Packing constants..
+Info: Inserting IO buffers..
+Info:     IO port 'dout[14]' driven by OBUF '$iopadmap$top.dout_14'
+Info:     IO port 'dout[13]' driven by OBUF '$iopadmap$top.dout_13'
+Info:     IO port 'dout[12]' driven by OBUF '$iopadmap$top.dout_12'
+Info:     IO port 'dout[11]' driven by OBUF '$iopadmap$top.dout_11'
+Info:     IO port 'dout[10]' driven by OBUF '$iopadmap$top.dout_10'
+Info:     IO port 'dout[9]' driven by OBUF '$iopadmap$top.dout_9'
+Info:     IO port 'dout[8]' driven by OBUF '$iopadmap$top.dout_8'
+Info:     IO port 'dout[7]' driven by OBUF '$iopadmap$top.dout_7'
+Info:     IO port 'dout[6]' driven by OBUF '$iopadmap$top.dout_6'
+Info:     IO port 'dout[5]' driven by OBUF '$iopadmap$top.dout_5'
+Info:     IO port 'dout[4]' driven by OBUF '$iopadmap$top.dout_4'
+Info:     IO port 'dout[3]' driven by OBUF '$iopadmap$top.dout_3'
+Info:     IO port 'dout[2]' driven by OBUF '$iopadmap$top.dout_2'
+Info:     IO port 'dout[1]' driven by OBUF '$iopadmap$top.dout_1'
+Info:     IO port 'dout[0]' driven by OBUF '$iopadmap$top.dout'
+Info:     IO port 'din[31]' driven by IBUF '$iopadmap$top.din_31'
+Info:     IO port 'din[30]' driven by IBUF '$iopadmap$top.din_30'
+Info:     IO port 'din[29]' driven by IBUF '$iopadmap$top.din_29'
+Info:     IO port 'din[28]' driven by IBUF '$iopadmap$top.din_28'
+Info:     IO port 'din[27]' driven by IBUF '$iopadmap$top.din_27'
+Info:     IO port 'din[26]' driven by IBUF '$iopadmap$top.din_26'
+Info:     IO port 'din[25]' driven by IBUF '$iopadmap$top.din_25'
+Info:     IO port 'din[24]' driven by IBUF '$iopadmap$top.din_24'
+Info:     IO port 'din[23]' driven by IBUF '$iopadmap$top.din_23'
+Info:     IO port 'din[22]' driven by IBUF '$iopadmap$top.din_22'
+Info:     IO port 'din[21]' driven by IBUF '$iopadmap$top.din_21'
+Info:     IO port 'din[20]' driven by IBUF '$iopadmap$top.din_20'
+Info:     IO port 'din[19]' driven by IBUF '$iopadmap$top.din_19'
+Info:     IO port 'din[18]' driven by IBUF '$iopadmap$top.din_18'
+Info:     IO port 'din[17]' driven by IBUF '$iopadmap$top.din_17'
+Info:     IO port 'din[16]' driven by IBUF '$iopadmap$top.din_16'
+Info:     IO port 'din[15]' driven by IBUF '$iopadmap$top.din_15'
+Info:     IO port 'din[14]' driven by IBUF '$iopadmap$top.din_14'
+Info:     IO port 'din[13]' driven by IBUF '$iopadmap$top.din_13'
+Info:     IO port 'din[12]' driven by IBUF '$iopadmap$top.din_12'
+Info:     IO port 'din[11]' driven by IBUF '$iopadmap$top.din_11'
+Info:     IO port 'din[10]' driven by IBUF '$iopadmap$top.din_10'
+Info:     IO port 'din[9]' driven by IBUF '$iopadmap$top.din_9'
+Info:     IO port 'din[8]' driven by IBUF '$iopadmap$top.din_8'
+Info:     IO port 'din[7]' driven by IBUF '$iopadmap$top.din_7'
+Info:     IO port 'din[6]' driven by IBUF '$iopadmap$top.din_6'
+Info:     IO port 'din[5]' driven by IBUF '$iopadmap$top.din_5'
+Info:     IO port 'din[4]' driven by IBUF '$iopadmap$top.din_4'
+Info:     IO port 'din[3]' driven by IBUF '$iopadmap$top.din_3'
+Info:     IO port 'din[2]' driven by IBUF '$iopadmap$top.din_2'
+Info:     IO port 'din[1]' driven by IBUF '$iopadmap$top.din_1'
+Info:     IO port 'din[0]' driven by IBUF '$iopadmap$top.din'
+Info:     IO port 'clk' driven by IBUF '$iopadmap$top.clk'
+Info:     IO port 'select[1]' driven by IBUF '$iopadmap$top.select_1'
+Info:     IO port 'select[0]' driven by IBUF '$iopadmap$top.select'
+Info:     IO port 'retired' driven by OBUF '$iopadmap$top.retired'
+Info:     IO port 'reset' driven by IBUF '$iopadmap$top.reset'
+Info:     IO port 'mem_wstrb[3]' driven by OBUF '$iopadmap$top.mem_wstrb_3'
+Info:     IO port 'mem_wstrb[2]' driven by OBUF '$iopadmap$top.mem_wstrb_2'
+Info:     IO port 'mem_wstrb[1]' driven by OBUF '$iopadmap$top.mem_wstrb_1'
+Info:     IO port 'mem_wstrb[0]' driven by OBUF '$iopadmap$top.mem_wstrb'
+Info:     IO port 'mem_valid' driven by OBUF '$iopadmap$top.mem_valid'
+Info:     IO port 'mem_ready' driven by IBUF '$iopadmap$top.mem_ready'
+Info:     IO port 'instr_valid' driven by IBUF '$iopadmap$top.instr_valid'
+Info:     IO port 'instr_ready' driven by OBUF '$iopadmap$top.instr_ready'
+Info:     IO port 'fault' driven by OBUF '$iopadmap$top.fault'
+Info:     IO port 'dout[31]' driven by OBUF '$iopadmap$top.dout_31'
+Info:     IO port 'dout[30]' driven by OBUF '$iopadmap$top.dout_30'
+Info:     IO port 'dout[29]' driven by OBUF '$iopadmap$top.dout_29'
+Info:     IO port 'dout[28]' driven by OBUF '$iopadmap$top.dout_28'
+Info:     IO port 'dout[27]' driven by OBUF '$iopadmap$top.dout_27'
+Info:     IO port 'dout[26]' driven by OBUF '$iopadmap$top.dout_26'
+Info:     IO port 'dout[25]' driven by OBUF '$iopadmap$top.dout_25'
+Info:     IO port 'dout[24]' driven by OBUF '$iopadmap$top.dout_24'
+Info:     IO port 'dout[23]' driven by OBUF '$iopadmap$top.dout_23'
+Info:     IO port 'dout[22]' driven by OBUF '$iopadmap$top.dout_22'
+Info:     IO port 'dout[21]' driven by OBUF '$iopadmap$top.dout_21'
+Info:     IO port 'dout[20]' driven by OBUF '$iopadmap$top.dout_20'
+Info:     IO port 'dout[19]' driven by OBUF '$iopadmap$top.dout_19'
+Info:     IO port 'dout[18]' driven by OBUF '$iopadmap$top.dout_18'
+Info:     IO port 'dout[17]' driven by OBUF '$iopadmap$top.dout_17'
+Info:     IO port 'dout[16]' driven by OBUF '$iopadmap$top.dout_16'
+Info:     IO port 'dout[15]' driven by OBUF '$iopadmap$top.dout_15'
+Info:     Constraining 'dout[14]' to pad 'X186Y102/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[13]' to pad 'X186Y65/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[12]' to pad 'X186Y82/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[11]' to pad 'X186Y80/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[10]' to pad 'X186Y100/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[9]' to pad 'X186Y44/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[8]' to pad 'X186Y44/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[7]' to pad 'X186Y15/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[6]' to pad 'X186Y15/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[5]' to pad 'X186Y17/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[4]' to pad 'X186Y17/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[3]' to pad 'X186Y48/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[2]' to pad 'X186Y48/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[1]' to pad 'X186Y19/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[0]' to pad 'X186Y19/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[31]' to pad 'X186Y46/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[30]' to pad 'X186Y46/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[29]' to pad 'X186Y21/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[28]' to pad 'X186Y25/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[27]' to pad 'X186Y50/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[26]' to pad 'X186Y42/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[25]' to pad 'X186Y36/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[24]' to pad 'X186Y21/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[23]' to pad 'X186Y30/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[22]' to pad 'X186Y50/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[21]' to pad 'X186Y51/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[20]' to pad 'X186Y42/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[19]' to pad 'X186Y36/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[18]' to pad 'X186Y30/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[17]' to pad 'X186Y28/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[16]' to pad 'X186Y28/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[15]' to pad 'X186Y40/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[14]' to pad 'X186Y38/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[13]' to pad 'X186Y38/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[12]' to pad 'X186Y34/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[11]' to pad 'X186Y34/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[10]' to pad 'X186Y1/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'din[9]' to pad 'X186Y32/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[8]' to pad 'X186Y32/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[7]' to pad 'X186Y13/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[6]' to pad 'X186Y11/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[5]' to pad 'X186Y11/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[4]' to pad 'X186Y7/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[3]' to pad 'X186Y9/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[2]' to pad 'X186Y9/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'din[1]' to pad 'X186Y7/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'din[0]' to pad 'X186Y3/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'clk' to pad 'X186Y25/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'select[1]' to pad 'X186Y23/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'select[0]' to pad 'X186Y23/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'retired' to pad 'X186Y59/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'reset' to pad 'X186Y5/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[3]' to pad 'X186Y57/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[2]' to pad 'X0Y129/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_wstrb[1]' to pad 'X0Y140/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_wstrb[0]' to pad 'X0Y140/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'mem_valid' to pad 'X0Y127/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'mem_ready' to pad 'X186Y3/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'instr_valid' to pad 'X186Y5/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'instr_ready' to pad 'X186Y84/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'fault' to pad 'X186Y75/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[31]' to pad 'X186Y103/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[30]' to pad 'X186Y94/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[29]' to pad 'X186Y71/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[28]' to pad 'X186Y63/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[27]' to pad 'X186Y63/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[26]' to pad 'X186Y57/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[25]' to pad 'X186Y55/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[24]' to pad 'X186Y55/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[23]' to pad 'X0Y129/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[22]' to pad 'X0Y144/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[21]' to pad 'X186Y53/IOB_X0Y0.IOB33.PAD'
+Info:     Constraining 'dout[20]' to pad 'X186Y94/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[19]' to pad 'X186Y92/IOB_X0Y1.IOB33M.PAD'
+Info:     Constraining 'dout[18]' to pad 'X186Y82/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[17]' to pad 'X186Y80/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[16]' to pad 'X186Y100/IOB_X0Y0.IOB33S.PAD'
+Info:     Constraining 'dout[15]' to pad 'X186Y102/IOB_X0Y0.IOB33S.PAD'
+Info: Generating output buffer for '$iopadmap$top.dout_14'
+Info: Generating output buffer for '$iopadmap$top.dout_13'
+Info: Generating output buffer for '$iopadmap$top.dout_12'
+Info: Generating output buffer for '$iopadmap$top.dout_11'
+Info: Generating output buffer for '$iopadmap$top.dout_10'
+Info: Generating output buffer for '$iopadmap$top.dout_9'
+Info: Generating output buffer for '$iopadmap$top.dout_8'
+Info: Generating output buffer for '$iopadmap$top.dout_7'
+Info: Generating output buffer for '$iopadmap$top.dout_6'
+Info: Generating output buffer for '$iopadmap$top.dout_5'
+Info: Generating output buffer for '$iopadmap$top.dout_4'
+Info: Generating output buffer for '$iopadmap$top.dout_3'
+Info: Generating output buffer for '$iopadmap$top.dout_2'
+Info: Generating output buffer for '$iopadmap$top.dout_1'
+Info: Generating output buffer for '$iopadmap$top.dout'
+Info: Generating input buffer for '$iopadmap$top.din_31'
+Info: Generating input buffer for '$iopadmap$top.din_30'
+Info: Generating input buffer for '$iopadmap$top.din_29'
+Info: Generating input buffer for '$iopadmap$top.din_28'
+Info: Generating input buffer for '$iopadmap$top.din_27'
+Info: Generating input buffer for '$iopadmap$top.din_26'
+Info: Generating input buffer for '$iopadmap$top.din_25'
+Info: Generating input buffer for '$iopadmap$top.din_24'
+Info: Generating input buffer for '$iopadmap$top.din_23'
+Info: Generating input buffer for '$iopadmap$top.din_22'
+Info: Generating input buffer for '$iopadmap$top.din_21'
+Info: Generating input buffer for '$iopadmap$top.din_20'
+Info: Generating input buffer for '$iopadmap$top.din_19'
+Info: Generating input buffer for '$iopadmap$top.din_18'
+Info: Generating input buffer for '$iopadmap$top.din_17'
+Info: Generating input buffer for '$iopadmap$top.din_16'
+Info: Generating input buffer for '$iopadmap$top.din_15'
+Info: Generating input buffer for '$iopadmap$top.din_14'
+Info: Generating input buffer for '$iopadmap$top.din_13'
+Info: Generating input buffer for '$iopadmap$top.din_12'
+Info: Generating input buffer for '$iopadmap$top.din_11'
+Info: Generating input buffer for '$iopadmap$top.din_10'
+Info: Generating input buffer for '$iopadmap$top.din_9'
+Info: Generating input buffer for '$iopadmap$top.din_8'
+Info: Generating input buffer for '$iopadmap$top.din_7'
+Info: Generating input buffer for '$iopadmap$top.din_6'
+Info: Generating input buffer for '$iopadmap$top.din_5'
+Info: Generating input buffer for '$iopadmap$top.din_4'
+Info: Generating input buffer for '$iopadmap$top.din_3'
+Info: Generating input buffer for '$iopadmap$top.din_2'
+Info: Generating input buffer for '$iopadmap$top.din_1'
+Info: Generating input buffer for '$iopadmap$top.din'
+Info: Generating input buffer for '$iopadmap$top.clk'
+Info: Generating input buffer for '$iopadmap$top.select_1'
+Info: Generating input buffer for '$iopadmap$top.select'
+Info: Generating output buffer for '$iopadmap$top.retired'
+Info: Generating input buffer for '$iopadmap$top.reset'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_3'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_2'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb_1'
+Info: Generating output buffer for '$iopadmap$top.mem_wstrb'
+Info: Generating output buffer for '$iopadmap$top.mem_valid'
+Info: Generating input buffer for '$iopadmap$top.mem_ready'
+Info: Generating input buffer for '$iopadmap$top.instr_valid'
+Info: Generating output buffer for '$iopadmap$top.instr_ready'
+Info: Generating output buffer for '$iopadmap$top.fault'
+Info: Generating output buffer for '$iopadmap$top.dout_31'
+Info: Generating output buffer for '$iopadmap$top.dout_30'
+Info: Generating output buffer for '$iopadmap$top.dout_29'
+Info: Generating output buffer for '$iopadmap$top.dout_28'
+Info: Generating output buffer for '$iopadmap$top.dout_27'
+Info: Generating output buffer for '$iopadmap$top.dout_26'
+Info: Generating output buffer for '$iopadmap$top.dout_25'
+Info: Generating output buffer for '$iopadmap$top.dout_24'
+Info: Generating output buffer for '$iopadmap$top.dout_23'
+Info: Generating output buffer for '$iopadmap$top.dout_22'
+Info: Generating output buffer for '$iopadmap$top.dout_21'
+Info: Generating output buffer for '$iopadmap$top.dout_20'
+Info: Generating output buffer for '$iopadmap$top.dout_19'
+Info: Generating output buffer for '$iopadmap$top.dout_18'
+Info: Generating output buffer for '$iopadmap$top.dout_17'
+Info: Generating output buffer for '$iopadmap$top.dout_16'
+Info: Generating output buffer for '$iopadmap$top.dout_15'
+Info:     Created 78 PAD cells from:
+Info:             78x PAD
+Info: Preparing clocking...
+Info: Packing constants..
+Info: Packing IOLOGIC...
+Info: Packing cfg...
+Info: Packing PLLs...
+Info: Packing global buffers...
+Info:     Constrained BUFGCTRL '$auto$clkbufmap.cc:268:execute$132511' to bel 'X87Y103/BUFGCTRL_X0Y0.BUFGCTRL' based on dedicated routing
+Info: Packing Gigabit Transceivers..
+Info: Generating derived timing constraints...
+Info:     Derived frequency constraint of 200.0 MHz for net $auto$clkbufmap.cc:269:execute$132512
+Info:     Derived frequency constraint of 200.0 MHz for net $abc$130125$aiger$o0
+Info: Packing MUX[789]s..
+Info: Packing carries..
+Info:    Grouped 272 MUXCYs and 272 XORCYs into 34 chains.
+Info:    Moved 66 shared LUTs driving carry S inputs into the carry site.
+Info:    Blasted 0 non-chain MUXCYs and 0 non-chain XORCYs to soft logic
+Info: Packing LUTs..
+Info:     Created 2623 SLICE_LUTX cells from:
+Info:            421x LUT1
+Info:            208x LUT2
+Info:            213x LUT3
+Info:            798x LUT4
+Info:            518x LUT5
+Info:            465x LUT6
+Info: Packing DRAM..
+Info:    Transformed 0 tied-low DRAM address inputs to be tied-high
+Info: Packing BRAM..
+Info: BRAM cascade scan: 0 BRAM(s), 0 tie(s) seen, 0 dropped
+Info: Packing DSPs..
+Info: Packing flipflops..
+Info:     Created 2243 SLICE_FFX cells from:
+Info:           2242x FDRE
+Info:              1x FDSE
+Info: Constrained 945 LUTFF pairs.
+Info: Checksum: 0xf9106445
+
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    2623/  53200     4%
+Info: 	           SLICE_FFX:    2243/ 106400     2%
+Info: 	              CARRY4:      68/  13300     0%
+Info: 	               HARD0:       0/    992     0%
+Info: 	             DSP48E1:       0/    220     0%
+Info: 	                 PAD:      78/    125    62%
+Info: 	       IOB33M_OUTBUF:       0/     60     0%
+Info: 	       IOB33S_OUTBUF:       0/     61     0%
+Info: 	        IOB33_OUTBUF:      40/    125    32%
+Info: 	     IOB33M_INBUF_EN:       0/     60     0%
+Info: 	     IOB33S_INBUF_EN:       0/     61     0%
+Info: 	      IOB33_INBUF_EN:      38/    125    30%
+Info: 	IOB33M_TERM_OVERRIDE:       0/     60     0%
+Info: 	IOB33S_TERM_OVERRIDE:       0/     61     0%
+Info: 	 IOB33_TERM_OVERRIDE:       0/    125     0%
+Info: 	       PULL_OR_KEEP1:       0/    246     0%
+Info: 	            IDELAYE2:       0/    200     0%
+Info: 	        OLOGICE3_TFF:       0/    125     0%
+Info: 	      OLOGICE3_OUTFF:       0/    125     0%
+Info: 	       OLOGICE3_MISR:       0/    125     0%
+Info: 	           OSERDESE2:       0/    125     0%
+Info: 	        ILOGICE3_IFF:       0/    125     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:       0/    125     0%
+Info: 	           ISERDESE2:       0/    125     0%
+Info: 	               BUFIO:       0/     16     0%
+Info: 	            BUFGCTRL:       1/     32     3%
+Info: 	                 PS7:       0/      1     0%
+Info: 	               BSCAN:       0/      4     0%
+Info: 	            DCIRESET:       0/      1     0%
+Info: 	            DNA_PORT:       0/      1     0%
+Info: 	           EFUSE_USR:       0/      1     0%
+Info: 	                BUFG:       0/     32     0%
+Info: 	              BUFHCE:       0/     72     0%
+Info: 	            FIFO18E1:       0/    140     0%
+Info: 	          IDELAYCTRL:       0/      4     0%
+Info: 	            INVERTER:       0/     61     0%
+Info: 	          MMCME2_ADV:       0/      4     0%
+Info: 	        OLOGICE2_TFF:       0/    125     0%
+Info: 	      OLOGICE2_OUTFF:       0/    125     0%
+Info: 	           PLLE2_ADV:       0/      4     0%
+Info: 	            RAMB18E1:       0/    280     0%
+Info: 	            RAMB36E1:       0/    140     0%
+Info: 	           SELMUX2_1:       0/  40400     0%
+Info: 	        RAMBFIFO36E1:       0/    140     0%
+Info: 	           FRAME_ECC:       0/      1     0%
+Info: 	                ICAP:       0/      2     0%
+Info: 	             STARTUP:       0/      1     0%
+Info: 	          USR_ACCESS:       0/      1     0%
+Info: 	        ILOGICE2_IFF:       0/    125     0%
+Info: 	       OLOGICE2_MISR:       0/    125     0%
+
+Info:     source at X92Y77 reached 768 of 2401 offsets
+Info:     source at X81Y84 reached 752 of 2401 offsets
+Info:     source at X103Y68 reached 517 of 2401 offsets
+Info: Delay matrix: 1484 of 2401 offsets measured from 3 sources in 5.30s (window 24).
+Info: Delay matrix: interpolated 917 structural holes.
+Info: Delay matrix: out-of-window rates 19.1 ps/tile (x), 25.8 ps/tile (y).
+Info: clock-tree: no clock delays measured for xc7z020, global clocks keep their routed delay
+Info: Indexed 86 control sets.
+Info: Placed 78 cells based on constraints.
+Info: Creating initial analytic placement for 3411 cells, random placement wirelen = 777483.
+Info:     at initial placer iter 0, wirelen = 8032
+Info:     at initial placer iter 1, wirelen = 6026
+Info:     at initial placer iter 2, wirelen = 5407
+Info:     at initial placer iter 3, wirelen = 5282
+Info: Running main analytical placer, max placement attempts per cell = 3242331.
+Info:     at iteration #1, type ALL: wirelen solved = 5460, spread = 83126, legal = 103255; time = 0.63s
+Info:     at iteration #2, type ALL: wirelen solved = 9579, spread = 43399, legal = 76986; time = 1.08s
+Info:     at iteration #3, type ALL: wirelen solved = 13778, spread = 53164, legal = 74654; time = 0.62s
+Info:     at iteration #4, type ALL: wirelen solved = 13927, spread = 48058, legal = 70950; time = 0.93s
+Info:     at iteration #5, type ALL: wirelen solved = 17578, spread = 41261, legal = 61327; time = 0.49s
+Info:     at iteration #6, type ALL: wirelen solved = 19509, spread = 39667, legal = 63509; time = 0.54s
+Info:     at iteration #7, type ALL: wirelen solved = 21399, spread = 48936, legal = 65569; time = 0.37s
+Info:     at iteration #8, type ALL: wirelen solved = 22226, spread = 38833, legal = 60850; time = 0.62s
+Info:     at iteration #9, type ALL: wirelen solved = 24742, spread = 45518, legal = 64515; time = 0.79s
+Info:     at iteration #10, type ALL: wirelen solved = 28893, spread = 45989, legal = 60658; time = 0.53s
+Info:     at iteration #11, type ALL: wirelen solved = 28019, spread = 44294, legal = 53919; time = 0.26s
+Info:     at iteration #12, type ALL: wirelen solved = 28426, spread = 46093, legal = 60239; time = 0.48s
+Info:     at iteration #13, type ALL: wirelen solved = 31628, spread = 42252, legal = 63279; time = 0.38s
+Info:     at iteration #14, type ALL: wirelen solved = 29795, spread = 39855, legal = 79316; time = 1.70s
+Info:     at iteration #15, type ALL: wirelen solved = 33992, spread = 55710, legal = 82492; time = 1.11s
+Info:     at iteration #16, type ALL: wirelen solved = 40326, spread = 54483, legal = 87629; time = 1.52s
+Info: HeAP Placer Time: 13.66s
+Info:   of which solving equations: 2.75s
+Info:   of which spreading cells: 0.40s
+Info:   of which strict legalisation: 9.30s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 160, wirelen = 53919
+Info:   at iteration #5: temp = 0.000000, timing cost = 74, wirelen = 50595
+Info:   at iteration #10: temp = 0.000000, timing cost = 45, wirelen = 49777
+Info:   at iteration #15: temp = 0.000000, timing cost = 45, wirelen = 49601
+Info:   at iteration #20: temp = 0.000000, timing cost = 45, wirelen = 49489
+Info:   at iteration #25: temp = 0.000000, timing cost = 45, wirelen = 49434
+Info:   at iteration #25: temp = 0.000000, timing cost = 45, wirelen = 49446 
+Info: SA placement time 9.20s
+
+Info: Max frequency for clock '$abc$130125$aiger$o0': 241.14 MHz (PASS at 200.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 7 endpoint(s)
+Info:          + represents [1,7) endpoint(s)
+Info: [   853,   1031) |+
+Info: [  1031,   1209) |***+
+Info: [  1209,   1387) |****+
+Info: [  1387,   1565) |*********+
+Info: [  1565,   1743) |****************+
+Info: [  1743,   1921) |**************************+
+Info: [  1921,   2099) |***************************+
+Info: [  2099,   2277) |**************************************+
+Info: [  2277,   2455) |***********************************************+
+Info: [  2455,   2633) |*****************************************+
+Info: [  2633,   2811) |******************************************+
+Info: [  2811,   2989) |*************************************+
+Info: [  2989,   3167) |************************************************+
+Info: [  3167,   3345) |**************************************************+
+Info: [  3345,   3523) |************************************************************ 
+Info: [  3523,   3701) |*****************************************+
+Info: [  3701,   3879) |*************************************+
+Info: [  3879,   4057) |***************************************+
+Info: [  4057,   4235) |************************************+
+Info: [  4235,   4413) |**********+
+Info: Checksum: 0xbea6ec7d
+Info: bram-place: no clock delays measured for xc7z020, block RAMs keep the heap placement (-o bram-place=force to run it)
+Info: Running post-placement legalisation...
+Info: Routing global clocks...
+Info:     routing clock '$abc$130125$aiger$o0'
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=93263 overused=716 overuse=718 tmgfail=61 archfail=NA
+Info:     iter=2 wires=93841 overused=169 overuse=169 tmgfail=50 archfail=NA
+Info:     iter=3 wires=93940 overused=54 overuse=54 tmgfail=39 archfail=NA
+Info:     iter=4 wires=93970 overused=34 overuse=34 tmgfail=20 archfail=NA
+Info:     iter=5 wires=93996 overused=21 overuse=21 tmgfail=35 archfail=NA
+Info:     iter=6 wires=93983 overused=11 overuse=11 tmgfail=22 archfail=NA
+Info:     iter=7 wires=93995 overused=8 overuse=8 tmgfail=57 archfail=NA
+Info:     iter=8 wires=93991 overused=6 overuse=6 tmgfail=20 archfail=NA
+Info:     iter=9 wires=93993 overused=5 overuse=5 tmgfail=34 archfail=NA
+Info:     iter=10 wires=94011 overused=8 overuse=8 tmgfail=26 archfail=NA
+Info:     iter=11 wires=94018 overused=3 overuse=3 tmgfail=56 archfail=NA
+Info:     iter=12 wires=94002 overused=11 overuse=11 tmgfail=70 archfail=NA
+Info:     iter=13 wires=94016 overused=7 overuse=7 tmgfail=34 archfail=NA
+Info:     iter=14 wires=94013 overused=4 overuse=4 tmgfail=20 archfail=NA
+Info:     iter=15 wires=94018 overused=2 overuse=2 tmgfail=58 archfail=NA
+Info:     iter=16 wires=94020 overused=7 overuse=9 tmgfail=42 archfail=NA
+Info:     iter=17 wires=94026 overused=4 overuse=4 tmgfail=74 archfail=NA
+Info:     iter=18 wires=94011 overused=10 overuse=12 tmgfail=20 archfail=NA
+Info:     iter=19 wires=94016 overused=2 overuse=2 tmgfail=43 archfail=NA
+Info:     iter=20 wires=94016 overused=6 overuse=6 tmgfail=20 archfail=NA
+Info:     iter=21 wires=94021 overused=1 overuse=1 tmgfail=43 archfail=NA
+Info:     iter=22 wires=94018 overused=2 overuse=2 tmgfail=20 archfail=NA
+Info:     iter=23 wires=94019 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=24 wires=94018 overused=2 overuse=2 tmgfail=20 archfail=NA
+Info:     iter=25 wires=94023 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=26 wires=94017 overused=5 overuse=5 tmgfail=22 archfail=NA
+Info:     iter=27 wires=94019 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=28 wires=94028 overused=2 overuse=2 tmgfail=21 archfail=NA
+Info:     iter=29 wires=94029 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=30 wires=94024 overused=3 overuse=3 tmgfail=23 archfail=NA
+Info:     iter=31 wires=94023 overused=1 overuse=1 tmgfail=43 archfail=NA
+Info:     iter=32 wires=94019 overused=2 overuse=2 tmgfail=21 archfail=NA
+Info:     iter=33 wires=94037 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=34 wires=94016 overused=1 overuse=1 tmgfail=23 archfail=NA
+Info:     iter=35 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=36 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=37 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=38 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=39 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=40 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=41 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=42 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=43 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=44 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=45 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=46 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=47 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=48 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=49 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=50 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=51 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=52 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=53 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=54 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=55 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=56 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=57 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=58 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=59 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=60 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=61 wires=94023 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=62 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=63 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=64 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=65 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=66 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=67 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=68 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=69 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=70 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=71 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=72 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=73 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=74 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=75 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=76 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=77 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=78 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=79 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=80 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=81 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=82 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=83 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=84 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=85 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=86 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=87 wires=94024 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=88 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=89 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=90 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=91 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=92 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=93 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=94 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=95 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=96 wires=94028 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=97 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=98 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=99 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=100 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=101 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=102 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=103 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=104 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=105 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=106 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=107 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=108 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=109 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=110 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=111 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=112 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=113 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=114 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=115 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=116 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=117 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=118 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=119 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=120 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=121 wires=94034 overused=1 overuse=1 tmgfail=43 archfail=NA
+Info:     iter=122 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=123 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=124 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=125 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=126 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=127 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=128 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=129 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=130 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=131 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=132 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=133 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=134 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=135 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=136 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=137 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=138 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=139 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=140 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=141 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=142 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=143 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=144 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=145 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=146 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=147 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=148 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=149 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=150 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=151 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=152 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=153 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=154 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=155 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=156 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=157 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=158 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=159 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=160 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=161 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=162 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=163 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=164 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=165 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=166 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=167 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=168 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=169 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=170 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=171 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=172 wires=94019 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=173 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=174 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=175 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=176 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=177 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=178 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=179 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=180 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=181 wires=94033 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=182 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=183 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=184 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=185 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=186 wires=94021 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=187 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=188 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=189 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=190 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=191 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=192 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=193 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=194 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=195 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=196 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=197 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=198 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=199 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=200 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=201 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=202 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=203 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=204 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=205 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=206 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=207 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=208 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=209 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=210 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=211 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=212 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=213 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=214 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=215 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=216 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=217 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=218 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=219 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=220 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=221 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=222 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=223 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=224 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=225 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=226 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=227 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=228 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=229 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=230 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=231 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=232 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=233 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=234 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=235 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=236 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=237 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=238 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=239 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=240 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=241 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=242 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=243 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=244 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=245 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=246 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=247 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=248 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=249 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=250 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=251 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=252 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=253 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=254 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=255 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=256 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=257 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=258 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=259 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=260 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=261 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=262 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=263 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=264 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=265 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=266 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=267 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=268 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=269 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=270 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=271 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=272 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=273 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=274 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=275 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=276 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=277 wires=94033 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=278 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=279 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=280 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=281 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=282 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=283 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=284 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=285 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=286 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=287 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=288 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=289 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=290 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=291 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=292 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=293 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=294 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=295 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=296 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=297 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=298 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=299 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=300 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=301 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=302 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=303 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=304 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=305 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=306 wires=94019 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=307 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=308 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=309 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=310 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=311 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=312 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=313 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=314 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=315 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=316 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=317 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=318 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=319 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=320 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=321 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=322 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=323 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=324 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=325 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=326 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=327 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=328 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=329 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=330 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=331 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=332 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=333 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=334 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=335 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=336 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=337 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=338 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=339 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=340 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=341 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=342 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=343 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=344 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=345 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=346 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=347 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=348 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=349 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=350 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=351 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=352 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=353 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=354 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=355 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=356 wires=94028 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=357 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=358 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=359 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=360 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=361 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=362 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=363 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=364 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=365 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=366 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=367 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=368 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=369 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=370 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=371 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=372 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=373 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=374 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=375 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=376 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=377 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=378 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=379 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=380 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=381 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=382 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=383 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=384 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=385 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=386 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=387 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=388 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=389 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=390 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=391 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=392 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=393 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=394 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=395 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=396 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=397 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=398 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=399 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=400 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=401 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=402 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=403 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=404 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=405 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=406 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=407 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=408 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=409 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=410 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=411 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=412 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=413 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=414 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=415 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=416 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=417 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=418 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=419 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=420 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=421 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=422 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=423 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=424 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=425 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=426 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=427 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=428 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=429 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=430 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=431 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=432 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=433 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=434 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=435 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=436 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=437 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=438 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=439 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=440 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=441 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=442 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=443 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=444 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=445 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=446 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=447 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=448 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=449 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=450 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=451 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=452 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=453 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=454 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=455 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=456 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=457 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=458 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=459 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=460 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=461 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=462 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=463 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=464 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=465 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=466 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=467 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=468 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=469 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=470 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=471 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=472 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=473 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=474 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=475 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=476 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=477 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=478 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=479 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=480 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=481 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=482 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=483 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=484 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=485 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=486 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=487 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=488 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=489 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=490 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=491 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=492 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=493 wires=94033 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=494 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=495 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=496 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=497 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=498 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=499 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=500 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=501 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=502 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=503 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=504 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=505 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=506 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=507 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=508 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=509 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=510 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=511 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=512 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=513 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=514 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=515 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=516 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=517 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=518 wires=94023 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=519 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=520 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=521 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=522 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=523 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=524 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=525 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=526 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=527 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=528 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=529 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=530 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=531 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=532 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=533 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=534 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=535 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=536 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=537 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=538 wires=94021 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=539 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=540 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=541 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=542 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=543 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=544 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=545 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=546 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=547 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=548 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=549 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=550 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=551 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=552 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=553 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=554 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=555 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=556 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=557 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=558 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=559 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=560 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=561 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=562 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=563 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=564 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=565 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=566 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=567 wires=94024 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=568 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=569 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=570 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=571 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=572 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=573 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=574 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=575 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=576 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=577 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=578 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=579 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=580 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=581 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=582 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=583 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=584 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=585 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=586 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=587 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=588 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=589 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=590 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=591 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=592 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=593 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=594 wires=94029 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=595 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=596 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=597 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=598 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=599 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=600 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=601 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=602 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=603 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=604 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=605 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=606 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=607 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=608 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=609 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=610 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=611 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=612 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=613 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=614 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=615 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=616 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=617 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=618 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=619 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=620 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=621 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=622 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=623 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=624 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=625 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=626 wires=94028 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=627 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=628 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=629 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=630 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=631 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=632 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=633 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=634 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=635 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=636 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=637 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=638 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=639 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=640 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=641 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=642 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=643 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=644 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=645 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=646 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=647 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=648 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=649 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=650 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=651 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=652 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=653 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=654 wires=94028 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=655 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=656 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=657 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=658 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=659 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=660 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=661 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=662 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=663 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=664 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=665 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=666 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=667 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=668 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=669 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=670 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=671 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=672 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=673 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=674 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=675 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=676 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=677 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=678 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=679 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=680 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=681 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=682 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=683 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=684 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=685 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=686 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=687 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=688 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=689 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=690 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=691 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=692 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=693 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=694 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=695 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=696 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=697 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=698 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=699 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=700 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=701 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=702 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=703 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=704 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=705 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=706 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=707 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=708 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=709 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=710 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=711 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=712 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=713 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=714 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=715 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=716 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=717 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=718 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=719 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=720 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=721 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=722 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=723 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=724 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=725 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=726 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=727 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=728 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=729 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=730 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=731 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=732 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=733 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=734 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=735 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=736 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=737 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=738 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=739 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=740 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=741 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=742 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=743 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=744 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=745 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=746 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=747 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=748 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=749 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=750 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=751 wires=94031 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=752 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=753 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=754 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=755 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=756 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=757 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=758 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=759 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=760 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=761 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=762 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=763 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=764 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=765 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=766 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=767 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=768 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=769 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=770 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=771 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=772 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=773 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=774 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=775 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=776 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=777 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=778 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=779 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=780 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=781 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=782 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=783 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=784 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=785 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=786 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=787 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=788 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=789 wires=94020 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=790 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=791 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=792 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=793 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=794 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=795 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=796 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=797 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=798 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=799 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=800 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=801 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=802 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=803 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=804 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=805 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=806 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=807 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=808 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=809 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=810 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=811 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=812 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=813 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=814 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=815 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=816 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=817 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=818 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=819 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=820 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=821 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=822 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=823 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=824 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=825 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=826 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=827 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=828 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=829 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=830 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=831 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=832 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=833 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=834 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=835 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=836 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=837 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=838 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=839 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=840 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=841 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=842 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=843 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=844 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=845 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=846 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=847 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=848 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=849 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=850 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=851 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=852 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=853 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=854 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=855 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=856 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=857 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=858 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=859 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=860 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=861 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=862 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=863 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=864 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=865 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=866 wires=94029 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=867 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=868 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=869 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=870 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=871 wires=94023 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=872 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=873 wires=94025 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=874 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=875 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=876 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=877 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=878 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=879 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=880 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=881 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=882 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=883 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=884 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=885 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=886 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=887 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=888 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=889 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=890 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=891 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=892 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=893 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=894 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=895 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=896 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=897 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=898 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=899 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=900 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=901 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=902 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=903 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=904 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=905 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=906 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=907 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=908 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=909 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=910 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=911 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=912 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=913 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=914 wires=94018 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=915 wires=94023 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=916 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=917 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=918 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=919 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=920 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=921 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=922 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=923 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=924 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=925 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=926 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=927 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=928 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=929 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=930 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=931 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=932 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=933 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=934 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=935 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=936 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=937 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=938 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=939 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=940 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=941 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=942 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=943 wires=94036 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=944 wires=94017 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=945 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=946 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=947 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=948 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=949 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=950 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=951 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=952 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=953 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=954 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=955 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=956 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=957 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=958 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=959 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=960 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=961 wires=94030 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=962 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=963 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=964 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=965 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=966 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=967 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=968 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=969 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=970 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=971 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=972 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=973 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=974 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=975 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=976 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=977 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=978 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=979 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=980 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=981 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=982 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=983 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=984 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=985 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=986 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=987 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=988 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=989 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=990 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=991 wires=94021 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=992 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=993 wires=94027 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=994 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=995 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=996 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=997 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=998 wires=94024 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=999 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1000 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1001 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1002 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1003 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1004 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1005 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1006 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1007 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1008 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1009 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1010 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1011 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1012 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1013 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1014 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1015 wires=94026 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1016 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1017 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1018 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1019 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1020 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1021 wires=94027 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1022 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1023 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1024 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1025 wires=94035 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1026 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1027 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1028 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1029 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1030 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1031 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1032 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1033 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1034 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1035 wires=94023 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1036 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1037 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1038 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1039 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1040 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1041 wires=94031 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1042 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1043 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1044 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1045 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1046 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1047 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1048 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1049 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1050 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1051 wires=94024 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1052 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1053 wires=94028 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1054 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1055 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1056 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1057 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1058 wires=94019 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1059 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1060 wires=94022 overused=0 overuse=0 tmgfail=70 archfail=NA
+Info:     iter=1061 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1062 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1063 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1064 wires=94023 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1065 wires=94025 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1066 wires=94027 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1067 wires=94022 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1068 wires=94020 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1069 wires=94034 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1070 wires=94021 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1071 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
+Info:     iter=1072 wires=94026 overused=0 overuse=0 tmgfail=21 archfail=NA
+Info:     iter=1073 wires=94024 overused=0 overuse=0 tmgfail=43 archfail=NA
