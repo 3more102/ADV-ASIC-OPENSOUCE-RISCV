@@ -1,0 +1,1538 @@
+OpenROAD v2.0-17598-ga008522d8 
+Features included (+) or not (-): +Charts +GPU +GUI +Python : None
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 1 thread(s).
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_LVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] multiVT/lib/NLDM/asap7sc7p5t_SIMPLE_SLVT_TT_nldm_211120.lib.gz line 14838, timing group from output port.
+SCREEN BASE
+worst slack 0.020928
+worst slack 3.070613
+tns 0.000000
+LOCAL _12101_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12101_/Q (DFFHQx4_ASAP7_75t_SL)     _12101_/D (DFFHQx4_ASAP7_75t_SL)       16.089727
+
+SCREEN _12101_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.834637
+worst slack 3.070613
+tns -27.834637
+LOCAL _12101_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12101_/Q (DFFHQx4_ASAP7_75t_R)      _12101_/D (DFFHQx4_ASAP7_75t_R)        37.812088
+
+SCREEN _12101_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.722725
+worst slack 3.070613
+tns -7.722725
+LOCAL _12101_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12101_/Q (DFFHQx4_ASAP7_75t_L)      _12101_/D (DFFHQx4_ASAP7_75t_L)        24.242025
+
+LOCAL _12108_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12108_/Q (DFFHQx4_ASAP7_75t_SL)     _12108_/D (DFFHQx4_ASAP7_75t_SL)       16.174492
+
+SCREEN _12108_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.484257
+worst slack 3.070613
+tns -28.484257
+LOCAL _12108_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12108_/Q (DFFHQx4_ASAP7_75t_R)      _12108_/D (DFFHQx4_ASAP7_75t_R)        38.002365
+
+SCREEN _12108_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.364629
+worst slack 3.070613
+tns -8.364629
+LOCAL _12108_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12108_/Q (DFFHQx4_ASAP7_75t_L)      _12108_/D (DFFHQx4_ASAP7_75t_L)        24.354795
+
+LOCAL _13395_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13395_/Q (DFFHQx4_ASAP7_75t_SL)     _13395_/D (DFFHQx4_ASAP7_75t_SL)       16.219095
+
+SCREEN _13395_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.679195
+worst slack 3.038361
+tns -30.679195
+LOCAL _13395_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13395_/Q (DFFHQx4_ASAP7_75t_R)      _13395_/D (DFFHQx4_ASAP7_75t_R)        37.834167
+
+SCREEN _13395_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.352968
+worst slack 3.055250
+tns -10.352968
+LOCAL _13395_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13395_/Q (DFFHQx4_ASAP7_75t_L)      _13395_/D (DFFHQx4_ASAP7_75t_L)        24.357265
+
+LOCAL _12114_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12114_/Q (DFFHQx4_ASAP7_75t_SL)     _12114_/D (DFFHQx4_ASAP7_75t_SL)       16.142712
+
+SCREEN _12114_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.982605
+worst slack 3.070613
+tns -30.982605
+LOCAL _12114_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11183_/Q (DFFHQx4_ASAP7_75t_R)      _12114_/D (DFFHQx4_ASAP7_75t_R)        32.998104
+
+SCREEN _12114_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.711654
+worst slack 3.070613
+tns -10.711654
+LOCAL _12114_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12114_/Q (DFFHQx4_ASAP7_75t_L)      _12114_/D (DFFHQx4_ASAP7_75t_L)        24.252934
+
+LOCAL _12122_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12122_/Q (DFFHQx4_ASAP7_75t_SL)     _12122_/D (DFFHQx4_ASAP7_75t_SL)       16.164959
+
+SCREEN _12122_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.665037
+worst slack 3.070613
+tns -27.665037
+LOCAL _12122_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12122_/Q (DFFHQx4_ASAP7_75t_R)      _12122_/D (DFFHQx4_ASAP7_75t_R)        37.919666
+
+SCREEN _12122_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.538497
+worst slack 3.070613
+tns -7.538497
+LOCAL _12122_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12122_/Q (DFFHQx4_ASAP7_75t_L)      _12122_/D (DFFHQx4_ASAP7_75t_L)        24.330954
+
+LOCAL _12115_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12115_/Q (DFFHQx4_ASAP7_75t_SL)     _12115_/D (DFFHQx4_ASAP7_75t_SL)       16.186302
+
+SCREEN _12115_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.123714
+worst slack 3.070613
+tns -26.123714
+LOCAL _12115_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11184_/Q (DFFHQx4_ASAP7_75t_R)      _12115_/D (DFFHQx4_ASAP7_75t_R)        37.834679
+
+SCREEN _12115_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -6.079443
+worst slack 3.070613
+tns -6.079443
+LOCAL _12115_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12115_/Q (DFFHQx4_ASAP7_75t_L)      _12115_/D (DFFHQx4_ASAP7_75t_L)        24.354198
+
+LOCAL _12113_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12113_/Q (DFFHQx4_ASAP7_75t_SL)     _12113_/D (DFFHQx4_ASAP7_75t_SL)       16.284668
+
+SCREEN _12113_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.613920
+worst slack 3.070613
+tns -31.613920
+LOCAL _12113_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11182_/Q (DFFHQx4_ASAP7_75t_R)      _12113_/D (DFFHQx4_ASAP7_75t_R)        31.362190
+
+SCREEN _12113_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -11.288692
+worst slack 3.070613
+tns -11.288692
+LOCAL _12113_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12113_/Q (DFFHQx4_ASAP7_75t_L)      _12113_/D (DFFHQx4_ASAP7_75t_L)        24.441269
+
+LOCAL _12105_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12105_/Q (DFFHQx4_ASAP7_75t_SL)     _12105_/D (DFFHQx4_ASAP7_75t_SL)       16.387377
+
+SCREEN _12105_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.934547
+worst slack 3.070613
+tns -30.934547
+LOCAL _12105_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12020_/Q (DFFHQx4_ASAP7_75t_R)      _12105_/D (DFFHQx4_ASAP7_75t_R)        33.674549
+
+SCREEN _12105_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.652992
+worst slack 3.070613
+tns -10.652992
+LOCAL _12105_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12105_/Q (DFFHQx4_ASAP7_75t_L)      _12105_/D (DFFHQx4_ASAP7_75t_L)        24.549196
+
+LOCAL _12096_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12096_/Q (DFFHQx4_ASAP7_75t_SL)     _12096_/D (DFFHQx4_ASAP7_75t_SL)       16.279991
+
+SCREEN _12096_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.534067
+worst slack 3.070613
+tns -31.534067
+LOCAL _12096_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12096_/Q (DFFHQx4_ASAP7_75t_R)      _12096_/D (DFFHQx4_ASAP7_75t_R)        37.364002
+
+SCREEN _12096_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -11.114443
+worst slack 3.070613
+tns -11.114443
+LOCAL _12096_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12096_/Q (DFFHQx4_ASAP7_75t_L)      _12096_/D (DFFHQx4_ASAP7_75t_L)        24.306362
+
+LOCAL _12109_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12109_/Q (DFFHQx4_ASAP7_75t_SL)     _12109_/D (DFFHQx4_ASAP7_75t_SL)       16.491489
+
+SCREEN _12109_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.707165
+worst slack 3.070613
+tns -26.707165
+LOCAL _12109_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12109_/Q (DFFHQx4_ASAP7_75t_R)      _12109_/D (DFFHQx4_ASAP7_75t_R)        38.376816
+
+SCREEN _12109_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -6.647433
+worst slack 3.070613
+tns -6.647433
+LOCAL _12109_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12109_/Q (DFFHQx4_ASAP7_75t_L)      _12109_/D (DFFHQx4_ASAP7_75t_L)        24.723127
+
+LOCAL _12112_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12112_/Q (DFFHQx4_ASAP7_75t_SL)     _12112_/D (DFFHQx4_ASAP7_75t_SL)       16.597626
+
+SCREEN _12112_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.612494
+worst slack 3.070613
+tns -29.612494
+LOCAL _12112_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11181_/Q (DFFHQx4_ASAP7_75t_R)      _12112_/D (DFFHQx4_ASAP7_75t_R)        34.207096
+
+SCREEN _12112_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.275969
+worst slack 3.070613
+tns -9.275969
+LOCAL _12112_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12112_/Q (DFFHQx4_ASAP7_75t_L)      _12112_/D (DFFHQx4_ASAP7_75t_L)        24.783787
+
+LOCAL _12106_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12106_/Q (DFFHQx4_ASAP7_75t_SL)     _12106_/D (DFFHQx4_ASAP7_75t_SL)       16.653109
+
+SCREEN _12106_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.758051
+worst slack 3.070613
+tns -28.758051
+LOCAL _12106_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12021_/Q (DFFHQx4_ASAP7_75t_R)      _12106_/D (DFFHQx4_ASAP7_75t_R)        38.258423
+
+SCREEN _12106_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.345172
+worst slack 3.070613
+tns -8.345172
+LOCAL _12106_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12106_/Q (DFFHQx4_ASAP7_75t_L)      _12106_/D (DFFHQx4_ASAP7_75t_L)        24.821589
+
+LOCAL _12124_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12124_/Q (DFFHQx4_ASAP7_75t_SL)     _12124_/D (DFFHQx4_ASAP7_75t_SL)       16.773361
+
+SCREEN _12124_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.813383
+worst slack 3.070613
+tns -28.813383
+LOCAL _12124_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11193_/Q (DFFHQx4_ASAP7_75t_R)      _12124_/D (DFFHQx4_ASAP7_75t_R)        38.678658
+
+SCREEN _12124_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.524542
+worst slack 3.070613
+tns -8.524542
+LOCAL _12124_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12124_/Q (DFFHQx4_ASAP7_75t_L)      _12124_/D (DFFHQx4_ASAP7_75t_L)        25.031588
+
+LOCAL _12100_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12100_/Q (DFFHQx4_ASAP7_75t_SL)     _12100_/D (DFFHQx4_ASAP7_75t_SL)       16.397495
+
+SCREEN _12100_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.282684
+worst slack 3.070613
+tns -31.282684
+LOCAL _12100_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12100_/Q (DFFHQx4_ASAP7_75t_R)      _12100_/D (DFFHQx4_ASAP7_75t_R)        37.413059
+
+SCREEN _12100_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.894993
+worst slack 3.070613
+tns -10.894993
+LOCAL _12100_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12100_/Q (DFFHQx4_ASAP7_75t_L)      _12100_/D (DFFHQx4_ASAP7_75t_L)        24.394209
+
+LOCAL _12119_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12119_/Q (DFFHQx4_ASAP7_75t_SL)     _12119_/D (DFFHQx4_ASAP7_75t_SL)       16.381618
+
+SCREEN _12119_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.733372
+worst slack 3.070613
+tns -27.733372
+LOCAL _12119_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12119_/Q (DFFHQx4_ASAP7_75t_R)      _12119_/D (DFFHQx4_ASAP7_75t_R)        38.083580
+
+SCREEN _12119_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.670115
+worst slack 3.070613
+tns -7.670115
+LOCAL _12119_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12119_/Q (DFFHQx4_ASAP7_75t_L)      _12119_/D (DFFHQx4_ASAP7_75t_L)        24.500443
+
+LOCAL _13388_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13388_/Q (DFFHQx4_ASAP7_75t_SL)     _13388_/D (DFFHQx4_ASAP7_75t_SL)       16.516830
+
+SCREEN _13388_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.138578
+worst slack 3.070613
+tns -31.138578
+LOCAL _13388_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11482_/Q (DFFHQx4_ASAP7_75t_R)      _13388_/D (DFFHQx4_ASAP7_75t_R)        35.195652
+
+SCREEN _13388_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.733233
+worst slack 3.070613
+tns -10.733233
+LOCAL _13388_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13388_/Q (DFFHQx4_ASAP7_75t_L)      _13388_/D (DFFHQx4_ASAP7_75t_L)        24.544643
+
+LOCAL _12104_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12104_/Q (DFFHQx4_ASAP7_75t_SL)     _12104_/D (DFFHQx4_ASAP7_75t_SL)       16.811123
+
+SCREEN _12104_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.603773
+worst slack 3.070613
+tns -28.603773
+LOCAL _12104_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12019_/Q (DFFHQx4_ASAP7_75t_R)      _12104_/D (DFFHQx4_ASAP7_75t_R)        34.611996
+
+SCREEN _12104_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.154089
+worst slack 3.070613
+tns -8.154089
+LOCAL _12104_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12104_/Q (DFFHQx4_ASAP7_75t_L)      _12104_/D (DFFHQx4_ASAP7_75t_L)        25.011909
+
+LOCAL _12102_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12102_/Q (DFFHQx4_ASAP7_75t_SL)     _12102_/D (DFFHQx4_ASAP7_75t_SL)       16.660297
+
+SCREEN _12102_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.228167
+worst slack 3.070613
+tns -30.228167
+LOCAL _12102_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12017_/Q (DFFHQx4_ASAP7_75t_R)      _12102_/D (DFFHQx4_ASAP7_75t_R)        33.298630
+
+SCREEN _12102_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.932652
+worst slack 3.070613
+tns -9.932652
+LOCAL _12102_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12102_/Q (DFFHQx4_ASAP7_75t_L)      _12102_/D (DFFHQx4_ASAP7_75t_L)        24.822561
+
+LOCAL _12117_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12117_/Q (DFFHQx4_ASAP7_75t_SL)     _12117_/D (DFFHQx4_ASAP7_75t_SL)       16.638580
+
+SCREEN _12117_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.417521
+worst slack 3.070613
+tns -26.417521
+LOCAL _12117_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12117_/Q (DFFHQx4_ASAP7_75t_R)      _12117_/D (DFFHQx4_ASAP7_75t_R)        38.526390
+
+SCREEN _12117_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -6.301557
+worst slack 3.070613
+tns -6.301557
+LOCAL _12117_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12117_/Q (DFFHQx4_ASAP7_75t_L)      _12117_/D (DFFHQx4_ASAP7_75t_L)        24.854105
+
+LOCAL _13386_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13386_/Q (DFFHQx4_ASAP7_75t_SL)     _13386_/D (DFFHQx4_ASAP7_75t_SL)       16.497511
+
+SCREEN _13386_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.849068
+worst slack 3.070613
+tns -29.849068
+LOCAL _13386_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13386_/Q (DFFHQx4_ASAP7_75t_R)      _13386_/D (DFFHQx4_ASAP7_75t_R)        37.427216
+
+SCREEN _13386_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.559048
+worst slack 3.070613
+tns -9.559048
+LOCAL _13386_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13386_/Q (DFFHQx4_ASAP7_75t_L)      _13386_/D (DFFHQx4_ASAP7_75t_L)        24.482777
+
+LOCAL _12097_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12097_/Q (DFFHQx4_ASAP7_75t_SL)     _12097_/D (DFFHQx4_ASAP7_75t_SL)       16.853796
+
+SCREEN _12097_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.262367
+worst slack 3.070613
+tns -31.262367
+LOCAL _12097_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12012_/Q (DFFHQx4_ASAP7_75t_R)      _12097_/D (DFFHQx4_ASAP7_75t_R)        33.745174
+
+SCREEN _12097_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.921819
+worst slack 3.070613
+tns -10.921819
+LOCAL _12097_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12097_/Q (DFFHQx4_ASAP7_75t_L)      _12097_/D (DFFHQx4_ASAP7_75t_L)        25.055929
+
+LOCAL _12121_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12121_/Q (DFFHQx4_ASAP7_75t_SL)     _12121_/D (DFFHQx4_ASAP7_75t_SL)       16.735294
+
+SCREEN _12121_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.526728
+worst slack 3.070613
+tns -29.526728
+LOCAL _12121_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11190_/Q (DFFHQx4_ASAP7_75t_R)      _12121_/D (DFFHQx4_ASAP7_75t_R)        34.668907
+
+SCREEN _12121_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.162129
+worst slack 3.070613
+tns -9.162129
+LOCAL _12121_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12121_/Q (DFFHQx4_ASAP7_75t_L)      _12121_/D (DFFHQx4_ASAP7_75t_L)        24.840532
+
+LOCAL _12110_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12110_/Q (DFFHQx4_ASAP7_75t_SL)     _12110_/D (DFFHQx4_ASAP7_75t_SL)       16.831938
+
+SCREEN _12110_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.081385
+worst slack 3.070613
+tns -28.081385
+LOCAL _12110_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12110_/Q (DFFHQx4_ASAP7_75t_R)      _12110_/D (DFFHQx4_ASAP7_75t_R)        38.474697
+
+SCREEN _12110_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.856896
+worst slack 3.070613
+tns -7.856896
+LOCAL _12110_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12110_/Q (DFFHQx4_ASAP7_75t_L)      _12110_/D (DFFHQx4_ASAP7_75t_L)        25.009563
+
+LOCAL _12126_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12126_/Q (DFFHQx4_ASAP7_75t_SL)     _12126_/D (DFFHQx4_ASAP7_75t_SL)       16.839529
+
+SCREEN _12126_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.845575
+worst slack 3.070613
+tns -30.845575
+LOCAL _12126_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12126_/Q (DFFHQx4_ASAP7_75t_R)      _12126_/D (DFFHQx4_ASAP7_75t_R)        38.327633
+
+SCREEN _12126_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.540346
+worst slack 3.070613
+tns -10.540346
+LOCAL _12126_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12126_/Q (DFFHQx4_ASAP7_75t_L)      _12126_/D (DFFHQx4_ASAP7_75t_L)        24.979727
+
+LOCAL _12103_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12103_/Q (DFFHQx4_ASAP7_75t_SL)     _12103_/D (DFFHQx4_ASAP7_75t_SL)       16.698088
+
+SCREEN _12103_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.345909
+worst slack 3.070613
+tns -28.345909
+LOCAL _12103_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12103_/Q (DFFHQx4_ASAP7_75t_R)      _12103_/D (DFFHQx4_ASAP7_75t_R)        38.052452
+
+SCREEN _12103_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.246029
+worst slack 3.070613
+tns -8.246029
+LOCAL _12103_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12103_/Q (DFFHQx4_ASAP7_75t_L)      _12103_/D (DFFHQx4_ASAP7_75t_L)        24.828056
+
+LOCAL _12095_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12095_/Q (DFFHQx4_ASAP7_75t_SL)     _12095_/D (DFFHQx4_ASAP7_75t_SL)       16.785282
+
+SCREEN _12095_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.226725
+worst slack 3.070613
+tns -30.226725
+LOCAL _12095_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12095_/Q (DFFHQx4_ASAP7_75t_R)      _12095_/D (DFFHQx4_ASAP7_75t_R)        38.372818
+
+SCREEN _12095_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.989218
+worst slack 3.070613
+tns -9.989218
+LOCAL _12095_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12095_/Q (DFFHQx4_ASAP7_75t_L)      _12095_/D (DFFHQx4_ASAP7_75t_L)        24.916847
+
+LOCAL _12107_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12107_/Q (DFFHQx4_ASAP7_75t_SL)     _12107_/D (DFFHQx4_ASAP7_75t_SL)       16.702154
+
+SCREEN _12107_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.694685
+worst slack 3.070613
+tns -28.694685
+LOCAL _12107_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12022_/Q (DFFHQx4_ASAP7_75t_R)      _12107_/D (DFFHQx4_ASAP7_75t_R)        35.404305
+
+SCREEN _12107_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.579484
+worst slack 3.070613
+tns -8.579484
+LOCAL _12107_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12107_/Q (DFFHQx4_ASAP7_75t_L)      _12107_/D (DFFHQx4_ASAP7_75t_L)        24.821728
+
+LOCAL _13385_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13385_/Q (DFFHQx4_ASAP7_75t_SL)     _13385_/D (DFFHQx4_ASAP7_75t_SL)       16.867716
+
+SCREEN _13385_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.867714
+worst slack 3.070613
+tns -28.867714
+LOCAL _13385_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13385_/Q (DFFHQx4_ASAP7_75t_R)      _13385_/D (DFFHQx4_ASAP7_75t_R)        37.888275
+
+SCREEN _13385_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.640532
+worst slack 3.070613
+tns -8.640532
+LOCAL _13385_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13385_/Q (DFFHQx4_ASAP7_75t_L)      _13385_/D (DFFHQx4_ASAP7_75t_L)        24.926214
+
+LOCAL _13390_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13390_/Q (DFFHQx4_ASAP7_75t_SL)     _13390_/D (DFFHQx4_ASAP7_75t_SL)       16.893862
+
+SCREEN _13390_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.352983
+worst slack 3.070613
+tns -30.352983
+LOCAL _13390_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11484_/Q (DFFHQx4_ASAP7_75t_R)      _13390_/D (DFFHQx4_ASAP7_75t_R)        36.473324
+
+SCREEN _13390_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.014947
+worst slack 3.070613
+tns -10.014947
+LOCAL _13390_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13390_/Q (DFFHQx4_ASAP7_75t_L)      _13390_/D (DFFHQx4_ASAP7_75t_L)        24.936344
+
+LOCAL _13384_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13384_/Q (DFFHQx4_ASAP7_75t_SL)     _13384_/D (DFFHQx4_ASAP7_75t_SL)       16.766991
+
+SCREEN _13384_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.115362
+worst slack 3.070613
+tns -29.115362
+LOCAL _13384_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13384_/Q (DFFHQx4_ASAP7_75t_R)      _13384_/D (DFFHQx4_ASAP7_75t_R)        37.697483
+
+SCREEN _13384_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.879772
+worst slack 3.070613
+tns -8.879772
+LOCAL _13384_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13384_/Q (DFFHQx4_ASAP7_75t_L)      _13384_/D (DFFHQx4_ASAP7_75t_L)        24.759777
+
+LOCAL _12118_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12118_/Q (DFFHQx4_ASAP7_75t_SL)     _12118_/D (DFFHQx4_ASAP7_75t_SL)       16.923574
+
+SCREEN _12118_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.281210
+worst slack 3.070613
+tns -28.281210
+LOCAL _12118_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _12118_/D (DFFHQx4_ASAP7_75t_R)        33.687469
+
+SCREEN _12118_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.291923
+worst slack 3.070613
+tns -8.291923
+LOCAL _12118_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12118_/Q (DFFHQx4_ASAP7_75t_L)      _12118_/D (DFFHQx4_ASAP7_75t_L)        25.065783
+
+LOCAL _12092_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12092_/Q (DFFHQx4_ASAP7_75t_SL)     _12092_/D (DFFHQx4_ASAP7_75t_SL)       17.066404
+
+SCREEN _12092_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.098307
+worst slack 3.070613
+tns -29.098307
+LOCAL _12092_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _12092_/D (DFFHQx4_ASAP7_75t_R)        34.194618
+
+SCREEN _12092_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.023477
+worst slack 3.070613
+tns -9.023477
+LOCAL _12092_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12092_/Q (DFFHQx4_ASAP7_75t_L)      _12092_/D (DFFHQx4_ASAP7_75t_L)        25.205421
+
+LOCAL _13387_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13387_/Q (DFFHQx4_ASAP7_75t_SL)     _13387_/D (DFFHQx4_ASAP7_75t_SL)       17.086763
+
+SCREEN _13387_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.772573
+worst slack 3.070613
+tns -29.772573
+LOCAL _13387_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11481_/Q (DFFHQx4_ASAP7_75t_R)      _13387_/D (DFFHQx4_ASAP7_75t_R)        37.961315
+
+SCREEN _13387_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.466220
+worst slack 3.070613
+tns -9.466220
+LOCAL _13387_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13387_/Q (DFFHQx4_ASAP7_75t_L)      _13387_/D (DFFHQx4_ASAP7_75t_L)        25.128067
+
+LOCAL _13408_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13408_/Q (DFFHQx4_ASAP7_75t_SL)     _13408_/D (DFFHQx4_ASAP7_75t_SL)       17.059410
+
+SCREEN _13408_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.168135
+worst slack 3.070613
+tns -28.168135
+LOCAL _13408_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13408_/Q (DFFHQx4_ASAP7_75t_R)      _13408_/D (DFFHQx4_ASAP7_75t_R)        38.081276
+
+SCREEN _13408_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.017447
+worst slack 3.070613
+tns -8.017447
+LOCAL _13408_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13408_/Q (DFFHQx4_ASAP7_75t_L)      _13408_/D (DFFHQx4_ASAP7_75t_L)        25.147579
+
+LOCAL _12094_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12094_/Q (DFFHQx4_ASAP7_75t_SL)     _12094_/D (DFFHQx4_ASAP7_75t_SL)       17.083168
+
+SCREEN _12094_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.862782
+worst slack 3.070613
+tns -27.862782
+LOCAL _12094_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12094_/Q (DFFHQx4_ASAP7_75t_R)      _12094_/D (DFFHQx4_ASAP7_75t_R)        38.514748
+
+SCREEN _12094_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.763484
+worst slack 3.070613
+tns -7.763484
+LOCAL _12094_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12094_/Q (DFFHQx4_ASAP7_75t_L)      _12094_/D (DFFHQx4_ASAP7_75t_L)        25.234966
+
+LOCAL _12098_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12098_/Q (DFFHQx4_ASAP7_75t_SL)     _12098_/D (DFFHQx4_ASAP7_75t_SL)       17.031502
+
+SCREEN _12098_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.841129
+worst slack 3.070613
+tns -29.841129
+LOCAL _12098_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12098_/Q (DFFHQx4_ASAP7_75t_R)      _12098_/D (DFFHQx4_ASAP7_75t_R)        37.939556
+
+SCREEN _12098_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.670819
+worst slack 3.070613
+tns -9.670819
+LOCAL _12098_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12098_/Q (DFFHQx4_ASAP7_75t_L)      _12098_/D (DFFHQx4_ASAP7_75t_L)        25.052765
+
+LOCAL _13402_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13402_/Q (DFFHQx4_ASAP7_75t_SL)     _13402_/D (DFFHQx4_ASAP7_75t_SL)       16.944723
+
+SCREEN _13402_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.178684
+worst slack 3.070613
+tns -31.178684
+LOCAL _13402_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13402_/D (DFFHQx4_ASAP7_75t_R)        28.395397
+
+SCREEN _13402_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.838608
+worst slack 3.070613
+tns -10.838608
+LOCAL _13402_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13402_/Q (DFFHQx4_ASAP7_75t_L)      _13402_/D (DFFHQx4_ASAP7_75t_L)        24.946697
+
+LOCAL _13404_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13404_/Q (DFFHQx4_ASAP7_75t_SL)     _13404_/D (DFFHQx4_ASAP7_75t_SL)       16.933857
+
+SCREEN _13404_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.906990
+worst slack 3.070613
+tns -26.906990
+LOCAL _13404_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13404_/Q (DFFHQx4_ASAP7_75t_R)      _13404_/D (DFFHQx4_ASAP7_75t_R)        38.182720
+
+SCREEN _13404_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.015902
+worst slack 3.070613
+tns -7.015902
+LOCAL _13404_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13404_/Q (DFFHQx4_ASAP7_75t_L)      _13404_/D (DFFHQx4_ASAP7_75t_L)        25.019014
+
+LOCAL _13406_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13406_/Q (DFFHQx4_ASAP7_75t_SL)     _13406_/D (DFFHQx4_ASAP7_75t_SL)       17.127813
+
+SCREEN _13406_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.358908
+worst slack 3.070613
+tns -27.358908
+LOCAL _13406_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13406_/D (DFFHQx4_ASAP7_75t_R)        34.548668
+
+SCREEN _13406_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.379944
+worst slack 3.070613
+tns -7.379944
+LOCAL _13406_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13406_/Q (DFFHQx4_ASAP7_75t_L)      _13406_/D (DFFHQx4_ASAP7_75t_L)        25.302662
+
+LOCAL _13392_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13392_/Q (DFFHQx4_ASAP7_75t_SL)     _13392_/D (DFFHQx4_ASAP7_75t_SL)       17.342003
+
+SCREEN _13392_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.758055
+worst slack 3.089737
+tns -31.758055
+LOCAL _13392_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13392_/D (DFFHQx4_ASAP7_75t_R)        37.424191
+
+SCREEN _13392_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -11.187884
+worst slack 3.080078
+tns -11.187884
+LOCAL _13392_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13392_/Q (DFFHQx4_ASAP7_75t_L)      _13392_/D (DFFHQx4_ASAP7_75t_L)        25.409592
+
+LOCAL _12099_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12099_/Q (DFFHQx4_ASAP7_75t_SL)     _12099_/D (DFFHQx4_ASAP7_75t_SL)       17.349649
+
+SCREEN _12099_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.315350
+worst slack 3.070613
+tns -28.315350
+LOCAL _12099_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12014_/Q (DFFHQx4_ASAP7_75t_R)      _12099_/D (DFFHQx4_ASAP7_75t_R)        37.480991
+
+SCREEN _12099_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.879808
+worst slack 3.070613
+tns -7.879808
+LOCAL _12099_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12099_/Q (DFFHQx4_ASAP7_75t_L)      _12099_/D (DFFHQx4_ASAP7_75t_L)        25.489403
+
+LOCAL _13409_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13409_/Q (DFFHQx4_ASAP7_75t_SL)     _13409_/D (DFFHQx4_ASAP7_75t_SL)       17.059313
+
+SCREEN _13409_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.544703
+worst slack 3.070613
+tns -27.544703
+LOCAL _13409_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13409_/Q (DFFHQx4_ASAP7_75t_R)      _13409_/D (DFFHQx4_ASAP7_75t_R)        38.040794
+
+SCREEN _13409_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.424366
+worst slack 3.070613
+tns -7.424366
+LOCAL _13409_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13409_/Q (DFFHQx4_ASAP7_75t_L)      _13409_/D (DFFHQx4_ASAP7_75t_L)        25.081604
+
+LOCAL _13382_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13382_/Q (DFFHQx4_ASAP7_75t_SL)     _13382_/D (DFFHQx4_ASAP7_75t_SL)       17.074800
+
+SCREEN _13382_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.621475
+worst slack 3.070613
+tns -27.621475
+LOCAL _13382_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11476_/Q (DFFHQx4_ASAP7_75t_R)      _13382_/D (DFFHQx4_ASAP7_75t_R)        37.526176
+
+SCREEN _13382_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.508771
+worst slack 3.070613
+tns -7.508771
+LOCAL _13382_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13382_/Q (DFFHQx4_ASAP7_75t_L)      _13382_/D (DFFHQx4_ASAP7_75t_L)        25.093801
+
+LOCAL _13397_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13397_/Q (DFFHQx4_ASAP7_75t_SL)     _13397_/D (DFFHQx4_ASAP7_75t_SL)       17.278345
+
+SCREEN _13397_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.252098
+worst slack 3.070613
+tns -31.252098
+LOCAL _13397_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13397_/D (DFFHQx4_ASAP7_75t_R)        29.199392
+
+SCREEN _13397_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.880838
+worst slack 3.070613
+tns -10.880838
+LOCAL _13397_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13397_/Q (DFFHQx4_ASAP7_75t_L)      _13397_/D (DFFHQx4_ASAP7_75t_L)        25.338940
+
+LOCAL _13396_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13396_/Q (DFFHQx4_ASAP7_75t_SL)     _13396_/D (DFFHQx4_ASAP7_75t_SL)       17.029781
+
+SCREEN _13396_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.523081
+worst slack 3.070613
+tns -27.523081
+LOCAL _13396_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13396_/D (DFFHQx4_ASAP7_75t_R)        32.629761
+
+SCREEN _13396_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.587181
+worst slack 3.070613
+tns -7.587181
+LOCAL _13396_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13396_/Q (DFFHQx4_ASAP7_75t_L)      _13396_/D (DFFHQx4_ASAP7_75t_L)        25.114592
+
+LOCAL _13403_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13403_/Q (DFFHQx4_ASAP7_75t_SL)     _13403_/D (DFFHQx4_ASAP7_75t_SL)       17.015167
+
+SCREEN _13403_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.024244
+worst slack 3.070613
+tns -27.024244
+LOCAL _13403_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13403_/D (DFFHQx4_ASAP7_75t_R)        35.754429
+
+SCREEN _13403_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.108966
+worst slack 3.070613
+tns -7.108966
+LOCAL _13403_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13403_/Q (DFFHQx4_ASAP7_75t_L)      _13403_/D (DFFHQx4_ASAP7_75t_L)        25.104933
+
+LOCAL _12120_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12120_/Q (DFFHQx4_ASAP7_75t_SL)     _12120_/D (DFFHQx4_ASAP7_75t_SL)       17.219032
+
+SCREEN _12120_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.595076
+worst slack 3.070613
+tns -29.595076
+LOCAL _12120_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12120_/Q (DFFHQx4_ASAP7_75t_R)      _12120_/D (DFFHQx4_ASAP7_75t_R)        38.172131
+
+SCREEN _12120_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.414538
+worst slack 3.070613
+tns -9.414538
+LOCAL _12120_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12120_/Q (DFFHQx4_ASAP7_75t_L)      _12120_/D (DFFHQx4_ASAP7_75t_L)        25.259392
+
+LOCAL _13383_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13383_/Q (DFFHQx4_ASAP7_75t_SL)     _13383_/D (DFFHQx4_ASAP7_75t_SL)       17.251673
+
+SCREEN _13383_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.254322
+worst slack 3.070613
+tns -29.254322
+LOCAL _13383_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11477_/Q (DFFHQx4_ASAP7_75t_R)      _13383_/D (DFFHQx4_ASAP7_75t_R)        35.799820
+
+SCREEN _13383_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.033885
+worst slack 3.070613
+tns -9.033885
+LOCAL _13383_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13383_/Q (DFFHQx4_ASAP7_75t_L)      _13383_/D (DFFHQx4_ASAP7_75t_L)        25.239948
+
+LOCAL _12093_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12093_/Q (DFFHQx4_ASAP7_75t_SL)     _12093_/D (DFFHQx4_ASAP7_75t_SL)       17.371161
+
+SCREEN _12093_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.721489
+worst slack 3.070613
+tns -29.721489
+LOCAL _12093_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12093_/Q (DFFHQx4_ASAP7_75t_R)      _12093_/D (DFFHQx4_ASAP7_75t_R)        38.361176
+
+SCREEN _12093_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.524159
+worst slack 3.070613
+tns -9.524159
+LOCAL _12093_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12093_/Q (DFFHQx4_ASAP7_75t_L)      _12093_/D (DFFHQx4_ASAP7_75t_L)        25.453043
+
+LOCAL _12091_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12091_/Q (DFFHQx4_ASAP7_75t_SL)     _12091_/D (DFFHQx4_ASAP7_75t_SL)       17.476063
+
+SCREEN _12091_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.323780
+worst slack 3.070613
+tns -29.323780
+LOCAL _12091_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11284_/Q (DFFHQx4_ASAP7_75t_R)      _12091_/D (DFFHQx4_ASAP7_75t_R)        37.831043
+
+SCREEN _12091_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.161061
+worst slack 3.070613
+tns -9.161061
+LOCAL _12091_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12091_/Q (DFFHQx4_ASAP7_75t_L)      _12091_/D (DFFHQx4_ASAP7_75t_L)        25.636173
+
+LOCAL _13410_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13410_/Q (DFFHQx4_ASAP7_75t_SL)     _13410_/D (DFFHQx4_ASAP7_75t_SL)       17.238016
+
+SCREEN _13410_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.363043
+worst slack 3.070613
+tns -27.363043
+LOCAL _13410_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11504_/Q (DFFHQx4_ASAP7_75t_R)      _13410_/D (DFFHQx4_ASAP7_75t_R)        38.144032
+
+SCREEN _13410_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.232576
+worst slack 3.070613
+tns -7.232576
+LOCAL _13410_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13410_/Q (DFFHQx4_ASAP7_75t_L)      _13410_/D (DFFHQx4_ASAP7_75t_L)        25.269981
+
+LOCAL _12125_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12125_/Q (DFFHQx4_ASAP7_75t_SL)     _12125_/D (DFFHQx4_ASAP7_75t_SL)       17.490107
+
+SCREEN _12125_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -29.073202
+worst slack 3.070613
+tns -29.073202
+LOCAL _12125_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11194_/Q (DFFHQx4_ASAP7_75t_R)      _12125_/D (DFFHQx4_ASAP7_75t_R)        34.879795
+
+SCREEN _12125_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.919115
+worst slack 3.070613
+tns -8.919115
+LOCAL _12125_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12125_/Q (DFFHQx4_ASAP7_75t_L)      _12125_/D (DFFHQx4_ASAP7_75t_L)        25.667719
+
+LOCAL _13401_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13401_/Q (DFFHQx4_ASAP7_75t_SL)     _13401_/D (DFFHQx4_ASAP7_75t_SL)       17.222681
+
+SCREEN _13401_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.630281
+worst slack 3.070613
+tns -26.630281
+LOCAL _13401_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13401_/D (DFFHQx4_ASAP7_75t_R)        37.086544
+
+SCREEN _13401_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -6.720721
+worst slack 3.070613
+tns -6.720721
+LOCAL _13401_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13401_/Q (DFFHQx4_ASAP7_75t_L)      _13401_/D (DFFHQx4_ASAP7_75t_L)        25.348404
+
+LOCAL _13400_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13400_/Q (DFFHQx4_ASAP7_75t_SL)     _13400_/D (DFFHQx4_ASAP7_75t_SL)       17.249245
+
+SCREEN _13400_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.032770
+worst slack 3.070613
+tns -28.032770
+LOCAL _13400_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13400_/D (DFFHQx4_ASAP7_75t_R)        30.548342
+
+SCREEN _13400_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.097565
+worst slack 3.070613
+tns -8.097565
+LOCAL _13400_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13400_/Q (DFFHQx4_ASAP7_75t_L)      _13400_/D (DFFHQx4_ASAP7_75t_L)        25.330917
+
+LOCAL _12116_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12116_/Q (DFFHQx4_ASAP7_75t_SL)     _12116_/D (DFFHQx4_ASAP7_75t_SL)       17.437357
+
+SCREEN _12116_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.158978
+worst slack 3.070613
+tns -31.158978
+LOCAL _12116_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _12116_/D (DFFHQx4_ASAP7_75t_R)        30.797518
+
+SCREEN _12116_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.883211
+worst slack 3.070613
+tns -10.883211
+LOCAL _12116_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12116_/Q (DFFHQx4_ASAP7_75t_L)      _12116_/D (DFFHQx4_ASAP7_75t_L)        25.497881
+
+LOCAL _13389_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13389_/Q (DFFHQx4_ASAP7_75t_SL)     _13389_/D (DFFHQx4_ASAP7_75t_SL)       17.547907
+
+SCREEN _13389_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.251245
+worst slack 3.070613
+tns -30.251245
+LOCAL _13389_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11483_/Q (DFFHQx4_ASAP7_75t_R)      _13389_/D (DFFHQx4_ASAP7_75t_R)        36.816978
+
+SCREEN _13389_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -9.934900
+worst slack 3.070613
+tns -9.934900
+LOCAL _13389_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13389_/Q (DFFHQx4_ASAP7_75t_L)      _13389_/D (DFFHQx4_ASAP7_75t_L)        25.610764
+
+LOCAL _13399_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13399_/Q (DFFHQx4_ASAP7_75t_SL)     _13399_/D (DFFHQx4_ASAP7_75t_SL)       17.282883
+
+SCREEN _13399_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.767609
+worst slack 3.070613
+tns -27.767609
+LOCAL _13399_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13399_/D (DFFHQx4_ASAP7_75t_R)        32.053139
+
+SCREEN _13399_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.830056
+worst slack 3.070613
+tns -7.830056
+LOCAL _13399_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13399_/Q (DFFHQx4_ASAP7_75t_L)      _13399_/D (DFFHQx4_ASAP7_75t_L)        25.383932
+
+LOCAL _12111_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12111_/Q (DFFHQx4_ASAP7_75t_SL)     _12111_/D (DFFHQx4_ASAP7_75t_SL)       17.576675
+
+SCREEN _12111_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -28.114080
+worst slack 3.070613
+tns -28.114080
+LOCAL _12111_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11180_/Q (DFFHQx4_ASAP7_75t_R)      _12111_/D (DFFHQx4_ASAP7_75t_R)        36.578350
+
+SCREEN _12111_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -8.037266
+worst slack 3.070613
+tns -8.037266
+LOCAL _12111_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_12111_/Q (DFFHQx4_ASAP7_75t_L)      _12111_/D (DFFHQx4_ASAP7_75t_L)        25.762337
+
+LOCAL _13381_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13381_/Q (DFFHQx4_ASAP7_75t_SL)     _13381_/D (DFFHQx4_ASAP7_75t_SL)       17.334980
+
+SCREEN _13381_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.805536
+worst slack 3.070613
+tns -27.805536
+LOCAL _13381_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11475_/Q (DFFHQx4_ASAP7_75t_R)      _13381_/D (DFFHQx4_ASAP7_75t_R)        38.177296
+
+SCREEN _13381_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.686130
+worst slack 3.070613
+tns -7.686130
+LOCAL _13381_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13381_/Q (DFFHQx4_ASAP7_75t_L)      _13381_/D (DFFHQx4_ASAP7_75t_L)        25.355564
+
+LOCAL _13407_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13407_/Q (DFFHQx4_ASAP7_75t_SL)     _13407_/D (DFFHQx4_ASAP7_75t_SL)       17.361113
+
+SCREEN _13407_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.332081
+worst slack 3.070613
+tns -27.332081
+LOCAL _13407_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13407_/Q (DFFHQx4_ASAP7_75t_R)      _13407_/D (DFFHQx4_ASAP7_75t_R)        38.397842
+
+SCREEN _13407_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.184781
+worst slack 3.070613
+tns -7.184781
+LOCAL _13407_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13407_/Q (DFFHQx4_ASAP7_75t_L)      _13407_/D (DFFHQx4_ASAP7_75t_L)        25.414545
+
+LOCAL _13391_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13391_/Q (DFFHQx4_ASAP7_75t_SL)     _13391_/D (DFFHQx4_ASAP7_75t_SL)       17.576052
+
+SCREEN _13391_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -31.346676
+worst slack 3.089626
+tns -31.346676
+LOCAL _13391_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13391_/D (DFFHQx4_ASAP7_75t_R)        37.311695
+
+SCREEN _13391_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.856871
+worst slack 3.080022
+tns -10.856871
+LOCAL _13391_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13391_/Q (DFFHQx4_ASAP7_75t_L)      _13391_/D (DFFHQx4_ASAP7_75t_L)        25.583466
+
+LOCAL _13398_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13398_/Q (DFFHQx4_ASAP7_75t_SL)     _13398_/D (DFFHQx4_ASAP7_75t_SL)       17.448765
+
+SCREEN _13398_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.237465
+worst slack 3.070613
+tns -30.237465
+LOCAL _13398_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_11492_/Q (DFFHQx4_ASAP7_75t_R)      _13398_/D (DFFHQx4_ASAP7_75t_R)        33.886879
+
+SCREEN _13398_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.021053
+worst slack 3.070613
+tns -10.021053
+LOCAL _13398_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13398_/Q (DFFHQx4_ASAP7_75t_L)      _13398_/D (DFFHQx4_ASAP7_75t_L)        25.485823
+
+LOCAL _13394_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13394_/Q (DFFHQx4_ASAP7_75t_SL)     _13394_/D (DFFHQx4_ASAP7_75t_SL)       17.525314
+
+SCREEN _13394_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -27.906927
+worst slack 3.070613
+tns -27.906927
+LOCAL _13394_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13394_/D (DFFHQx4_ASAP7_75t_R)        33.913677
+
+SCREEN _13394_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -7.926729
+worst slack 3.070613
+tns -7.926729
+LOCAL _13394_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13394_/Q (DFFHQx4_ASAP7_75t_L)      _13394_/D (DFFHQx4_ASAP7_75t_L)        25.667580
+
+LOCAL _13405_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13405_/Q (DFFHQx4_ASAP7_75t_SL)     _13405_/D (DFFHQx4_ASAP7_75t_SL)       17.547325
+
+SCREEN _13405_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -26.873142
+worst slack 3.070613
+tns -26.873142
+LOCAL _13405_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13405_/D (DFFHQx4_ASAP7_75t_R)        37.664845
+
+SCREEN _13405_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -6.958170
+worst slack 3.070613
+tns -6.958170
+LOCAL _13405_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13405_/Q (DFFHQx4_ASAP7_75t_L)      _13405_/D (DFFHQx4_ASAP7_75t_L)        25.661446
+
+LOCAL _13393_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13393_/Q (DFFHQx4_ASAP7_75t_SL)     _13393_/D (DFFHQx4_ASAP7_75t_SL)       18.924570
+
+SCREEN _13393_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_R
+worst slack -30.946774
+worst slack 3.037085
+tns -30.946774
+LOCAL _13393_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+reset (input)                        _13393_/D (DFFHQx4_ASAP7_75t_R)        39.832165
+
+SCREEN _13393_ DFFHQx4_ASAP7_75t_SL -> DFFHQx4_ASAP7_75t_L
+worst slack -10.488998
+worst slack 3.054640
+tns -10.488998
+LOCAL _13393_
+Startpoint                           Endpoint                                   Slack
+------------------------------------------------------------------------------------
+_13393_/Q (DFFHQx4_ASAP7_75t_L)      _13393_/D (DFFHQx4_ASAP7_75t_L)        27.423550
+
+SCREEN RESTORED
+worst slack 0.020928
+worst slack 3.070613
+tns 0.000000
