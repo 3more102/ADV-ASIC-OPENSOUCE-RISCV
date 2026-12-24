@@ -25,7 +25,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Prior ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 2,665 of 3,717 logical archive paths, plus this README and public manifest. 1,052 omissions are documented; all raw data kept in complete private archive.
+Published: 2,761 of 3,896 logical archive paths, plus this README and public manifest. 1,135 omissions are documented; all raw data kept in complete private archive.
 
 ## Browse the project
 
@@ -49,5 +49,5 @@ Tools used: OpenROAD/OpenSTA/OpenRCX (v2.0-17598-ga008522d8), Yosys (0.72+34 f91
 
 The `Scripts/verify_package.py` and native replay shell scripts expect the **original complete private data archive**, exact routed databases/netlists and official platform files. This public source release intentionally does not imply those omitted files are present. The complete archive's manifest and detailed instructions remain with the project owner. Re-run-from-source results may depend on installation and precise versions, seeds and native platform configuration.
 
-## Current full data archive (2536 MHz)
-494,129,434 bytes, SHA-256 `a88dd25c181416f41ec363d70b003d3501ffe697fe61beba0ec649dc94a421e3`; 3,716 logical SHA-256 entries, 149 reference-dictionary deltas, 598 exact duplicate paths and ten exact historical gzip reconstructions. [Rejected experiments](Research_history/20261224_0830/TRIALS.md) are retained separately. The five-page PDF includes the best accepted results. Restore with `python Scripts/restore_duplicate_evidence.py` (GNU gzip 1.13 and zstd CLI or Python zstandard), then `sha256sum -c SHA256SUMS`, and `python Scripts/verify_2536_dummy.py`. No fabricated silicon, board measurements, full foundry signoff or full independent PnR. All raw data retained in the complete private archive.
+## Current full data archive (2536 MHz unchanged)
+486,782,676 bytes, SHA-256 `2a1f6d32c11f158e7c6206c4aa93004ac12845f64bee0ddde71ce63c7ad215e4`; 3,895 logical SHA-256 entries, 185 reference-dictionary deltas, 661 exact duplicate paths, nine DATE patches and fourteen exact original gzip reconstructions. [New architecture and timing trials](Research_history/20261224_0900/TRIALS.md): replicated LUTRAM register file passes both mapped storage copies (100,032 values); direct write-enable architectural variant reaches 192.64 MHz but fails strict197.01, with 1005 FF / 1177 LUT incl96 LUTRAM compared with 2243 FF / 2193 LUT in fastest accepted FPGA. Resource tradeoff only, not a peak-frequency claim. ASIC incremental clock leaf experiment aborted during database writer despite last DRT0 marker count, no final routed result. Best 2.536 GHz ASIC and 196.502 MHz FPGA, five-page PDF unchanged. Restore with `python Scripts/restore_duplicate_evidence.py`, GNU gzip1.13 and zstd, then `sha256sum -c SHA256SUMS`. All raw evidence retained in complete private archive.
