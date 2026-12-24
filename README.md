@@ -22,7 +22,7 @@ FPGA -3 speed-grade experiment and historical alternatives are distinct investig
 - [Latest ASAP7 2.500 GHz route-preserving ECO](ASIC/asap7_route_preserving_2500/) and [independent ECO reconstruction](Verification/asap7_route_preserving_2500_replay/); [prior 2.490 GHz ECO](ASIC/asap7_route_preserving_2490/); [2.477 GHz full fresh route](ASIC/asap7_fresh_readyclone_2477/).
 - [FPGA strict-195 native/replay evidence](FPGA/spec_capture/); earlier [strict-190 verification](FPGA/strict190/).
 
-Published: 1,787 of 2,277 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 490 larger generated/third-party or unsupported files omitted as identified in the manifest. All 38 selected original native PNG paths are present (27 unique images).
+Published: 1,787 of 2,315 logical archive paths in this source/evidence snapshot (including redacted derivatives and manifest metadata), plus this README and public manifest. 528 larger generated/third-party or unsupported files omitted as identified in the manifest. All 38 selected original native PNG paths are present (27 unique images).
 
 ## Browse the project
 
@@ -48,14 +48,14 @@ The `Scripts/verify_package.py` and native replay shell scripts expect the **ori
 
 ## Compact evidence archive restoration
 
-The prior 2.477 GHz private data ZIP is a separate lossless evidence package; the public repository now contains the documented 2.500 GHz / FPGA 195 MHz shareable source and evidence snapshot. The private archive is being updated separately. The previous verified archive is 488,885,546 bytes with SHA-256 `a9f52752f47e3f2e67e1e3483cb95bad8eeabf93f21e1d6a29660cf9b2f74141`. After unzipping that complete package, from its root run:
+The complete private data ZIP is a separate lossless evidence package, updated to the 2.500 GHz ASIC route-preserving ECO and strict 195 MHz FPGA evidence. The verified archive is 509,011,952 bytes with SHA-256 `ce8810dcd7fe03662c80c5644152669b7b3658c2331b65215264d3b4c31fdb96`. After unzipping that complete package, from its root run:
 
 ```sh
 python3 Scripts/restore_duplicate_evidence.py
 sha256sum -c SHA256SUMS
 ```
 
-The restoration script verifies and expands 304 unique history members from one lossless `Research_history/20261224_trials_lossless.tar.xz` payload and restores 147 byte-identical duplicate evidence paths, checking exact SHA-256 identities. The compact archive was checked for CRC integrity, all 1,976 logical hashes, and restoration of missing source/duplicate paths. The accepted 2.477 GHz artifacts remain directly available in that extracted private package. The archived SHA-256 and duplicate maps remain the previously verified private ZIP snapshot until the new private ZIP is finalized; the publication manifest identifies the current public logical source/evidence snapshot. The compressed payload and omitted raw third-party/generated files are not published here; the archival map and publication manifest record their paths and hashes. The restoration command requires the full original package, not a GitHub checkout.
+The restoration script validates and expands 451 unique history/large-artifact members from three lossless tar.xz payloads, then restores 191 byte-identical duplicate destinations using exact SHA-256 identities. The compact archive was verified for CRC integrity, all 2,314 logical hashes, and actual missing-member and duplicate restoration. Accepted logs, source and screenshots are directly visible where not duplicate; all raw logical paths can be restored. The compressed payloads and omitted raw third-party/generated files are not published here; the archival map and publication manifest record their paths and hashes. The restoration command requires the full original package, not a GitHub checkout. Additional experimental history is preserved in the private archive and is not an accepted timing result.
 
 ## Publication boundary
 

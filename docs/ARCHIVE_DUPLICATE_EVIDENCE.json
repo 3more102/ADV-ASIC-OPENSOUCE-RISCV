@@ -1,5 +1,5 @@
 {
-  "description": "Lossless compact distribution: two large research-history subtrees stored as solid tar.xz (each member verified), exact duplicate destinations omitted. Run Scripts/restore_duplicate_evidence.py to recover all original logical paths. Unique accepted native/replay evidence remains directly accessible.",
+  "description": "Lossless compact archive: solid tar.xz payloads preserve exact experimental and large route artifacts; exact duplicate destinations omitted. Run Scripts/restore_duplicate_evidence.py first; validates every member and restores every logical original path.",
   "exact_duplicates": [
     {
       "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
@@ -122,6 +122,66 @@
       "size_bytes": 4147
     },
     {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_route_preserving_2490/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_route_preserving_2490/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2490/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "destination": "ASIC/asap7_route_preserving_2500/GDS_scope/asap7_exact_lef_R_L_SL.lyt",
+      "sha256": "8703b7bd66aa79d04aaf76b137bece15d6d1200684fe3450e6fa77e007e03446",
+      "size_bytes": 8964
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/GDS_scope/library_cell_gds_geometry.json",
+      "destination": "ASIC/asap7_route_preserving_2500/GDS_scope/library_cell_gds_geometry.json",
+      "sha256": "5c28da32ae58d30bb58b641381e6b4c6c7e1bd4426da8c9235928a626e4ff3bd",
+      "size_bytes": 21967
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/VT_functional_aliases.v",
+      "destination": "ASIC/asap7_route_preserving_2500/VT_functional_aliases.v",
+      "sha256": "bdc76e747ede597f3f5accf81ea8946a162bb9c9bf2439e3c96be3a2f5d3c5d0",
+      "size_bytes": 39651
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "ASIC/asap7_route_preserving_2500/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/mapped.compile.log",
+      "destination": "ASIC/asap7_route_preserving_2500/mapped.compile.log",
+      "sha256": "5fdf940ac5e452259b66813b8c88383f10d1765e27fdf6b692e90fdc4a6aa023",
+      "size_bytes": 65334
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "ASIC/asap7_route_preserving_2500/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/vt_contract.json",
+      "destination": "ASIC/asap7_route_preserving_2500/vt_contract.json",
+      "sha256": "e55e4edbe9f44b0b3a0d150c8d8dc7781b5bbc60e89ddd6281775f86c44ecb2f",
+      "size_bytes": 44796
+    },
+    {
       "source": "ASIC/nangate45_filled_2011/carry1000.v",
       "destination": "ASIC/nangate45_filled_2011/filled.v",
       "sha256": "73a9540f6a86c2469eb4cc502bb00e3d4aa3a3fb14909c375f293fa20e8641ec",
@@ -198,6 +258,54 @@
       "destination": "FPGA/replay/router_replay_target180/routed.fasm",
       "sha256": "d271cc7559b6ff670f6a5aa929a0e599c5d910449373bab6f921b3876065908f",
       "size_bytes": 3166473
+    },
+    {
+      "source": "Verification/fpga_mapped_state_audit/fpga_mapped_state_tb.v",
+      "destination": "FPGA/spec_capture/fpga_mapped_state_tb.v",
+      "sha256": "8ebaeb00cef05292f9da7546377b172213ff145efa123433b81f0e97ad708509",
+      "size_bytes": 4295
+    },
+    {
+      "source": "FPGA/spec_capture/native192/routed.fasm",
+      "destination": "FPGA/spec_capture/native195/routed.fasm",
+      "sha256": "68f5423f156a0bada93bd669cbda0378380eb95ec7a697b85d33b6f8b9d7d6f8",
+      "size_bytes": 3146358
+    },
+    {
+      "source": "FPGA/spec_capture/native192/report.json",
+      "destination": "FPGA/spec_capture/replay192/report.json",
+      "sha256": "7b30ec8b12be8aa5c29c49aa3ef3b0a3199ef4e2ab81a97cb1dc05f2a1169920",
+      "size_bytes": 802396
+    },
+    {
+      "source": "FPGA/spec_capture/native192/routed.fasm",
+      "destination": "FPGA/spec_capture/replay192/routed.fasm",
+      "sha256": "68f5423f156a0bada93bd669cbda0378380eb95ec7a697b85d33b6f8b9d7d6f8",
+      "size_bytes": 3146358
+    },
+    {
+      "source": "FPGA/spec_capture/native192/routed.json",
+      "destination": "FPGA/spec_capture/replay192/routed.json",
+      "sha256": "4395db09401a6529e0c3dcada6327602fbc91cdc6d5acf0b9a7a10c336c0e32a",
+      "size_bytes": 12196756
+    },
+    {
+      "source": "FPGA/spec_capture/native195/report.json",
+      "destination": "FPGA/spec_capture/replay195/report.json",
+      "sha256": "6fff58b5f4f3a13a02bace04a879beb6494eb5753543c5b2e147fe11c2d38fd3",
+      "size_bytes": 802389
+    },
+    {
+      "source": "FPGA/spec_capture/native192/routed.fasm",
+      "destination": "FPGA/spec_capture/replay195/routed.fasm",
+      "sha256": "68f5423f156a0bada93bd669cbda0378380eb95ec7a697b85d33b6f8b9d7d6f8",
+      "size_bytes": 3146358
+    },
+    {
+      "source": "FPGA/spec_capture/native195/routed.json",
+      "destination": "FPGA/spec_capture/replay195/routed.json",
+      "sha256": "d286b995fe7bc3540f18dea54424752e0d5517ea12cd6dbe03e7ec476ddf3f81",
+      "size_bytes": 12196756
     },
     {
       "source": "FPGA/strict190/router_cong_target190/routed.fasm",
@@ -542,10 +650,22 @@
       "size_bytes": 13647
     },
     {
+      "source": "Research_history/20261224_0145/asic_decode_cts48/mapped_clone.v",
+      "destination": "Research_history/20261224_0110/readyclone_initial/mapped_clone.v",
+      "sha256": "cbf6a3cfc55a6ffcbd2aec30ea62f36f7885e5d710ff1a189c72f03444d2ef4d",
+      "size_bytes": 999399
+    },
+    {
       "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
       "destination": "Research_history/20261224_0110/readyclone_initial/mapped_state_tb.v",
       "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
       "size_bytes": 4147
+    },
+    {
+      "source": "Research_history/20261224_0145/asic_decode_cts48/pins.tcl",
+      "destination": "Research_history/20261224_0110/readyclone_initial/pins.tcl",
+      "sha256": "53c43dca6633e76b01ceb00280c90bcb461bbf11c0728eadc5038927787d815b",
+      "size_bytes": 14835
     },
     {
       "source": "ASIC/asap7_fresh_readyclone_2477/routed.v",
@@ -600,6 +720,66 @@
       "destination": "Research_history/20261224_0110/readyfix_plain/routed.v",
       "sha256": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
       "size_bytes": 980085
+    },
+    {
+      "source": "Research_history/20261224_0110/decode_2340/core.v",
+      "destination": "Research_history/20261224_0145/asic_decode_cts48/core.v",
+      "sha256": "ef8a1d7ab3c713084c05de61f9a48171c6b5bc591d94cf5e33235b8902de106c",
+      "size_bytes": 13647
+    },
+    {
+      "source": "Research_history/20261224_0145/asic_decode_cts48/routed.v",
+      "destination": "Research_history/20261224_0145/asic_decode_cts48/repaired.v",
+      "sha256": "74d5a12bf5b5968af1db6fc3cca1794027c4b3fba33f980efdbf74cbc96d9cd8",
+      "size_bytes": 975079
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/VT_functional_aliases.v",
+      "destination": "Research_history/20261224_0145/asic_spec_capture/VT_functional_aliases.v",
+      "sha256": "79206ad07ed3869c5dc2ecc2ef1604091f3dc2ad47cff7983ef6f6a448117534",
+      "size_bytes": 39509
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Research_history/20261224_0145/asic_spec_capture/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_fresh_readyclone_2477/mapped.compile.log",
+      "destination": "Research_history/20261224_0145/asic_spec_capture/mapped.compile.log",
+      "sha256": "290789e76f022ae20ca5c52147884ae6a7fad87d7fb10421cf7c4da0259efa98",
+      "size_bytes": 65334
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Research_history/20261224_0145/asic_spec_capture/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "Research_history/20261224_0145/asic_decode_cts48/pins.tcl",
+      "destination": "Research_history/20261224_0145/asic_spec_capture/pins.tcl",
+      "sha256": "53c43dca6633e76b01ceb00280c90bcb461bbf11c0728eadc5038927787d815b",
+      "size_bytes": 14835
+    },
+    {
+      "source": "RTL/core_carry_bankselect.v",
+      "destination": "Research_history/20261224_0145/fpga_abc9dff_map/core_carry_bankselect.v",
+      "sha256": "ccaaedb91d74f5a911638f8e150c6468b5c6da310ef951f8e1c5c9c85e93887a",
+      "size_bytes": 11758
+    },
+    {
+      "source": "Verification/fpga_mapped_state_audit/fpga_mapped_state_tb.v",
+      "destination": "Research_history/20261224_0145/fpga_abc9dff_map/fpga_mapped_state_tb.v",
+      "sha256": "8ebaeb00cef05292f9da7546377b172213ff145efa123433b81f0e97ad708509",
+      "size_bytes": 4295
+    },
+    {
+      "source": "Verification/fpga_mapped_state_audit/fpga_mapped_state_tb.v",
+      "destination": "Research_history/20261224_0155/fpga_shiftctrl_local/fpga_mapped_state_tb.v",
+      "sha256": "8ebaeb00cef05292f9da7546377b172213ff145efa123433b81f0e97ad708509",
+      "size_bytes": 4295
     },
     {
       "source": "Verification/RISC_V_2001MHz_Evidence.json",
@@ -828,6 +1008,90 @@
       "destination": "Verification/asap7_route_preserving_2347_replay/target.v",
       "sha256": "ae652957ea55e059330eb27aa6e8caf893d7cac914f1c6c39739251c239f26ef",
       "size_bytes": 963674
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/VT_functional_aliases.v",
+      "destination": "Verification/asap7_route_preserving_2490_replay/VT_functional_aliases.v",
+      "sha256": "bdc76e747ede597f3f5accf81ea8946a162bb9c9bf2439e3c96be3a2f5d3c5d0",
+      "size_bytes": 39651
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Verification/asap7_route_preserving_2490_replay/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/mapped.compile.log",
+      "destination": "Verification/asap7_route_preserving_2490_replay/mapped.compile.log",
+      "sha256": "5fdf940ac5e452259b66813b8c88383f10d1765e27fdf6b692e90fdc4a6aa023",
+      "size_bytes": 65334
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Verification/asap7_route_preserving_2490_replay/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/routed.def",
+      "destination": "Verification/asap7_route_preserving_2490_replay/routed.def",
+      "sha256": "1c9f02c7b839090679bd6a13990f325ce9fd5ad553d0605cd7fc89a69ea627de",
+      "size_bytes": 8655449
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/routed.odb",
+      "destination": "Verification/asap7_route_preserving_2490_replay/routed.odb",
+      "sha256": "e0955046d7b44f111d51fa4bd6219f8e5cf00cd65c1f133a823f5bcb2080ffba",
+      "size_bytes": 14835617
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/routed.v",
+      "destination": "Verification/asap7_route_preserving_2490_replay/routed.v",
+      "sha256": "e747f7d95fe8d2cf8288a875b2647b9c6c8ae749a518965506b3fa19e28586f2",
+      "size_bytes": 980091
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/VT_functional_aliases.v",
+      "destination": "Verification/asap7_route_preserving_2500_replay/VT_functional_aliases.v",
+      "sha256": "bdc76e747ede597f3f5accf81ea8946a162bb9c9bf2439e3c96be3a2f5d3c5d0",
+      "size_bytes": 39651
+    },
+    {
+      "source": "ASIC/asap7_mixed_2116/asap7_SEQ_for_icarus.v",
+      "destination": "Verification/asap7_route_preserving_2500_replay/asap7_SEQ_for_icarus.v",
+      "sha256": "798a381576d5218e00390c71a99ffcb944941b64aa46767b3e73de929c13be98",
+      "size_bytes": 81366
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2490/mapped.compile.log",
+      "destination": "Verification/asap7_route_preserving_2500_replay/mapped.compile.log",
+      "sha256": "5fdf940ac5e452259b66813b8c88383f10d1765e27fdf6b692e90fdc4a6aa023",
+      "size_bytes": 65334
+    },
+    {
+      "source": "ASIC/asap7_fresh_pcclone_2372/mapped_state_tb.v",
+      "destination": "Verification/asap7_route_preserving_2500_replay/mapped_state_tb.v",
+      "sha256": "9989011b450ce1149d0bd68099b17474683cee1a104ff3c5e2147cf9228ba85b",
+      "size_bytes": 4147
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2500/routed.def",
+      "destination": "Verification/asap7_route_preserving_2500_replay/routed.def",
+      "sha256": "d48e3dab555931ba015a0e96d47ebc7dbd94f965d34db9b10f9dc91cbd5ed387",
+      "size_bytes": 8655465
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2500/routed.odb",
+      "destination": "Verification/asap7_route_preserving_2500_replay/routed.odb",
+      "sha256": "4fbf7ee0bc2f4ee61bcec61a148b9fbc372bf4ab4d1d1452b7557427f650ab5e",
+      "size_bytes": 14835617
+    },
+    {
+      "source": "ASIC/asap7_route_preserving_2500/routed.v",
+      "destination": "Verification/asap7_route_preserving_2500_replay/routed.v",
+      "sha256": "4e4f9ce73cd0c2657f5ed1ba29c207047fb0253096167fd76129098f82621294",
+      "size_bytes": 980107
     },
     {
       "source": "ASIC/nangate45_filled_2011/carry1000.odb",
@@ -1194,6 +1458,167 @@
         "Research_history/20261224_0110/fpga_widelut_map/wrapped.json": "34137d41b25e98156437b46f6d17c9dabbda42d7a816ce370426bde01f48b036",
         "Research_history/20261224_0110/fpga_operand_shadow/wrapped.v": "767a34f33ca6fafa710c5c8cb5b0987ca321bdfc889a60bf9783c0175fa64ef1",
         "Research_history/20261224_0110/fpga_widelut_map/wrapped.v": "ff62e17f20c92e2d5e9b6633b794845599d29fb9faded69f783913eec99c7b57"
+      }
+    },
+    {
+      "path": "Research_history/20261224_0145_native_lossless.tar.xz",
+      "sha256": "570cb44ec7e6f227561350a258febf54e16b56fce07bff8004533861b67806b0",
+      "compression": "tar.xz; all members individually lossless verified",
+      "members": {
+        "Research_history/20261224_0145/asic_2477_leafvt/audit_routed.tcl": "a4e5c5d909d9cd069683bd51bf39ca791a58f84b54643e1372357e054a7cc27b",
+        "ASIC/asap7_fresh_readyclone_2477/GDS_scope/bundle.gds": "bca36c2e7badcb2ee166c4352c4c3de8b6772755e3be31d4f11697af759c0ed9",
+        "ASIC/asap7_route_preserving_2490/GDS_scope/bundle.gds": "dd9dfee78d3ecc16beb1ca3642ce7b85bebc3fe1d84868d66e213217f663feed",
+        "Research_history/20261224_0145/asic_spec_capture/carry_reset_directed_tb.v": "4134a4e90135bceeeb4e3cc8bbfa74c5b231f91c75bbd80edbe683ccb071404d",
+        "Research_history/20261224_0145/asic_2477_leafvt/check_direct.tcl": "fd5f470946168856edef1a0a6023c6f2481cd8a93125ffadf7400f7981d6883b",
+        "Research_history/20261224_0145/asic_decode_cts48/common.odb": "b142b7e7da5ecae3d4b12f6c9caa9162bc068bd202c8f74f48dc598b17c25105",
+        "Research_history/20261224_0145/asic_spec_capture/common.odb": "1a867976e1fb0d4fe5b8b8d1aa31c85cfa7550305ffa462c3ed3f15a576e74bf",
+        "Research_history/20261224_0145/asic_decode_cts48/common.v": "568c796259b19ef73b23f41e21e7ea94e2fdba57e984c4530f86583abc10c23a",
+        "Research_history/20261224_0145/asic_spec_capture/common.v": "4ad283f517ffd8064dde9e1b5c7311318870f9608b19a511f08df6dfda59e738",
+        "Research_history/20261224_0145/asic_spec_capture/core.v": "a503d76afec5cb040f50ee14af35cd9ed7a6064ee601904187e1ee69346c8a2c",
+        "Research_history/20261224_0145/asic_decode_cts48/cts.odb": "9e348e4cec08e09c931540676678073b51cef4cc203169e4e57f93721c49672a",
+        "Research_history/20261224_0145/asic_spec_capture/cts.odb": "1084e0bbed7da0114fa7eab61903d0fbbfe5d526d36d85148490d17aef9214d5",
+        "Research_history/20261224_0145/asic_2477_leafvt/flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+        "Research_history/20261224_0145/asic_decode_cts48/flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+        "Research_history/20261224_0145/asic_spec_capture/flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+        "Research_history/20261224_0145/fpga_abc9dff_map/fpga_top.v": "19420362a1031ed6b196a79fb7ef039b40e1930b45b4cab3ec49c708873770ac",
+        "Research_history/20261224_0145/asic_2477_leafvt/freq_scan.tcl": "a9cd78bc6177703076124368b1b04075deb0e55a6ac495ae9e12835ef668ce31",
+        "Research_history/20261224_0145/asic_spec_capture/gold.v": "2899835a3d5ee375d2e494d3e31894224aa575e2cfa00dbe2861474e3664798a",
+        "Research_history/20261224_0145/asic_2477_leafvt/hold.log": "24387c0e7cf608c06a9f53b63e46be91e4a23f273ff458c3db2043e178f601b0",
+        "Research_history/20261224_0145/asic_2477_leafvt/hold.tcl": "ac40aecd08857c69c893846e25ee39d14e3f8cbba202f8036af08e0e523d3f13",
+        "Research_history/20261224_0145/fpga_abc9dff_map/mapped.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "Research_history/20261224_0145/asic_spec_capture/mapped.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/fpga_abc9dff_map/mapped.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_spec_capture/mapped.log": "4c667faadaee18e482be9fca38b453f7dc98b9756f1b52650c9d43b541da7ee8",
+        "Research_history/20261224_0145/fpga_abc9dff_map/mapped.log": "91a096d7f70a3fa54a363209dcafd88a19aea9e3e14a48b3554ea2785f07dcef",
+        "Research_history/20261224_0145/asic_decode_cts48/mapped_clone.v": "cbf6a3cfc55a6ffcbd2aec30ea62f36f7885e5d710ff1a189c72f03444d2ef4d",
+        "Research_history/20261224_0145/asic_spec_capture/mapped_clone.v": "5d16e9ec63d1dfce83ea585827d267dd6781ce1d6c8f911a5f3df1c126daff97",
+        "Research_history/20261224_0145/asic_spec_capture/mapped_x4.v": "d632f83526475aa8d578608ead8cc298cbc8ed7a2c0c4cac6a9bebc9c751b504",
+        "Research_history/20261224_0145/asic_spec_capture/merge.log": "fe70edab229e463923068cd52b74ba394a3fdbe9996ca7b97dd5a5ff6729bc89",
+        "Research_history/20261224_0145/asic_spec_capture/merge_libs.py": "4965d1527230e234f37c56c574670ca647d2e25bad7b25169c75712be176ed4c",
+        "Research_history/20261224_0145/asic_spec_capture/miter.log": "bf275302a3f6f63c2a2bf0c9f042439d575b2b03ed9560d68fa07ca246372ad4",
+        "Research_history/20261224_0145/asic_spec_capture/negative.log": "7078dd14011ae0e3db4a92e40f1b6057b5e41c01be664d23730b6d1fe05aff11",
+        "Research_history/20261224_0145/asic_spec_capture/negative_tb.v": "fea4e8fb416455280699c665da3cabec21bb9a9835aa8bc34cd733de61ed9411",
+        "Research_history/20261224_0145/asic_spec_capture/new.v": "20398a452ede92a78377d9ecd53c987f8c4afe4554a2505a754263549ef2dbe5",
+        "ASIC/asap7_fresh_readyclone_2477/original.odb": "57a6d15ca1808b939c154858b6876171594fb68e333dbad73e4e204b1a85c8b4",
+        "ASIC/asap7_fresh_readyclone_2477/padded.global.odb": "1d6aa4e274592ccbe9dfa69b52b8968d6274f8983da60c1103ec9fb654bd61d3",
+        "Research_history/20261224_0145/asic_decode_cts48/pins.tcl": "53c43dca6633e76b01ceb00280c90bcb461bbf11c0728eadc5038927787d815b",
+        "Research_history/20261224_0145/asic_decode_cts48/placed.odb": "69365ff92b414e9f7192c1e3d536ca614d2fb3683ff2571491ec77bc411d9f77",
+        "Research_history/20261224_0145/asic_spec_capture/placed.odb": "01abf9e7a8d19776ae22fd5f99857d8c5fefb68fd238c46c0076e66776c9c07b",
+        "Research_history/20261224_0145/asic_decode_cts48/prepare.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_spec_capture/prepare.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_decode_cts48/prepare.log": "887a28e8d85b86ec28ee1e37977153ab1db18c1629f125638dce61cf4aba154c",
+        "Research_history/20261224_0145/asic_spec_capture/prepare.log": "56d36e1f1f250620fc49a2997090a7d8f8bb05214bf0d610f9e863a686ab519a",
+        "Research_history/20261224_0145/asic_decode_cts48/prepare.tcl": "2522c083860c1dfb709bcb15734c011b02dd5afa6d3b4466cce0d2cf7a93c5ec",
+        "Research_history/20261224_0145/asic_spec_capture/prepare.tcl": "e6d051e06d3983c52910df5505f2f624f265a3b32364617b1a59b2b08c3cead7",
+        "Research_history/20261224_0145/asic_spec_capture/protocol_miter_tb.v": "aa97f419f8ce53eca0f00f2d386b3c0ce30bbfecbae4804e3cf275af643321ee",
+        "Research_history/20261224_0145/asic_decode_cts48/repair_global.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_spec_capture/repair_global.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_decode_cts48/repair_global.log": "af4a25bf8ae4c59d63695d647b99f4e1958ea6faaf988407e877dbc831cbe3a0",
+        "Research_history/20261224_0145/asic_spec_capture/repair_global.log": "0f496426b08375f9fe0f0be4aca2bb28bf94e4d32bac90370cb2b0166548af07",
+        "Research_history/20261224_0145/asic_decode_cts48/repair_global.tcl": "a91d0788553bdf0ecb5cc350d216612d107aedf69ecce3de4fcc8a15aef3b61b",
+        "Research_history/20261224_0145/asic_spec_capture/repair_global.tcl": "516b5d8eed8fa244312d79a5acf53752d983c2214b80aa5af46b488c93a8788f",
+        "Research_history/20261224_0145/asic_decode_cts48/repaired.odb": "d796aab7cc3272a09714b19ab587aefacf514c68f5a9b3658f9b5a86ffe01e10",
+        "Research_history/20261224_0145/asic_spec_capture/repaired.odb": "29d69d6135a1092dce0c489a96a9cbd7e58065b67758c73954bc8623e5f1db43",
+        "Research_history/20261224_0145/asic_spec_capture/repaired.v": "5c25b1dd22092aa32b5b071a7e039e0de4f52d35164ae87b9122cd9761fd781f",
+        "FPGA/spec_capture/native192/report.json": "7b30ec8b12be8aa5c29c49aa3ef3b0a3199ef4e2ab81a97cb1dc05f2a1169920",
+        "FPGA/spec_capture/native195/report.json": "6fff58b5f4f3a13a02bace04a879beb6494eb5753543c5b2e147fe11c2d38fd3",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/report.json": "0aeae0222b42f4908921e45671a3a92d4f228df107caa7a3d43283d2ebac5699",
+        "Research_history/20261224_0145/asic_spec_capture/reset.log": "29ae3f65934d945ecc8fe233eedffbd4c8ed843839571c6c31409d09c81e2bb2",
+        "Research_history/20261224_0145/asic_decode_cts48/route.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/route.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "Research_history/20261224_0145/asic_decode_cts48/route.log": "fbb9dcd950406ed7b35f2b8d2a66aee56bed55ca15d19fac62986cb5df64fbfc",
+        "Research_history/20261224_0145/asic_spec_capture/route.log": "0692c20f44918f24049039d2e195f1a9e68b143f9273c32b77f663603cc273ce",
+        "Research_history/20261224_0145/asic_decode_cts48/route.tcl": "a9ad7ccdaa437174ca50009ad7d28bed10d58132db616b93dc6e772f798762f6",
+        "Research_history/20261224_0145/asic_spec_capture/route.tcl": "24fc32196602bbb5bfd850708d1651f8b97cfd0d4bc728105bb9e127adc99d4f",
+        "ASIC/asap7_fresh_readyclone_2477/routed.def": "d18a77c992d9283081780e5c77456942ab578b38691c39f1e31362a90053807f",
+        "ASIC/asap7_route_preserving_2490/routed.def": "1c9f02c7b839090679bd6a13990f325ce9fd5ad553d0605cd7fc89a69ea627de",
+        "Research_history/20261224_0145/asic_2477_leafvt/routed.def": "0eb5277166fa2c2dc09f2b191612a5b7460ba4d5fa08e647f9d41290f2a48924",
+        "Research_history/20261224_0145/asic_decode_cts48/routed.def": "86bb17d9571e5f7d4f852336a5a2a7adecd41a862dfad0a8fa10a09b39489152",
+        "Research_history/20261224_0145/asic_decode_cts48/routed.drc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "FPGA/spec_capture/native192/routed.fasm": "68f5423f156a0bada93bd669cbda0378380eb95ec7a697b85d33b6f8b9d7d6f8",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/routed.fasm": "7abc6bc0c632519a68c18cf05ba43b4ec71000f448e78bdc50a20a330fad7b41",
+        "FPGA/spec_capture/native192/routed.json": "4395db09401a6529e0c3dcada6327602fbc91cdc6d5acf0b9a7a10c336c0e32a",
+        "FPGA/spec_capture/native195/routed.json": "d286b995fe7bc3540f18dea54424752e0d5517ea12cd6dbe03e7ec476ddf3f81",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/routed.json": "ef3e3a464005dc0d2e13f2b7e0c6a78535a8da01f9ab0c884e9b1dd4fd0d2913",
+        "ASIC/asap7_fresh_readyclone_2477/routed.odb": "fe49789f000e5eeffdb52bedcb4f7e963a20774258040eb42bb233bcdc78a1df",
+        "ASIC/asap7_route_preserving_2490/routed.odb": "e0955046d7b44f111d51fa4bd6219f8e5cf00cd65c1f133a823f5bcb2080ffba",
+        "Research_history/20261224_0145/asic_2477_leafvt/routed.odb": "f0a22b4043fc0a64698911603545797aa2d590fdd86e437c4e6ccd415afadd10",
+        "Research_history/20261224_0145/asic_decode_cts48/routed.odb": "c57554f84402a3a1b1045632edcb39d5e461c443dbb6c8d317b3b15637920f53",
+        "FPGA/spec_capture/replay195/routed.sdf": "138e7b7c203a63454daf701060bb9f6fc7648528ef72a8cb3081141e40fa9d30",
+        "ASIC/asap7_fresh_readyclone_2477/routed.spef": "1d99981d61786bbcdf5727fd7e7f8e74a4f8b1d8270ca58689be9c3f4b7f894b",
+        "ASIC/asap7_route_preserving_2490/routed.spef": "5fc6d6f5063c35b069305b479aed932187e8573de4f9b0f6afa747f73e5145df",
+        "Research_history/20261224_0145/asic_2477_leafvt/routed.spef": "874c6c5d70db44cee48c07b4df158626bc67a2d0f6697f65c38a56ce52099783",
+        "Research_history/20261224_0145/asic_decode_cts48/routed.spef": "ff532dd1883dcc93e4a2715f8bb44c737788cb2858135e771460129624cdd884",
+        "Verification/asap7_fresh_readyclone_2477_replay/routed.spef": "0dc05f9e67d5b71e1596fb45c37a794f25e573411b2e03fbc1b93a0802b01b23",
+        "Verification/asap7_route_preserving_2490_replay/routed.spef": "25912a7f61ff769bb3d9c847353f77915f73e4952e0f4cad741cb1dfc97ea90a",
+        "Research_history/20261224_0145/asic_2477_leafvt/routed.unloaded.txt": "52f2a7c702df489e583230ea841f1f5e8cbaeeeb747f469f8094d415902c0340",
+        "ASIC/asap7_fresh_readyclone_2477/routed.v": "b238cb7a441e579270962e31dcaf0a9a117c66032e762d1a71d8071aa8b49f3c",
+        "ASIC/asap7_route_preserving_2490/routed.v": "e747f7d95fe8d2cf8288a875b2647b9c6c8ae749a518965506b3fa19e28586f2",
+        "Research_history/20261224_0145/asic_2477_leafvt/routed.v": "bd86e26030bd51363103c1c9e1c5e5d9ada6de30a15157ec09178b517c1b83af",
+        "Research_history/20261224_0145/asic_decode_cts48/routed.v": "74d5a12bf5b5968af1db6fc3cca1794027c4b3fba33f980efdbf74cbc96d9cd8",
+        "Research_history/20261224_0145/asic_spec_capture/rtl.log": "34820192fea8dc110ba277a377521fa3cbe41b40ff2c58728bfaa45c1779e9dc",
+        "Research_history/20261224_0145/asic_spec_capture/rtl_tb.v": "c140f124e4b44adc76a9872f1164ebf57dfee4a14437b198b92ec8caa47e0ac7",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/run.log": "aaffdd3ba4327908f61fb99c3f746018a485745e689d2f21587465d947d54af8",
+        "Research_history/20261224_0145/asic_2477_leafvt/swap.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_2477_leafvt/swap.log": "3bb62e4762da2f8dd881838afb68a37254e98b33175dfc32e97548d8019c7bce",
+        "Research_history/20261224_0145/asic_2477_leafvt/swap.tcl": "a0b7903f71adf54b4706d38d8a16fa0839272647ff24516ed85ffd0433a59636",
+        "Research_history/20261224_0145/asic_spec_capture/synth.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/fpga_abc9dff_map/synth.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0145/asic_spec_capture/synth.log": "4fa591d1b298b2cd7aff157a35f1c803bd9fb4338ba6ea4cf80f96727584ffaf",
+        "Research_history/20261224_0145/fpga_abc9dff_map/synth.log": "2ddfc65d38e8cd8831c75900a769810e4b81e51a21fde83fd5c01928c4a99b01",
+        "Research_history/20261224_0145/fpga_abc9dff_map/strict192/target.sdc": "fbaaec3589dfc03b72a80159356f7d0aaa98ccc7323fb1a5be3b9c9f9f115c2a",
+        "FPGA/spec_capture/wrapped.json": "65ae4c84cf15314e86d6decbcbe240f7f2227fc575bdd7d0110ecb100b0b601b",
+        "Research_history/20261224_0145/fpga_abc9dff_map/wrapped.json": "134f7f3c8170e942dff06575a8fb2c1e6e22f1ba216698a96ab3b20e328ec5d4",
+        "FPGA/spec_capture/wrapped.v": "cff0f10109c77bc378ebd1520943b624729d90bea3d4a884ab4f9dad8e4a41f1",
+        "Research_history/20261224_0145/fpga_abc9dff_map/wrapped.v": "5a9025670fc0f96bc0c84ad77c0135dbf365ee84c1c1ed67343df5f12626a315"
+      }
+    },
+    {
+      "path": "Research_history/20261224_0155_native_lossless.tar.xz",
+      "sha256": "5928e9f7f6db27ffbd84c097aa0019922efa0662896440eb3133b729a20d3e34",
+      "compression": "tar.xz; all members individually lossless verified",
+      "members": {
+        "Research_history/20261224_0155/moreleaf9/audit_routed.tcl": "a4e5c5d909d9cd069683bd51bf39ca791a58f84b54643e1372357e054a7cc27b",
+        "ASIC/asap7_route_preserving_2500/GDS_scope/bundle.gds": "43ac90fb5eef00520076850845a420b3fbfc4cd0382da89c1f581c7ab4c3d129",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/carry_reset_directed_tb.v": "4134a4e90135bceeeb4e3cc8bbfa74c5b231f91c75bbd80edbe683ccb071404d",
+        "Research_history/20261224_0155/moreleaf9/check_direct.tcl": "fd5f470946168856edef1a0a6023c6f2481cd8a93125ffadf7400f7981d6883b",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/core.v": "8c131e9075849da41dc33e95d8187e0af057ec39e963a29456928ff1b4d5ccbc",
+        "Research_history/20261224_0155/moreleaf9/flow.sdc": "aafbbe889d1cd0eebf39f2b9ad2872d09c522f2835892bd79c2ce40558f3ac09",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/fpga_top.v": "19420362a1031ed6b196a79fb7ef039b40e1930b45b4cab3ec49c708873770ac",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/gold.v": "b14f0cd80c12b6abd0d187a1c16cf23d44e390169d91bf8747c1aa3b3090cfbd",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/mapped.compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/mapped.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/mapped.log": "91a096d7f70a3fa54a363209dcafd88a19aea9e3e14a48b3554ea2785f07dcef",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/miter.log": "15c1d4127676e4e9be2ae8897af36b7200c3870d4ed88a89e27c9a0a1d075953",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/negative.log": "4dd416a05cbe3323fc35a2c2c25b4a766f8315e1576057f6bd04b60c224df998",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/negative_tb.v": "187b34d3797b3c74e5851449b9fa70775d593067e0a1131c1f79cc4d59db5624",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/new.v": "6669e13f3e20d42ad5a93b99aaef11f5cc15d9f4457e9a388a8e95c4c51b7eee",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/protocol_miter_tb.v": "aa97f419f8ce53eca0f00f2d386b3c0ce30bbfecbae4804e3cf275af643321ee",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/report.json": "dd9688997792b12c034970395af4d744638061dcc3cee13f499cafdd64c20aa3",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/reset.log": "25a636f2f26e88e919d5c7c75e32d967777cbac8604b0ddec0e3e5fb61900748",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/route.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "ASIC/asap7_route_preserving_2500/routed.def": "d48e3dab555931ba015a0e96d47ebc7dbd94f965d34db9b10f9dc91cbd5ed387",
+        "Research_history/20261224_0155/moreleaf9/routed.def": "b77f93813b993ecc53e7d6aa419c6ce3029e5fbc84ea080235650379c148a1a3",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/routed.fasm": "b808c0379ef0feec5dcf6c5b4e9c443fcab9b3c035845753120448fca44cbe7e",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/routed.json": "b14dde14deba8121f4a98e1dbc3bf00815d3dcd786d35de5cbebbb88ccc80449",
+        "ASIC/asap7_route_preserving_2500/routed.odb": "4fbf7ee0bc2f4ee61bcec61a148b9fbc372bf4ab4d1d1452b7557427f650ab5e",
+        "Research_history/20261224_0155/moreleaf9/routed.odb": "54f3c183182982f4df5d2d13b8a86f2e121dff721609b471c3ffd273b58482fc",
+        "ASIC/asap7_route_preserving_2500/routed.spef": "7cfc3aff647bdaa67da7f546528e6bd251a3bbed9361811cac7a7a33eb8fc976",
+        "Research_history/20261224_0155/moreleaf9/routed.spef": "311c0f3f2d7e0b712cae8a992084908ca28e6af96665181ab0bbeeb0966c1292",
+        "Verification/asap7_route_preserving_2500_replay/routed.spef": "2efaa35397620f5c9554eb5ba485b3928eee5dfc28a521dedfb3ba37acaa3a4e",
+        "ASIC/asap7_route_preserving_2500/routed.v": "4e4f9ce73cd0c2657f5ed1ba29c207047fb0253096167fd76129098f82621294",
+        "Research_history/20261224_0155/moreleaf9/routed.v": "81fce79185fd9dd5e418db8bb7ac511c7d1f847259ef447e3b4cb82efca1b08d",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/rtl.log": "3b5318219a9598b2d5de973735ad5a148ace1fda96868f071f029a515e614e81",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/rtl_tb.v": "c140f124e4b44adc76a9872f1164ebf57dfee4a14437b198b92ec8caa47e0ac7",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/run.log": "d0438fb3630e19b32e401d902ec156daaac2992aee3a206846c80441e074577d",
+        "Research_history/20261224_0155/moreleaf9/swap.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0155/moreleaf9/swap.log": "e2c6dd46f7e40d4d2849dce838b26b61e00ec2f8533d960a2b5a1f04a14b5a9f",
+        "Research_history/20261224_0155/moreleaf9/swap.tcl": "023f8dedf0ffd2ec1bc55684f8d0b70831e61781f2c0d6cd26125f1bbf25bb20",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/synth.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/synth.log": "393873c5a22b03023cdd8d855369d46d336b58cafe088d416ea7a6e709ef7aa3",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/strict200/target.sdc": "e27eb0327401ce3e59dd9cd50121f4fb5bc60e7bc61e90ac4f18ca6bfab84704",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/wrapped.json": "bfd7db9a1267a81e9e2762010c3a3d3517d40b6cc2996301491dcc53ad3da898",
+        "Research_history/20261224_0155/fpga_shiftctrl_local/wrapped.v": "2e8fc8c973af75b84916c633c00a39e81385a889afbf4ca3206bbed993f7562f"
       }
     }
   ]
