@@ -1,0 +1,113 @@
+{
+  "accepted": true,
+  "scope": "predictive ASAP7 TT, artificial \u00b12% scalar early/late cell and net delay only; no PVT/MCMM, foundry full deck/LVS/PDN or fabricated silicon; exact route-preserving VT changes, prior DRT0 inherited, no fresh DRT",
+  "nominal_mhz": 2536,
+  "nominal_setup_ps": 0.020928,
+  "nominal_hold_ps": 3.084671,
+  "stress_mhz": 2517,
+  "stress_fail_mhz": 2518,
+  "stress_pass": {
+    "setup_ps": 0.111508,
+    "hold_ps": 0.573999,
+    "setup_tns_ps": 0.0
+  },
+  "stress_fail": {
+    "setup_ps": -0.046255,
+    "hold_ps": 0.573999,
+    "setup_tns_ps": -0.046255
+  },
+  "stress_rows": {
+    "2510": {
+      "setup_ps": 1.219511,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": 0.0
+    },
+    "2515": {
+      "setup_ps": 0.42745,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": 0.0
+    },
+    "2516": {
+      "setup_ps": 0.269437,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": 0.0
+    },
+    "2517": {
+      "setup_ps": 0.111508,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": 0.0
+    },
+    "2518": {
+      "setup_ps": -0.046255,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": -0.046255
+    },
+    "2520": {
+      "setup_ps": -0.361447,
+      "hold_ps": 0.573999,
+      "setup_tns_ps": -0.851971
+    }
+  },
+  "prior_stress_2pct_hold_ps": -0.288852,
+  "changes": [
+    "hold1 R\u2192L",
+    "_12467_ SL\u2192L",
+    "_10141_ SL\u2192L",
+    "_11506_ SL\u2192L",
+    "hold198 R\u2192L",
+    "hold4 R\u2192L"
+  ],
+  "native_sha256": {
+    "routed.odb": "7e958fac0073fd12866d6814b667ba687bf5b4c3c3655a3962a6a10c8f4eef02",
+    "routed.def": "508ec3594c010200f4e26da66020dcbc7f947275a29bbc49e65967fd394e288e",
+    "routed.v": "d1c4340937f441219808fb994e7271b190c89e5abb0849ee96c5432e92355e27",
+    "routed.spef": "9090329275fc51e7ce2eea4f5a29382fe95aa00298a2db33290589080922f4bd",
+    "audit_2536.log": "878e8bef94beedb151f05bec73e5a8926216268905f59bb5532624624fca9169",
+    "audit_2537.log": "14f469dee46a905b8058742cf0e60fa8d5d1261f3e70617771bdeb944ae51b32",
+    "audit_margin.log": "ea06cae7b3c4f5a18cc25c2d2e778925dd563fd2580c4d58830cd40fff01a239",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "direct.log": "0c75d40c799a61f281d5d16f061357c8638bd502a691d992dad1f6949fa13ce6",
+    "mapped.log": "b97f33ac4a3418019e85502aee9617f7e7ec9149f2013705a2d3ca601cb4f847",
+    "routed.unloaded.txt": "5a33185781592676c3d64cc93153970ef772a8b112dd8d46ea7609d0f75ae183",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "replay_sha256": {
+    "routed.odb": "7e958fac0073fd12866d6814b667ba687bf5b4c3c3655a3962a6a10c8f4eef02",
+    "routed.def": "508ec3594c010200f4e26da66020dcbc7f947275a29bbc49e65967fd394e288e",
+    "routed.v": "d1c4340937f441219808fb994e7271b190c89e5abb0849ee96c5432e92355e27",
+    "routed.spef": "83e994e7fcf40eb06fc54b04913d6d9e66b5ea050d973be5987fe890d16ca35d",
+    "audit_2536.log": "9f139027cd3ffb6be576d6714500344d86b19c5f2f4ad1b2aa0b219e1aeadb0d",
+    "audit_2537.log": "d01b3bb2f64f326e4d47ee868d16c9f4110a45bfb3fcdbee855d8964762a2cb0",
+    "audit_margin.log": "ab3bb6e919d69750e129f67b59fe0c13e83e15cd4fb35b3826ceb9509671d63f",
+    "constants.log": "72936e38f6cdddf801ee5ac5233ab8f11f780b1c7b61e0c2828eb624917f60d7",
+    "direct.log": "0c75d40c799a61f281d5d16f061357c8638bd502a691d992dad1f6949fa13ce6",
+    "mapped.log": "b97f33ac4a3418019e85502aee9617f7e7ec9149f2013705a2d3ca601cb4f847",
+    "routed.unloaded.txt": "5a33185781592676c3d64cc93153970ef772a8b112dd8d46ea7609d0f75ae183",
+    "supplemental_drc.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "scoped_gds": {
+    "scope": "Only official VT.AUX.2 overlap rule on final exact GDS; full deck not completed",
+    "source_rule": "((lvt & slvt) + (lvt & sramvt) + (slvt & sramvt))",
+    "gds_sha256": "93f453319474372e94dd7337f029454405f072cc9779a9b300e602b32925e9d8",
+    "lvt_area_um2": 48.974219999999995,
+    "slvt_area_um2": 172.07316,
+    "sramvt_area_um2": 0.0,
+    "overlap_count": 0,
+    "overlap_area_um2": 0.0
+  },
+  "gds_geometry": {
+    "top_level_polygon_xor_empty": true,
+    "removed_placements": 6,
+    "added_placements": 6,
+    "only_same_base_cell_transform_vt_swaps": true,
+    "base_gds_sha256": "5b3f1332307d96de2c76b9d8b269317f3e7f760939ad22a6cb6e0bc91f4d4e3d",
+    "new_gds_sha256": "93f453319474372e94dd7337f029454405f072cc9779a9b300e602b32925e9d8"
+  },
+  "retired": 1563,
+  "register_values": 50016,
+  "cycles": 17628,
+  "fixed_io_max_ps": 200,
+  "fixed_io_min_ps": 80,
+  "uncertainty_ps": 50,
+  "output_load_ff": 10
+}
